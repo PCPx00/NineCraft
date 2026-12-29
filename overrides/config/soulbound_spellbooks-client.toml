@@ -1,0 +1,45 @@
+[visual]
+	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
+	quality = "HIGH"
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	refraction = 1.0
+	# Default: 62
+	# Range: 16 ~ 96
+	distance = 62
+	secondaryGeometry = true
+	particles = true
+
+[screenEffects]
+	#Strength of the screen effects of Soulbound spells. Zero turns them off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.5
+	intensity = 1.0
+	cameraShake = true
+	flashes = true
+	#Screen warping, blur and colour fringing.
+	distortion = true
+	#Accessibility: keeps only faint tints, without movement, flashes or distortion.
+	reducedMode = false
+	#Moves the camera while a creature holds you.
+	captureCinematics = true
+	#Small counters for active soul chains and blood debt.
+	timers = true
+
+[essenceHud]
+	enabled = true
+	# Default: 14
+	# Range: 0 ~ 1920
+	offsetFromLeft = 14
+	# Default: 54
+	# Range: 0 ~ 1080
+	offsetFromBottom = 54
+	# Default: 1.0
+	# Range: 0.6 ~ 2.5
+	scale = 1.0
+
+[sound]
+	#Volume of the music of the fight against the Guardian, on top of the music slider of the game. 0 turns it off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	guardianMusic = 1.0

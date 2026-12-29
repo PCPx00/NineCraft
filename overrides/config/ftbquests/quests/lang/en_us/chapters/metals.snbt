@@ -2,43 +2,43 @@
 	quest.09D3DEB31434C891.quest_desc: [
 		"Used in electronics and a few magic recipes."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Silver Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Silver Ingot."
 	]
-	quest.09D3DEB31434C891.title: "Silver"
+	quest.09D3DEB31434C891.title: "§cSilver"
 	quest.10A31BC3B6815F87.quest_desc: [
 		"A strange dark dimension with Allthemodium and some mean mobs."
 		""
-		"§e§lHow to complete:§r Travel to the Other. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Travel to the Other. §7(Optional)§r"
 	]
-	quest.10A31BC3B6815F87.title: "The Other"
+	quest.10A31BC3B6815F87.title: "§cThe Other"
 	quest.11E4CC90A097EA92.quest_desc: [
 		"Travel to the Mining dimension, a flat world made for strip mining."
 		""
-		"§e§lHow to complete:§r Craft or make Teleport Pad and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Teleport Pad. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11E4CC90A097EA92.title: "Teleport Pad"
+	quest.11E4CC90A097EA92.title: "§cTeleport Pad"
 	quest.12FE1C2115EB95D6.quest_desc: [
 		"Copper and tin."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12FE1C2115EB95D6.title: "Bronze"
+	quest.12FE1C2115EB95D6.title: "§cBronze"
 	quest.13B2B4C5863B64AA.quest_desc: [
 		"All the Ores adds tin, lead, silver, nickel, osmium, zinc and more. Every tech mod shares the same ores, so one mine feeds them all."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Tin Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Tin Ingot."
 	]
-	quest.13B2B4C5863B64AA.title: "Extra Ores"
+	quest.13B2B4C5863B64AA.title: "§cExtra Ores"
 	quest.1600CEC74BFAC850.quest_desc: [
 		"Blend Vibranium and Allthemodium."
 		""
-		"§e§lHow to complete:§r Craft or make Vibranium - Allthemodium Alloy Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Vibranium - Allthemodium Alloy Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1600CEC74BFAC850.title: "First Alloy"
+	quest.1600CEC74BFAC850.title: "§cFirst Alloy"
 	quest.161B193E6B157BE1.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Block of Unobtainium and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Block of Unobtainium. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.161B193E6B157BE1.title: "Unobtainium Block"
+	quest.161B193E6B157BE1.title: "§cUnobtainium Block"
 	quest.1656A693BA7BC310.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -51,241 +51,250 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.1656A693BA7BC310.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.1656A693BA7BC310.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.1656A693BA7BC310.title: "§cNine Craft§r - Quest Book Notice"
 	quest.169F18404492605D.quest_desc: [
 		"The best pickaxe."
 		""
-		"§e§lHow to complete:§r Craft or make Unobtainium Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Unobtainium Pickaxe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.169F18404492605D.title: "Unobtainium Pickaxe"
+	quest.169F18404492605D.title: "§cUnobtainium Pickaxe"
 	quest.16A8A70A9EA40088.quest_desc: [
 		"Used in brass."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Zinc Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Zinc Ingot."
 	]
-	quest.16A8A70A9EA40088.title: "Zinc"
+	quest.16A8A70A9EA40088.title: "§cZinc"
 	quest.16BA642BF941E43A.quest_desc: [
 		"Required to mine Unobtainium."
 		""
-		"§e§lHow to complete:§r Craft or make Vibranium Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Vibranium Pickaxe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16BA642BF941E43A.title: "Vibranium Pickaxe"
+	quest.16BA642BF941E43A.title: "§cVibranium Pickaxe"
 	quest.170E7E160F55310B.quest_desc: [
 		"Required to mine Vibranium."
 		""
-		"§e§lHow to complete:§r Craft or make Allthemodium Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Allthemodium Pickaxe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.170E7E160F55310B.title: "Allthemodium Pickaxe"
+	quest.170E7E160F55310B.title: "§cAllthemodium Pickaxe"
 	quest.1770A562C6266E3B.quest_desc: [
 		"Radioactive fuel for reactors."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Uranium Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Uranium Ingot."
 	]
-	quest.1770A562C6266E3B.title: "Uranium"
+	quest.1770A562C6266E3B.title: "§cUranium"
 	quest.17736E84F80970F8.quest_desc: [
 		"Iron and nickel."
 		""
-		"§e§lHow to complete:§r Craft or make Invar Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Invar Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17736E84F80970F8.title: "Invar"
+	quest.17736E84F80970F8.title: "§cInvar"
 	quest.17C9C054BBA574B2.quest_desc: [
 		"A whole world of ore with no structures in the way."
 		""
-		"§e§lHow to complete:§r Travel to the Mining dimension. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Travel to the Mining dimension."
 	]
-	quest.17C9C054BBA574B2.title: "The Mining Dimension"
+	quest.17C9C054BBA574B2.title: "§cThe Mining Dimension"
 	quest.182DDF647F7B2D79.quest_desc: [
 		"A light-infused alloy."
 		""
-		"§e§lHow to complete:§r Craft or make Lumium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Lumium Ingot. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.182DDF647F7B2D79.title: "Lumium"
+	quest.182DDF647F7B2D79.title: "§cLumium"
 	quest.183B5A39566A99BE.quest_desc: [
-		"Process it like any other ore. More machines means more ingots."
+		"More machines means more ingots."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Raw Allthemodium Ore and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Raw Allthemodium Ore."
 	]
-	quest.183B5A39566A99BE.title: "Raw Allthemodium"
+	quest.183B5A39566A99BE.quest_subtitle: "Process it like any other ore."
+	quest.183B5A39566A99BE.title: "§cRaw Allthemodium"
 	quest.184DBB2986020E13.quest_desc: [
 		"Radiation shielding and batteries."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Lead Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Lead Ingot."
 	]
-	quest.184DBB2986020E13.title: "Lead"
+	quest.184DBB2986020E13.title: "§cLead"
 	quest.185A93B8E29605C0.quest_desc: [
-		"A block of each metal and the Alloy Paxel. You've dug to the bottom of everything."
+		"You've dug to the bottom of everything."
 		""
-		"§e§lHow to complete:§r Craft or make Block of Unobtainium, Block of Vibranium, Block of Allthemodium and Allthemodium Alloy Paxel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a block of every metal is proof you have finished the ore path."
+		""
+		"§e§lHow to complete:§r Craft Block of Unobtainium, Block of Vibranium, Block of Allthemodium and Allthemodium Alloy Paxel. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.185A93B8E29605C0.title: "Metal Master"
-	quest.18C01B7AAD296008.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Nickel Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.18C01B7AAD296008.title: "Nickel"
+	quest.185A93B8E29605C0.quest_subtitle: "A block of each metal and the Alloy Paxel."
+	quest.185A93B8E29605C0.title: "§cMetal Master"
+	quest.18C01B7AAD296008.quest_desc: ["§e§lHow to complete:§r Find or loot Nickel Ingot."]
+	quest.18C01B7AAD296008.title: "§cNickel"
 	quest.18F9F2237C09D5FA.quest_desc: [
-		"Mekanism is built on osmium. Mine plenty."
+		"Mine plenty."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Osmium Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Osmium Ingot."
 	]
-	quest.18F9F2237C09D5FA.title: "Osmium"
+	quest.18F9F2237C09D5FA.quest_subtitle: "Mekanism is built on osmium."
+	quest.18F9F2237C09D5FA.title: "§cOsmium"
 	quest.1AB6C4510B99D0F7.quest_desc: [
 		"Rubies, sapphires and peridot turn up in the Overworld too."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Ruby and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Ruby. §7(Optional)§r"
 	]
-	quest.1AB6C4510B99D0F7.title: "Gems"
+	quest.1AB6C4510B99D0F7.title: "§cGems"
 	quest.1B0D7432B2502C3D.quest_desc: [
 		"A good stack of the first special metal."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 9 x Allthemodium Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.1B0D7432B2502C3D.title: "Allthemodium Ingots"
-	quest.1B63CF54AB7DA5A2.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Sapphire and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.1B63CF54AB7DA5A2.title: "Sapphire"
-	quest.1BA8AD3C347810A2.quest_desc: [
-		"The Piglich is a Nether boss that drops this heart. Come prepared. It's a powerful crafting ingredient."
+		"§eWhy it matters:§r Allthemodium is the first step toward the special metals used by late gear."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Piglich Heart and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot 9 x Allthemodium Ingot."
 	]
-	quest.1BA8AD3C347810A2.title: "Piglich Heart"
+	quest.1B0D7432B2502C3D.title: "§cAllthemodium Ingots"
+	quest.1B63CF54AB7DA5A2.quest_desc: ["§e§lHow to complete:§r Find or loot Sapphire."]
+	quest.1B63CF54AB7DA5A2.title: "§cSapphire"
+	quest.1BA8AD3C347810A2.quest_desc: [
+		"Come prepared. It's a powerful crafting ingredient."
+		""
+		"§e§lHow to complete:§r Find or loot Piglich Heart. §7(Optional)§r"
+	]
+	quest.1BA8AD3C347810A2.quest_subtitle: "The Piglich is a Nether boss that drops this heart."
+	quest.1BA8AD3C347810A2.title: "§cPiglich Heart"
 	quest.1D0A358B3E692094.quest_desc: [
 		"Unobtainium and Vibranium, the toughest mix."
 		""
-		"§e§lHow to complete:§r Craft or make Unobtainium - Vibranium Alloy Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Unobtainium - Vibranium Alloy Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D0A358B3E692094.title: "Third Alloy"
+	quest.1D0A358B3E692094.title: "§cThird Alloy"
 	quest.1D31800682D15323.quest_desc: [
 		"Unobtainium and Allthemodium."
 		""
-		"§e§lHow to complete:§r Craft or make Unobtainium - Allthemodium Alloy Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Unobtainium - Allthemodium Alloy Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D31800682D15323.title: "Second Alloy"
+	quest.1D31800682D15323.title: "§cSecond Alloy"
 	quest.1DF2F8209FE532BD.quest_desc: [
 		"Crush ores into dust in the crafting grid for an early bonus."
 		""
-		"§e§lHow to complete:§r Craft or make Copper Ore Hammer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Copper Ore Hammer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DF2F8209FE532BD.title: "Ore Hammers"
+	quest.1DF2F8209FE532BD.title: "§cOre Hammers"
 	quest.1E5A546E32923B08.quest_desc: [
 		"Gold and silver."
 		""
-		"§e§lHow to complete:§r Craft or make Electrum Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Electrum Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1E5A546E32923B08.title: "Electrum"
+	quest.1E5A546E32923B08.title: "§cElectrum"
 	quest.1EA5C7C27092D4DE.quest_desc: [
-		"Vibranium ore is found in the Nether's deep layers and in The Other. You need an Allthemodium pickaxe to mine it."
+		"You need an Allthemodium pickaxe to mine it."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 9 x Vibranium Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 9 x Vibranium Ingot."
 	]
-	quest.1EA5C7C27092D4DE.title: "Vibranium"
+	quest.1EA5C7C27092D4DE.quest_subtitle: "Vibranium ore is found in the Nether's deep layers and in The Other."
+	quest.1EA5C7C27092D4DE.title: "§cVibranium"
 	quest.1EEAC24BCF894728.quest_desc: [
 		"You'll need a netherite pickaxe before you can mine Allthemodium ore."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Netherite Pickaxe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EEAC24BCF894728.title: "The Right Tool"
+	quest.1EEAC24BCF894728.title: "§cThe Right Tool"
 	quest.1F5DAAD78F8A6875.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Block of Vibranium and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Block of Vibranium. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1F5DAAD78F8A6875.title: "Vibranium Block"
+	quest.1F5DAAD78F8A6875.title: "§cVibranium Block"
 	quest.1F6C51FC59CBB345.quest_desc: [
 		"A rare metal."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Platinum Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Platinum Ingot."
 	]
-	quest.1F6C51FC59CBB345.title: "Platinum"
+	quest.1F6C51FC59CBB345.title: "§cPlatinum"
 	quest.209BD7F2E2606375.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Block of Allthemodium and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Block of Allthemodium. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.209BD7F2E2606375.title: "Allthemodium Block"
-	quest.20E9848AEAD25170.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Aluminum Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.20E9848AEAD25170.title: "Aluminum"
+	quest.209BD7F2E2606375.title: "§cAllthemodium Block"
+	quest.20E9848AEAD25170.quest_desc: ["§e§lHow to complete:§r Find or loot Aluminum Ingot."]
+	quest.20E9848AEAD25170.title: "§cAluminum"
 	quest.212F4719C0477B40.quest_desc: [
-		"Allthemodium ore generates deep underground, often near ancient cities and in the Mining dimension. It shows up as a glowing yellow ore."
+		"It shows up as a glowing yellow ore."
 		""
 		"§eTip:§r mine it with a netherite pickaxe, then process it in your best ore line."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Allthemodium Ore and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Allthemodium Ore."
 	]
-	quest.212F4719C0477B40.title: "Allthemodium Ore"
+	quest.212F4719C0477B40.quest_subtitle: "Allthemodium ore generates deep underground, often near ancient cities and in the Mining dimension."
+	quest.212F4719C0477B40.title: "§cAllthemodium Ore"
 	quest.2DBB9D9CDE331BD6.quest_desc: [
-		"Unobtainium ore is found in the End. You need a Vibranium pickaxe to mine it."
+		"You need a Vibranium pickaxe to mine it."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 9 x Unobtainium Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r Unobtainium is the rarest metal in the pack and the base for the top gear."
+		""
+		"§e§lHow to complete:§r Find or loot 9 x Unobtainium Ingot."
 	]
-	quest.2DBB9D9CDE331BD6.title: "Unobtainium"
+	quest.2DBB9D9CDE331BD6.quest_subtitle: "Unobtainium ore is found in the End."
+	quest.2DBB9D9CDE331BD6.title: "§cUnobtainium"
 	quest.38FFAEFB4C72AB05.quest_desc: [
-		"An empty void dimension. A blank canvas for huge builds."
+		"A blank canvas for huge builds."
 		""
-		"§e§lHow to complete:§r Travel to the Beyond. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Travel to the Beyond. §7(Optional)§r"
 	]
-	quest.38FFAEFB4C72AB05.title: "The Beyond"
+	quest.38FFAEFB4C72AB05.quest_subtitle: "An empty void dimension."
+	quest.38FFAEFB4C72AB05.title: "§cThe Beyond"
 	quest.3D2304D6DCA49438.quest_desc: [
-		"Allthemodium, Vibranium and Unobtainium are the strongest metals in the pack. Each lives in a different dimension and needs a stronger pickaxe than the last."
+		"Each lives in a different dimension and needs a stronger pickaxe than the last."
 		""
 		"§eThe path:§r netherite pickaxe, then Allthemodium (Overworld, deep), Vibranium (Nether) and Unobtainium (End). Along the way, the extra ores from All the Ores fuel every tech mod. Start with some raw iron."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Raw Iron and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Raw Iron."
 	]
-	quest.3D2304D6DCA49438.title: "Deep Metals"
+	quest.3D2304D6DCA49438.quest_subtitle: "Allthemodium, Vibranium and Unobtainium are the strongest metals in the pack."
+	quest.3D2304D6DCA49438.title: "§cDeep Metals"
 	quest.422A4C973C283EB5.quest_desc: [
 		"The top All the Ores alloy."
 		""
-		"§e§lHow to complete:§r Craft or make Enderium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Enderium Ingot. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.422A4C973C283EB5.title: "Enderium"
+	quest.422A4C973C283EB5.title: "§cEnderium"
 	quest.45B317AB0A033DFE.quest_desc: [
 		"AllTheCompressed squeezes blocks into denser versions to save space."
 		""
-		"§e§lHow to complete:§r Craft or make Diamond Block 3X and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Diamond Block 3X. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.45B317AB0A033DFE.title: "Compression"
-	quest.476DDCA2312D76C8.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Peridot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.476DDCA2312D76C8.title: "Peridot"
+	quest.45B317AB0A033DFE.title: "§cCompression"
+	quest.476DDCA2312D76C8.quest_desc: ["§e§lHow to complete:§r Find or loot Peridot."]
+	quest.476DDCA2312D76C8.title: "§cPeridot"
 	quest.5100CCFFA3DCEBE7.quest_desc: [
 		"Found in the Mining dimension's forests."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Ancient Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Ancient Sapling. §7(Optional)§r"
 	]
-	quest.5100CCFFA3DCEBE7.title: "Ancient Sapling"
+	quest.5100CCFFA3DCEBE7.title: "§cAncient Sapling"
 	quest.542D4B872D2D30ED.quest_desc: [
 		"Copper and nickel."
 		""
-		"§e§lHow to complete:§r Craft or make Constantan Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Constantan Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.542D4B872D2D30ED.title: "Constantan"
+	quest.542D4B872D2D30ED.title: "§cConstantan"
 	quest.5C5A9EB45D14F379.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Block of Piglich Hearts and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Block of Piglich Hearts. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.5C5A9EB45D14F379.title: "Heart Block"
+	quest.5C5A9EB45D14F379.title: "§cHeart Block"
 	quest.69C49375F2A31F3A.quest_desc: [
 		"Steel, bronze, electrum, invar and friends are made in machines. Steel shows up everywhere."
 		""
-		"§e§lHow to complete:§r Craft or make Steel Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Steel Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.69C49375F2A31F3A.title: "Alloys"
+	quest.69C49375F2A31F3A.title: "§cAlloys"
 	quest.6C8E17E3E4D34827.quest_desc: [
 		"A glowing alloy."
 		""
-		"§e§lHow to complete:§r Craft or make Signalum Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Signalum Ingot. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.6C8E17E3E4D34827.title: "Signalum"
+	quest.6C8E17E3E4D34827.title: "§cSignalum"
 	quest.7A6B8F358CD053F3.quest_desc: [
 		"A super-tool made from the alloys."
 		""
-		"§e§lHow to complete:§r Craft or make Allthemodium Alloy Pick and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Allthemodium Alloy Pick. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7A6B8F358CD053F3.title: "Alloy Pickaxe"
+	quest.7A6B8F358CD053F3.title: "§cAlloy Pickaxe"
 	quest.7F1E25E95A9679D2.quest_desc: [
 		"Pick, axe and shovel in one."
 		""
-		"§e§lHow to complete:§r Craft or make Allthemodium Alloy Paxel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r one tool does three jobs, so your hotbar gets room back."
+		""
+		"§e§lHow to complete:§r Craft Allthemodium Alloy Paxel. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7F1E25E95A9679D2.title: "Alloy Paxel"
+	quest.7F1E25E95A9679D2.title: "§cAlloy Paxel"
 }

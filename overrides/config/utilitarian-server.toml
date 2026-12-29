@@ -18,6 +18,10 @@ noRaiderEnabled = true
 # Default: 8
 # Range: > 1
 soundMufflerBlockRange = 8
+#How many blocks below a magnet it reaches, both to lift a block and to catch falling and rising blocks.
+# Default: 9
+# Range: 1 ~ 256
+magnetRange = 9
 #Enable Hoe planting module
 hoePlantingEnabled = true
 #Additional height for sugar cane and cactus when growing on snad

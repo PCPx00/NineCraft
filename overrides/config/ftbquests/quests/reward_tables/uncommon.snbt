@@ -224,6 +224,11 @@
 		{
 			id: "18D770654A484368"
 			item: {
+				components: {
+					"titanium:augments": {
+						Range: 1.0f
+					}
+				}
 				count: 1
 				id: "industrialforegoing:range_addon_tier_1"
 			}
@@ -358,22 +363,8 @@
 			}
 			weight: 3.0f
 		}
-		{
-			id: "582FC7E0EBF55658"
-			item: {
-				count: 1
-				id: "artifacts:running_shoes"
-			}
-			weight: 1.0f
-		}
-		{
-			id: "19EA02CAA6B6FB13"
-			item: {
-				count: 1
-				id: "artifacts:night_vision_goggles"
-			}
-			weight: 1.0f
-		}
+		{ id: "582FC7E0EBF55658", item: { components: { "relics:data": { abilities: { abilities: { runner: { stats: { jump_charge_bonus: { initialQuality: 5 }, max_speed_bonus: { initialQuality: 2 }, max_step_bonus: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:running_shoes" } }
+		{ id: "19EA02CAA6B6FB13", item: { components: { "relics:data": { abilities: { abilities: { vision: { stats: { amount: { initialQuality: 7 }, damage_bonus: { initialQuality: 3 }, miss_chance: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:night_vision_goggles" } }
 		{
 			count: 2
 			id: "6C6BE3091630A02E"

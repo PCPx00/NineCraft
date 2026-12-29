@@ -34,6 +34,12 @@
 	# Range: > 0
 	tick_delay = 20
 
+[team]
+	#if true, instead of providing individual loot per player, loot will be assigned based on teams. by default, the entity's scoreboard team will be used. if the player is not in a team, their own uuid will be used instead. [default: false]
+	team_loot = false
+	#the team resolver to use. by default, this is the standard minecraft scoreboard system. anyone not assigned to a scoreboard team will instead be considered in a team of just themselves. this value only needs to be set when using multiple team-based add-ons that provide teams with the same priority and you wish to specify which one you want to use. if blank or empty or the team resolver cannot be found, it will default to 'lootr:default' [default: blank]
+	pinned_team_resolver = ""
+
 [whitelist]
 	#configuration for specific whitelisting and blacklisting of dimensions, loot tables and modids
 	#list of dimensions (to the exclusion of all others) that loot chest should be replaced in (default: blank, allowing all dimensions, e.g., ["minecraft:overworld", "minecraft:the_end"])
@@ -48,10 +54,10 @@
 	modid_dimension_whitelist = []
 	#list of loot tables which shouldn't be converted (in the format of ["modid:loot_table", "othermodid:other_loot_table"])
 	loot_table_blacklist = []
-	#list of modids whose loot tables shouldn't be converted (in the format of ["modid", "other_modid"])
-	loot_modid_blacklist = []
 	#list of loot tables which will forcefully be converted even if they are included in the loot table blacklist or the problematic loot tables (format: see loot_table_blacklist)
 	loot_table_forced_whitelist = []
+	#list of modids whose loot tables shouldn't be converted (in the format of ["modid", "other_modid"])
+	loot_modid_blacklist = []
 
 [breaking]
 	#configuration options for breaking containers
@@ -125,9 +131,3 @@
 	start_refresh_while_ticking = true
 	#overriding refresh_loot_tables, refresh_modids and refresh_dimensions: all chests will refresh after being trapped for the first time
 	refresh_all = false
-
-[team]
-	#if true, instead of providing individual loot per player, loot will be assigned based on teams. by default, the entity's scoreboard team will be used. if the player is not in a team, their own uuid will be used instead. [default: false]
-	team_loot = false
-	#the team resolver to use. by default, this is the standard minecraft scoreboard system. anyone not assigned to a scoreboard team will instead be considered in a team of just themselves. this value only needs to be set when using multiple team-based add-ons that provide teams with the same priority and you wish to specify which one you want to use. if blank or empty or the team resolver cannot be found, it will default to 'lootr:default' [default: blank]
-	pinned_team_resolver = ""

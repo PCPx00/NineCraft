@@ -2,95 +2,105 @@
 	quest.102FB667A4784D30.quest_desc: [
 		"Quantum armor ignores almost all damage."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Helmet and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Helmet. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.102FB667A4784D30.title: "Quantum Helmet"
+	quest.102FB667A4784D30.title: "§6Quantum Helmet"
 	quest.11FFB50DF7AD5D6A.quest_desc: [
 		"Crushed from ultradense matter."
 		""
-		"§e§lHow to complete:§r Craft or make Singularity and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Singularity. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11FFB50DF7AD5D6A.title: "Singularity"
+	quest.11FFB50DF7AD5D6A.title: "§6Singularity"
 	quest.14576BBCF335C5EF.quest_desc: [
-		"MI's own nuke. Obviously, don't."
+		"Obviously, don't."
 		""
-		"§e§lHow to complete:§r Craft or make Nuke and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Nuke. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.14576BBCF335C5EF.title: "Nuke"
+	quest.14576BBCF335C5EF.quest_subtitle: "MI's own nuke."
+	quest.14576BBCF335C5EF.title: "§6Nuke"
 	quest.14C5C4B8F9C600E2.quest_desc: [
 		"The best hull."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Machine Hull and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Machine Hull. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14C5C4B8F9C600E2.title: "Quantum Hull"
+	quest.14C5C4B8F9C600E2.title: "§6Quantum Hull"
 	quest.1529CE6694656A30.quest_desc: [
 		"Lossless power for the biggest machines."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Superconductor Cable and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Superconductor Cable. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1529CE6694656A30.title: "Superconductor Cable"
+	quest.1529CE6694656A30.title: "§6Superconductor Cable"
 	quest.166A13E0722E4972.quest_desc: [
-		"The full quantum set and sword. Nothing in Nine Craft can touch you now."
+		"Nothing in Nine Craft can touch you now."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Helmet, Quantum Chestplate, Quantum Leggings, Quantum Boots and Quantum Sword and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r the full set is your proof you finished Modern Industrialization."
+		""
+		"§e§lHow to complete:§r Craft Quantum Helmet, Quantum Chestplate, Quantum Leggings, Quantum Boots and Quantum Sword. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.166A13E0722E4972.title: "Industrialization Mastered"
+	quest.166A13E0722E4972.quest_subtitle: "The full quantum set and sword."
+	quest.166A13E0722E4972.title: "§6Industrialization Mastered"
 	quest.183104511C4C1C11.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Quantum Leggings and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Leggings. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.183104511C4C1C11.title: "Quantum Leggings"
+	quest.183104511C4C1C11.title: "§6Quantum Leggings"
 	quest.1ADE747E27779F6A.quest_desc: [
 		"The heart of quantum circuits."
 		""
-		"§e§lHow to complete:§r Craft or make Qubit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Qubit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1ADE747E27779F6A.title: "Qubit"
+	quest.1ADE747E27779F6A.title: "§6Qubit"
 	quest.1D6A75489A917CFA.quest_desc: [
 		"The last word in melee."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Sword and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.1D6A75489A917CFA.title: "Quantum Sword"
-	quest.1DC18187A5A31F0D.quest_desc: [
-		"MI's Fusion Reactor is the biggest multiblock in the mod. It takes helium-3 and deuterium or tritium and makes power at a huge scale. The guidebook has the full shape; build it one layer at a time."
+		"§eWhy it matters:§r a quantum sword is the strongest melee weapon in the pack."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Sword. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DC18187A5A31F0D.title: "Fusion Reactor"
+	quest.1D6A75489A917CFA.title: "§6Quantum Sword"
+	quest.1DC18187A5A31F0D.quest_desc: [
+		"It takes helium-3 and deuterium or tritium and makes power at a huge scale. The guidebook has the full shape; build it one layer at a time."
+		""
+		"§e§lHow to complete:§r Craft Quantum Upgrade. Hover it in JEI and press §eR§r for the recipe."
+	]
+	quest.1DC18187A5A31F0D.quest_subtitle: "MI's Fusion Reactor is the biggest multiblock in the mod."
+	quest.1DC18187A5A31F0D.title: "§6Fusion Reactor"
 	quest.1DFCC8A4CACEB02C.quest_desc: [
 		"The top circuit."
 		""
-		"§e§lHow to complete:§r Craft or make Quantum Circuit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r quantum circuits are needed for the top Modern Industrialization machines."
+		""
+		"§e§lHow to complete:§r Craft Quantum Circuit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DFCC8A4CACEB02C.title: "Quantum Circuit"
+	quest.1DFCC8A4CACEB02C.title: "§6Quantum Circuit"
 	quest.1E53CC6C038F15B4.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Quantum Boots and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Boots. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1E53CC6C038F15B4.title: "Quantum Boots"
+	quest.1E53CC6C038F15B4.title: "§6Quantum Boots"
 	quest.1EF9E15230B92E02.quest_desc: [
 		"Fusion fuel."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Helium 3 Bucket and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Helium 3 Bucket."
 	]
-	quest.1EF9E15230B92E02.title: "Helium-3"
+	quest.1EF9E15230B92E02.title: "§6Helium-3"
 	quest.23605CD4BFE68AFA.quest_desc: [
-		"The Endgame is the long final stretch of MI. Quantum circuits, fusion and quantum armor. Each quest here is a real project, so take your time."
+		"Quantum circuits, fusion and quantum armor. Each quest here is a real project, so take your time."
 		""
 		"Start with a couple of processing units from the Digital Age."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Processing Unit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Processing Unit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.23605CD4BFE68AFA.title: "Quantum Leap"
+	quest.23605CD4BFE68AFA.quest_subtitle: "The Endgame is the long final stretch of MI."
+	quest.23605CD4BFE68AFA.title: "§6Quantum Leap"
 	quest.2FC3CA3B9588AD66.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Highly Advanced Item Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Highly Advanced Item Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2FC3CA3B9588AD66.title: "Highly Advanced Hatches"
+	quest.2FC3CA3B9588AD66.title: "§6Highly Advanced Hatches"
 	quest.3F35A0F56B75A1D0.quest_desc: [
 		"More fusion fuel."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Tritium Bucket and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Tritium Bucket. §7(Optional)§r"
 	]
-	quest.3F35A0F56B75A1D0.title: "Tritium"
+	quest.3F35A0F56B75A1D0.title: "§6Tritium"
 	quest.40FDA8A9FADEA158.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -103,19 +113,19 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.40FDA8A9FADEA158.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.40FDA8A9FADEA158.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.40FDA8A9FADEA158.title: "§6Nine Craft§r - Quest Book Notice"
 	quest.5C2633FAF48624F7.quest_desc: [
 		"The best energy hatch."
 		""
-		"§e§lHow to complete:§r Craft or make SV Energy Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft SV Energy Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5C2633FAF48624F7.title: "Superconductor Hatch"
+	quest.5C2633FAF48624F7.title: "§6Superconductor Hatch"
 	quest.7644F5C399530A78.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Quantum Circuit Board and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Circuit Board. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7644F5C399530A78.title: "Quantum Circuit Board"
+	quest.7644F5C399530A78.title: "§6Quantum Circuit Board"
 	quest.77AF4598B4C8C6A9.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Quantum Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quantum Chestplate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.77AF4598B4C8C6A9.title: "Quantum Chestplate"
+	quest.77AF4598B4C8C6A9.title: "§6Quantum Chestplate"
 }

@@ -1,6 +1,6 @@
 # 📜 Nine Craft Changelog
 
-## v2.7.1
+## v2.7.5
 
 **Minecraft 1.21.1 | NeoForge 21.1.268 | 524 mods | 50 quest chapters | 2,300+ quests**
 

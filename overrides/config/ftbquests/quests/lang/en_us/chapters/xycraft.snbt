@@ -2,67 +2,69 @@
 	quest.0EB77EA04DCCB2E8.quest_desc: [
 		"Plants and harvests crops."
 		""
-		"§e§lHow to complete:§r Craft or make Planter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Planter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0EB77EA04DCCB2E8.title: "Planter"
+	quest.0EB77EA04DCCB2E8.title: "§cPlanter"
 	quest.0F85EC8F62F3C4C9.quest_desc: [
 		"The start of every XyCraft machine."
 		""
-		"§e§lHow to complete:§r Craft or make Machine Base and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Machine Base. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0F85EC8F62F3C4C9.title: "Machine Base"
+	quest.0F85EC8F62F3C4C9.title: "§cMachine Base"
 	quest.13045CC903F6B825.quest_desc: [
 		"Controls fluid flow."
 		""
-		"§e§lHow to complete:§r Craft or make Valve and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Valve. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.13045CC903F6B825.title: "Valve"
+	quest.13045CC903F6B825.title: "§cValve"
 	quest.135112838A246832.quest_desc: [
 		"A decorative stone."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Kivi and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot 16 x Kivi. §7(Optional)§r"
 	]
-	quest.135112838A246832.title: "Kivi"
+	quest.135112838A246832.title: "§cKivi"
 	quest.13835EEE743A3318.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot 8 x Xychorium Gem Green and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Xychorium Gem Green."
 	]
-	quest.13835EEE743A3318.title: "Green Xychorium"
+	quest.13835EEE743A3318.title: "§cGreen Xychorium"
 	quest.146E1D73BC23AD65.quest_desc: [
 		"Lets items in and out of a machine."
 		""
-		"§e§lHow to complete:§r Craft or make Port Item and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Port Item. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.146E1D73BC23AD65.title: "Item Port"
+	quest.146E1D73BC23AD65.title: "§cItem Port"
 	quest.16E2C27D3DF3EBF5.quest_desc: [
 		"Glowing decorative blocks."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Lamp Cube White and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft 4 x Lamp Cube White. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.16E2C27D3DF3EBF5.title: "XyCraft Lamps"
+	quest.16E2C27D3DF3EBF5.title: "§cXyCraft Lamps"
 	quest.1AEEC1025447CB1C.quest_desc: [
 		"Picks up items in range."
 		""
-		"§e§lHow to complete:§r Craft or make Collector and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Collector. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1AEEC1025447CB1C.title: "Collector"
+	quest.1AEEC1025447CB1C.title: "§cCollector"
 	quest.1BFA8E7C9ADCCBE2.quest_desc: [
 		"Compact your crystals into blocks."
 		""
-		"§e§lHow to complete:§r Craft or make Xychorium Storage Blue and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Xychorium Storage Blue. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1BFA8E7C9ADCCBE2.title: "Crystal Storage"
+	quest.1BFA8E7C9ADCCBE2.title: "§cCrystal Storage"
 	quest.1D4134D55B235CEF.quest_desc: [
 		"Deletes items."
 		""
-		"§e§lHow to complete:§r Craft or make Void Container and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Void Container. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1D4134D55B235CEF.title: "Void Container"
+	quest.1D4134D55B235CEF.title: "§cVoid Container"
 	quest.1D94F146BC778910.quest_desc: [
 		"Fabricator, planter and collector all running."
 		""
-		"§e§lHow to complete:§r Craft or make Fabricator, Planter and Collector and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r the full set marks the end of the XyCraft path."
+		""
+		"§e§lHow to complete:§r Craft Fabricator, Planter and Collector. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D94F146BC778910.title: "XyCraft Mastered"
+	quest.1D94F146BC778910.title: "§cXyCraft Mastered"
 	quest.1DB8A82D40F69F70.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -75,57 +77,60 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.1DB8A82D40F69F70.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.1DB8A82D40F69F70.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.1DB8A82D40F69F70.title: "§cNine Craft§r - Quest Book Notice"
 	quest.1EFD4D20DF9CDFB3.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot 8 x Xychorium Gem Red and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Xychorium Gem Red."
 	]
-	quest.1EFD4D20DF9CDFB3.title: "Red Xychorium"
+	quest.1EFD4D20DF9CDFB3.title: "§cRed Xychorium"
 	quest.1FC47724CF590F91.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot 8 x Xychorium Gem Dark and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Xychorium Gem Dark."
 	]
-	quest.1FC47724CF590F91.title: "Dark Xychorium"
+	quest.1FC47724CF590F91.title: "§cDark Xychorium"
 	quest.2764DF4E965590D6.quest_desc: [
 		"Creates water."
 		""
-		"§e§lHow to complete:§r Craft or make Hydro Pump and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Hydro Pump. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2764DF4E965590D6.title: "Hydro Pump"
+	quest.2764DF4E965590D6.title: "§cHydro Pump"
 	quest.3A3CA4923A058F41.quest_desc: [
 		"Pulls items from containers."
 		""
-		"§e§lHow to complete:§r Craft or make Extractor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Extractor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3A3CA4923A058F41.title: "Extractor"
+	quest.3A3CA4923A058F41.title: "§cExtractor"
 	quest.4E86B46D02CE85A9.quest_desc: [
 		"A heat source for machines."
 		""
-		"§e§lHow to complete:§r Craft or make Ignition Plate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ignition Plate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4E86B46D02CE85A9.title: "Ignition Plate"
+	quest.4E86B46D02CE85A9.title: "§cIgnition Plate"
 	quest.64FD5C99709C8392.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Port Fluid and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Port Fluid. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.64FD5C99709C8392.title: "Fluid Port"
+	quest.64FD5C99709C8392.title: "§cFluid Port"
 	quest.68EB4F20CEA24E5F.quest_desc: [
-		"XyCraft is about Xychorium crystals in five colors and the machines they power. Each color is found in its own ore, and the machines snap together with ports and valves."
+		"Each color is found in its own ore, and the machines snap together with ports and valves."
 		""
 		"Start with some glowstone. It's used in XyCraft lamps."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 8 x Glowstone Dust and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Glowstone Dust."
 	]
-	quest.68EB4F20CEA24E5F.title: "Colorful Crystals"
+	quest.68EB4F20CEA24E5F.quest_subtitle: "XyCraft is about Xychorium crystals in five colors and the machines they power."
+	quest.68EB4F20CEA24E5F.title: "§cColorful Crystals"
 	quest.6C3F68A2E7C58115.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot 8 x Xychorium Gem Light and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Xychorium Gem Light."
 	]
-	quest.6C3F68A2E7C58115.title: "Light Xychorium"
+	quest.6C3F68A2E7C58115.title: "§cLight Xychorium"
 	quest.7CF9FCDD95352B6C.quest_desc: [
 		"An auto-crafting machine."
 		""
-		"§e§lHow to complete:§r Craft or make Fabricator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r auto-crafting saves you from crafting each machine by hand."
+		""
+		"§e§lHow to complete:§r Craft Fabricator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7CF9FCDD95352B6C.title: "Fabricator"
+	quest.7CF9FCDD95352B6C.title: "§cFabricator"
 	quest.7F2E88A33C6D66C8.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot 8 x Xychorium Gem Blue and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Xychorium Gem Blue."
 	]
-	quest.7F2E88A33C6D66C8.title: "Blue Xychorium"
+	quest.7F2E88A33C6D66C8.title: "§cBlue Xychorium"
 }

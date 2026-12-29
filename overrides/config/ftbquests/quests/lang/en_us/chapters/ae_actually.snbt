@@ -1,10 +1,11 @@
 {
 	quest.1286C6226BA32C14.quest_desc: [
-		"Turns stone into ores. Slowly."
+		"Slowly."
 		""
-		"§e§lHow to complete:§r Craft or make Lens of the Miner and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Lens of the Miner. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1286C6226BA32C14.title: "Lens of the Miner"
+	quest.1286C6226BA32C14.quest_subtitle: "Turns stone into ores."
+	quest.1286C6226BA32C14.title: "§2Lens of the Miner"
 	quest.13326F08E3DEDE81.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -17,67 +18,71 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.13326F08E3DEDE81.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.13326F08E3DEDE81.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.13326F08E3DEDE81.title: "§2Nine Craft§r - Quest Book Notice"
 	quest.14A22643FA544065.quest_desc: [
 		"Pulls enchantments off items."
 		""
-		"§e§lHow to complete:§r Craft or make Lens of Disenchanting and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Lens of Disenchanting. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.14A22643FA544065.title: "Lens of Disenchanting"
+	quest.14A22643FA544065.title: "§2Lens of Disenchanting"
 	quest.15E204F77D2313D1.quest_desc: [
-		"§eHow:§r place the Reconstructor facing a block or with items dropped in front of it. Give it power and a redstone pulse, and it converts what it hits (iron into restonia crystals, for example). Check JEI for all conversions."
+		"Give it power and a redstone pulse, and it converts what it hits (iron into restonia crystals, for example). Check JEI for all conversions."
 		""
-		"§e§lHow to complete:§r Craft or make Atomic Reconstructor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Atomic Reconstructor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15E204F77D2313D1.title: "Atomic Reconstructor"
+	quest.15E204F77D2313D1.quest_subtitle: "§eHow:§r place the Reconstructor facing a block or with items dropped in front of it."
+	quest.15E204F77D2313D1.title: "§2Atomic Reconstructor"
 	quest.1C3A3034A6BCCEFD.quest_desc: [
 		"A simple generator."
 		""
-		"§e§lHow to complete:§r Craft or make Coal Generator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Coal Generator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1C3A3034A6BCCEFD.title: "Coal Generator"
+	quest.1C3A3034A6BCCEFD.title: "§2Coal Generator"
 	quest.1D0E70B89F98AAC5.quest_desc: [
 		"Brew coffee with buffs."
 		""
-		"§e§lHow to complete:§r Craft or make Coffee Maker and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Coffee Maker. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1D0E70B89F98AAC5.title: "Coffee Machine"
+	quest.1D0E70B89F98AAC5.title: "§2Coffee Machine"
 	quest.1D4F31D941359935.quest_desc: [
 		"Made in the reconstructor."
 		""
-		"§e§lHow to complete:§r Craft or make Void Crystal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Void Crystal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D4F31D941359935.title: "Void Crystal"
+	quest.1D4F31D941359935.title: "§2Void Crystal"
 	quest.3A6379E31AE01B0D.quest_desc: [
 		"The beam hurts anything it touches."
 		""
-		"§e§lHow to complete:§r Craft or make Lens of Certain Death and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Lens of Certain Death. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.3A6379E31AE01B0D.title: "Lens of Certain Death"
+	quest.3A6379E31AE01B0D.title: "§2Lens of Certain Death"
 	quest.3D6F138AB0855D0E.quest_desc: [
 		"Kills mobs and gives XP."
 		""
-		"§e§lHow to complete:§r Craft or make Lens of the Killer (WIP) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Lens of the Killer (WIP). Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.3D6F138AB0855D0E.title: "Lens of the Killer"
+	quest.3D6F138AB0855D0E.title: "§2Lens of the Killer"
 	quest.6043B6C2F0170013.quest_desc: [
 		"A reconstructor, a pile of void crystals and the miner lens."
 		""
-		"§e§lHow to complete:§r Craft or make Atomic Reconstructor, 16 x Void Crystal and Lens of the Miner and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r the reconstructor and miner lens are the endgame for this mod."
+		""
+		"§e§lHow to complete:§r Craft Atomic Reconstructor, 16 x Void Crystal and Lens of the Miner. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6043B6C2F0170013.title: "Actually Mastered"
+	quest.6043B6C2F0170013.title: "§2Actually Mastered"
 	quest.67FD45905267692C.quest_desc: [
-		"Actually Additions is a collection of handy machines. The Atomic Reconstructor is its heart: a laser that changes blocks and items into new ones."
+		"The Atomic Reconstructor is its heart: a laser that changes blocks and items into new ones."
 		""
 		"Start by making a coal block to feed your first generator."
 		""
-		"§e§lHow to complete:§r Craft or make Block of Coal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Block of Coal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.67FD45905267692C.title: "Lasers and Lenses"
+	quest.67FD45905267692C.quest_subtitle: "Actually Additions is a collection of handy machines."
+	quest.67FD45905267692C.title: "§2Lasers and Lenses"
 	quest.78954ACD74C3DCF8.quest_desc: [
 		"A new ore used in many recipes."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Black Quartz and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Black Quartz."
 	]
-	quest.78954ACD74C3DCF8.title: "Black Quartz"
+	quest.78954ACD74C3DCF8.title: "§2Black Quartz"
 }

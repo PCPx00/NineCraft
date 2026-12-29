@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "24111DFB76D89B17"
 			image: "ninecraft:textures/quests/titles/hnn.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:hostilenetworks:sim_chamber"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 6.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:hostilenetworks:loot_fabricator"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 19.5d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:hostilenetworks:deep_learner"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 8.0d
-			y: 15.5d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:hostilenetworks:prediction_matrix"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 19.5d
-			y: 11.0d
-		}
-		{
 			height: 1.0d
+			id: "61B2F0CB6384D441"
 			image: "ninecraft:textures/quests/tiers/hnn_0.png"
 			rotation: 0.0d
 			width: 8.0d
@@ -66,11 +28,56 @@
 		}
 		{
 			height: 1.0d
+			id: "3DE5D8BB167923E7"
 			image: "ninecraft:textures/quests/tiers/hnn_1.png"
 			rotation: 0.0d
 			width: 7.5d
 			x: 2.5d
-			y: 5.5d
+			y: 7.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "7B0D252BBD1C5C25"
+			image: "ninecraft:textures/quests/sigils/hnn.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 7.8596d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1FF2793764D41C87"
+			image: "ninecraft:textures/quests/sigils/hnn.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "36C9FEA4B16D3D1B"
+			image: "ninecraft:textures/quests/sigils/hnn.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 17.0d
+			y: 14.25d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "17B319046F550A58"
+			image: "ninecraft:textures/quests/sigils/hnn.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 6.0d
+			y: 7.375d
 		}
 	]
 	order_index: 4
@@ -96,42 +103,30 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1612BFD77B29322D"
-					item: {
-						count: 1
-						id: "minecraft:rotten_flesh"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 0.0d
+			tasks: [{
+				count: 16L
+				id: "1612BFD77B29322D"
+				item: { count: 1, id: "minecraft:rotten_flesh" }
+				type: "item"
+			}]
+			x: 0.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["1E736E5740B2E9FD"]
 			id: "702C507DE95BEF78"
-			rewards: [
-				{
-					id: "162DBF615EE007AA"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "21284A12F7B4973D"
-					item: {
-						count: 1
-						id: "hostilenetworks:blank_data_model"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 1.5d
+			rewards: [{
+				id: "162DBF615EE007AA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "21284A12F7B4973D"
+				item: { count: 1, id: "hostilenetworks:blank_data_model" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["702C507DE95BEF78"]
@@ -152,41 +147,29 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "1530667C42E680A0"
-					item: {
-						count: 1
-						id: "hostilenetworks:deep_learner"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1530667C42E680A0"
+				item: { count: 1, id: "hostilenetworks:deep_learner" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["146E426A5556F7F4"]
 			id: "7FD1D026C43A3C32"
-			rewards: [
-				{
-					id: "1B67A7671AF0B557"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1ED0D8D2F8FE821B"
-					item: {
-						count: 1
-						id: "hostilenetworks:data_model"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 2.0d
+			rewards: [{
+				id: "1B67A7671AF0B557"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1ED0D8D2F8FE821B"
+				item: { count: 1, id: "hostilenetworks:data_model" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1E736E5740B2E9FD"]
@@ -207,232 +190,175 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "136FC1FA8022D129"
-					item: {
-						count: 1
-						id: "hostilenetworks:prediction_matrix"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
-			y: 3.0d
+			tasks: [{
+				count: 16L
+				id: "136FC1FA8022D129"
+				item: { count: 1, id: "hostilenetworks:prediction_matrix" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["7FD1D026C43A3C32", "76C1FEF04769B697"]
-			id: "11E756BF1DF39A16"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "15645DFD4A3A4CBD"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
+			dependencies: [
+				"7FD1D026C43A3C32"
+				"76C1FEF04769B697"
 			]
+			hide_dependency_lines: true
+			id: "11E756BF1DF39A16"
+			rewards: [{
+				id: "15645DFD4A3A4CBD"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "11B6195F420818FA"
-					item: {
-						count: 1
-						id: "hostilenetworks:sim_chamber"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 9.5d
+			tasks: [{
+				id: "11B6195F420818FA"
+				item: { count: 1, id: "hostilenetworks:sim_chamber" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 11.75d
 		}
 		{
 			dependencies: ["11E756BF1DF39A16"]
 			id: "11343448301F756D"
-			rewards: [
-				{
-					id: "3C86E7E4198250D5"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-			]
-			tasks: [
-				{
-					id: "1F92E102ACFEB1F6"
-					item: {
-						count: 1
-						id: "hostilenetworks:overworld_prediction"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.0d
+			rewards: [{
+				id: "3C86E7E4198250D5"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1F92E102ACFEB1F6"
+				item: { count: 1, id: "hostilenetworks:overworld_prediction" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.75d
 		}
 		{
 			dependencies: ["11E756BF1DF39A16"]
 			id: "03CDC222DC26F601"
-			rewards: [
-				{
-					id: "7AFE702A56DDD1CC"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-			]
-			tasks: [
-				{
-					id: "72F263FF395F776E"
-					item: {
-						count: 1
-						id: "hostilenetworks:nether_prediction"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 8.5d
+			rewards: [{
+				id: "7AFE702A56DDD1CC"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "72F263FF395F776E"
+				item: { count: 1, id: "hostilenetworks:nether_prediction" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 9.25d
 		}
 		{
 			dependencies: ["11E756BF1DF39A16"]
 			id: "1F8D7EF61A80F0B9"
-			rewards: [
-				{
-					id: "6FA9BDD6C9794F49"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-			]
-			tasks: [
-				{
-					id: "42310426A685F5B9"
-					item: {
-						count: 1
-						id: "hostilenetworks:end_prediction"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 10.5d
+			rewards: [{
+				id: "6FA9BDD6C9794F49"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "42310426A685F5B9"
+				item: { count: 1, id: "hostilenetworks:end_prediction" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 14.25d
 		}
 		{
 			dependencies: ["11343448301F756D"]
 			id: "1ACB8341201F71E2"
-			rewards: [
-				{
-					id: "5DA9D3A4C8F0F2BE"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1EC74F6BA86C054E"
-					item: {
-						count: 1
-						id: "hostilenetworks:loot_fabricator"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5DA9D3A4C8F0F2BE"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EC74F6BA86C054E"
+				item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 7.5d
+			y: 11.75d
 		}
 		{
 			dependencies: ["1ACB8341201F71E2"]
 			id: "3A1643E0370D4994"
-			rewards: [
-				{
-					id: "5D7DE163124BAE46"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-			]
+			rewards: [{
+				id: "5D7DE163124BAE46"
+				type: "xp_levels"
+				xp_levels: 9
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "241FFEC1633DE2B1"
-					item: {
-						count: 1
-						id: "minecraft:nether_star"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 7.5d
-			y: 7.0d
+			tasks: [{
+				count: 4L
+				id: "241FFEC1633DE2B1"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 14.25d
 		}
 		{
 			dependencies: ["1ACB8341201F71E2"]
 			id: "152211B8FDDC4831"
 			optional: true
-			rewards: [
-				{
-					id: "175B02E5884350AD"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4E61B7B337EF94E9"
-					item: {
-						count: 1
-						id: "hostilenetworks:data_center"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 8.5d
+			rewards: [{
+				id: "175B02E5884350AD"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E61B7B337EF94E9"
+				item: { count: 1, id: "hostilenetworks:data_center" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.75d
 		}
 		{
 			dependencies: ["11E756BF1DF39A16"]
+			hide_dependency_lines: true
 			id: "0242C0C26A96FD89"
 			optional: true
-			rewards: [
-				{
-					id: "3CE9685DF4EB6860"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1FE4C60E23AA62DD"
-					item: {
-						count: 1
-						id: "grimsoul:simulation_chamber"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 12.0d
+			rewards: [{
+				id: "3CE9685DF4EB6860"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FE4C60E23AA62DD"
+				item: { count: 1, id: "grimsoul:simulation_chamber" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 9.25d
 		}
 		{
 			dependencies: ["785D2111B0D47DFB"]
 			id: "146E426A5556F7F4"
-			rewards: [
-				{
-					id: "25879E95E1FA6939"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:zombie"
-					id: "585226191E55B72A"
-					type: "kill"
-					value: 20L
-				}
-			]
-			x: 7.5d
-			y: 2.0d
+			rewards: [{
+				id: "25879E95E1FA6939"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "585226191E55B72A"
+				type: "kill"
+				value: 20L
+			}]
+			x: 7.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7FD1D026C43A3C32"]
@@ -443,81 +369,76 @@
 					type: "xp_levels"
 					xp_levels: 3
 				}
-			]
-			tasks: [
 				{
-					entity: "minecraft:blaze"
-					id: "68F8221C4EBCD9EB"
-					type: "kill"
-					value: 10L
+					id: "1C401FAD542B1F1C"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 12.5d
-			y: 0.0d
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:blaze"
+				id: "68F8221C4EBCD9EB"
+				type: "kill"
+				value: 10L
+			}]
+			x: 11.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7FD1D026C43A3C32"]
 			id: "7A29850F0A1E37CB"
-			rewards: [
-				{
-					id: "149AF4641A32AD06"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:enderman"
-					id: "19EE36A287645613"
-					type: "kill"
-					value: 10L
-				}
-			]
-			x: 12.5d
-			y: 2.0d
+			rewards: [{
+				id: "149AF4641A32AD06"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "19EE36A287645613"
+				type: "kill"
+				value: 10L
+			}]
+			x: 9.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7FD1D026C43A3C32"]
 			id: "142B8DD5DE97F83C"
-			rewards: [
-				{
-					id: "113F532BA777F837"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:wither_skeleton"
-					id: "195A330C382300FF"
-					type: "kill"
-					value: 10L
-				}
-			]
-			x: 12.5d
-			y: 3.5d
+			rewards: [{
+				id: "113F532BA777F837"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				id: "195A330C382300FF"
+				type: "kill"
+				value: 10L
+			}]
+			x: 9.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1F8D7EF61A80F0B9"]
 			id: "7211EACA6B9BEE33"
 			optional: true
-			rewards: [
-				{
-					id: "7B3613D0DA405948"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:ender_dragon"
-					id: "13288237644C697D"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 5.0d
-			y: 11.0d
+			rewards: [{
+				id: "7B3613D0DA405948"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "13288237644C697D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 14.25d
 		}
 		{
 			dependencies: ["152211B8FDDC4831"]
@@ -528,19 +449,19 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "133B92742674C81F"
-					item: {
-						count: 1
-						id: "hostilenetworks:data_center_io_port"
-					}
-					type: "item"
+					id: "1053B56269A19DD8"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 10.0d
-			y: 8.0d
+			tasks: [{
+				id: "133B92742674C81F"
+				item: { count: 1, id: "hostilenetworks:data_center_io_port" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -549,46 +470,35 @@
 				"03CDC222DC26F601"
 				"1F8D7EF61A80F0B9"
 			]
-			id: "112E0C9F4CFA7882"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "58E39BA213CEF381"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			id: "112E0C9F4CFA7882"
+			rewards: [{
+				id: "58E39BA213CEF381"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "1BA9BB27BF845DED"
-					item: {
-						count: 1
-						id: "hostilenetworks:data_center"
-					}
+					item: { count: 1, id: "hostilenetworks:data_center" }
 					type: "item"
 				}
 				{
 					id: "16EF7672F3D3EF2A"
-					item: {
-						count: 1
-						id: "hostilenetworks:loot_fabricator"
-					}
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
 					type: "item"
 				}
 				{
-					id: "55B0F36D7A81C97B"
-					item: {
-						count: 1
-						id: "hostilenetworks:sim_chamber"
-					}
-					type: "item"
 					count: 4L
+					id: "55B0F36D7A81C97B"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 6.0d
+			x: 11.5d
+			y: 12.0d
 		}
 		{
 			icon: {
@@ -600,12 +510,10 @@
 			id: "6BB0D00BB5A7DF36"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "19D258C0294B8744"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "19D258C0294B8744"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

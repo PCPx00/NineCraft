@@ -2,59 +2,59 @@
 	quest.1065ED750E75A007.quest_desc: [
 		"They come for you when you don't sleep."
 		""
-		"§e§lHow to complete:§r Kill 5 x Phantom. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 5 x Phantom."
 	]
-	quest.1065ED750E75A007.title: "Phantoms"
+	quest.1065ED750E75A007.title: "§fPhantoms"
 	quest.107E437769DB3F98.quest_desc: [
 		"The monument's boss."
 		""
-		"§e§lHow to complete:§r Kill Elder Guardian. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Elder Guardian."
 	]
-	quest.107E437769DB3F98.title: "Elder Guardian"
+	quest.107E437769DB3F98.title: "§fElder Guardian"
 	quest.118EE28830B87DAF.quest_desc: [
 		"A raid heavy-hitter."
 		""
-		"§e§lHow to complete:§r Kill Ravager. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Ravager."
 	]
-	quest.118EE28830B87DAF.title: "Ravager"
+	quest.118EE28830B87DAF.title: "§fRavager"
 	quest.13B2BE3463158BCE.quest_desc: [
-		"Don't look them in the eye. Unless you're ready."
+		"Unless you're ready."
 		""
-		"§e§lHow to complete:§r Kill 10 x Enderman. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Enderman."
 	]
-	quest.13B2BE3463158BCE.title: "Endermen"
+	quest.13B2BE3463158BCE.quest_subtitle: "Don't look them in the eye."
+	quest.13B2BE3463158BCE.title: "§fEndermen"
 	quest.141685E0BE13577C.quest_desc: [
 		"Ocean monument guards."
 		""
-		"§e§lHow to complete:§r Kill 10 x Guardian. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Guardian."
 	]
-	quest.141685E0BE13577C.title: "Guardians"
+	quest.141685E0BE13577C.title: "§fGuardians"
 	quest.147060482BAC2061.quest_desc: [
-		"Gate pearls open portals that spawn waves of mobs. Survive every wave for loot."
+		"Survive every wave for loot."
 		""
-		"§e§lHow to complete:§r Craft or make Gate Pearl and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r gateways give loot in waves, so you can earn gear without searching."
+		""
+		"§e§lHow to complete:§r Craft Gate Pearl. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.147060482BAC2061.title: "Gateways"
-	quest.1679588A12CF1EA7.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Husk. The quest completes on its own as soon as you do it."
-	]
-	quest.1679588A12CF1EA7.title: "Husks"
+	quest.147060482BAC2061.quest_subtitle: "Gate pearls open portals that spawn waves of mobs."
+	quest.147060482BAC2061.title: "§fGateways"
+	quest.1679588A12CF1EA7.quest_desc: ["§e§lHow to complete:§r Kill 10 x Husk."]
+	quest.1679588A12CF1EA7.title: "§fHusks"
 	quest.16A30293DDF2D533.quest_desc: [
 		"Found in trial chambers."
 		""
-		"§e§lHow to complete:§r Kill 5 x Breeze. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 5 x Breeze."
 	]
-	quest.16A30293DDF2D533.title: "Breezes"
-	quest.16C69D57754244ED.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Blaze. The quest completes on its own as soon as you do it."
-	]
-	quest.16C69D57754244ED.title: "Blazes"
+	quest.16A30293DDF2D533.title: "§fBreezes"
+	quest.16C69D57754244ED.quest_desc: ["§e§lHow to complete:§r Kill 10 x Blaze."]
+	quest.16C69D57754244ED.title: "§fBlazes"
 	quest.17D07DBACE918743.quest_desc: [
 		"Farm them for skulls."
 		""
-		"§e§lHow to complete:§r Kill 10 x Wither Skeleton. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Wither Skeleton."
 	]
-	quest.17D07DBACE918743.title: "Wither Skeletons"
+	quest.17D07DBACE918743.title: "§fWither Skeletons"
 	quest.188815320F4E27D1.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -67,125 +67,117 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.188815320F4E27D1.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.188815320F4E27D1.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.188815320F4E27D1.title: "§fNine Craft§r - Quest Book Notice"
 	quest.1919FB1E2D0194CE.quest_desc: [
-		"A list of mobs to hunt, from zombies to wardens. Each bounty is worth some XP, and the big ones pay off even more."
+		"Each bounty is worth some XP, and the big ones pay off even more."
 		""
 		"Craft a bow to start. You'll want to hit things from a distance."
 		""
-		"§e§lHow to complete:§r Craft or make Bow and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bow. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1919FB1E2D0194CE.title: "Monster Hunting"
+	quest.1919FB1E2D0194CE.quest_subtitle: "A list of mobs to hunt, from zombies to wardens."
+	quest.1919FB1E2D0194CE.title: "§fMonster Hunting"
 	quest.1A1CA6008253D9AF.quest_desc: [
 		"Find one in a woodland mansion or a raid."
 		""
-		"§e§lHow to complete:§r Kill Evoker. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Evoker."
 	]
-	quest.1A1CA6008253D9AF.title: "Evoker"
-	quest.1B1BFCF779ADB80A.quest_desc: [
-		"§e§lHow to complete:§r Kill 5 x Hoglin. The quest completes on its own as soon as you do it."
-	]
-	quest.1B1BFCF779ADB80A.title: "Hoglins"
-	quest.1C9D1EBB67619711.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Pillager. The quest completes on its own as soon as you do it."
-	]
-	quest.1C9D1EBB67619711.title: "Pillagers"
+	quest.1A1CA6008253D9AF.title: "§fEvoker"
+	quest.1B1BFCF779ADB80A.quest_desc: ["§e§lHow to complete:§r Kill 5 x Hoglin."]
+	quest.1B1BFCF779ADB80A.title: "§fHoglins"
+	quest.1C9D1EBB67619711.quest_desc: ["§e§lHow to complete:§r Kill 10 x Pillager."]
+	quest.1C9D1EBB67619711.title: "§fPillagers"
 	quest.1CAFCB0DB7C6BECB.quest_desc: [
-		"The deep dark's worst nightmare. You don't have to do this."
+		"You don't have to do this."
 		""
-		"§e§lHow to complete:§r Kill Warden. The quest completes on its own as soon as you do it."
+		"§eWhy it matters:§r the Warden is part of the Legendary Hunter challenge."
+		""
+		"§cBoss tip:§r the Warden is blind and hunts by sound. Sneak around it, and keep your health up for its sonic boom."
+		""
+		"§e§lHow to complete:§r Kill Warden."
 	]
-	quest.1CAFCB0DB7C6BECB.title: "The Warden"
+	quest.1CAFCB0DB7C6BECB.quest_subtitle: "The deep dark's worst nightmare."
+	quest.1CAFCB0DB7C6BECB.title: "§fThe Warden"
 	quest.1CCD2D2F0FFB3AC9.quest_desc: [
 		"Found in swamps and slime chunks."
 		""
-		"§e§lHow to complete:§r Kill 10 x Slime. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Slime."
 	]
-	quest.1CCD2D2F0FFB3AC9.title: "Slimes"
-	quest.1D52AE8870E7B1D6.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Spider. The quest completes on its own as soon as you do it."
-	]
-	quest.1D52AE8870E7B1D6.title: "Spiders"
-	quest.1D86379E2F6FCF0B.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Drowned. The quest completes on its own as soon as you do it."
-	]
-	quest.1D86379E2F6FCF0B.title: "Drowned"
+	quest.1CCD2D2F0FFB3AC9.title: "§fSlimes"
+	quest.1D52AE8870E7B1D6.quest_desc: ["§e§lHow to complete:§r Kill 10 x Spider."]
+	quest.1D52AE8870E7B1D6.title: "§fSpiders"
+	quest.1D86379E2F6FCF0B.quest_desc: ["§e§lHow to complete:§r Kill 10 x Drowned."]
+	quest.1D86379E2F6FCF0B.title: "§fDrowned"
 	quest.1F07D123FC436D60.quest_desc: [
 		"Punch the fireballs back."
 		""
-		"§e§lHow to complete:§r Kill 3 x Ghast. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 3 x Ghast."
 	]
-	quest.1F07D123FC436D60.title: "Ghasts"
+	quest.1F07D123FC436D60.title: "§fGhasts"
 	quest.1FDB93A930362D33.quest_desc: [
 		"Every biome has its own creeper type."
 		""
-		"§e§lHow to complete:§r Kill 3 x Desert Creeper. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Kill 3 x Desert Creeper. §7(Optional)§r"
 	]
-	quest.1FDB93A930362D33.title: "More Creepers"
-	quest.25F69EC71B61904E.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Magma Cube. The quest completes on its own as soon as you do it."
-	]
-	quest.25F69EC71B61904E.title: "Magma Cubes"
+	quest.1FDB93A930362D33.title: "§fMore Creepers"
+	quest.25F69EC71B61904E.quest_desc: ["§e§lHow to complete:§r Kill 10 x Magma Cube."]
+	quest.25F69EC71B61904E.title: "§fMagma Cubes"
 	quest.2B7A5BAC79168D2A.quest_desc: [
-		"Warden, Wither and Dragon. Nothing left to hunt."
+		"Nothing left to hunt."
 		""
-		"§e§lHow to complete:§r Kill Warden, Wither and Ender Dragon. The quest completes on its own as soon as you do it."
+		"§eWhy it matters:§r this finishes the bounty challenges in one go."
+		""
+		"§cBoss tip:§r do the Warden, Wither and Dragon in any order. Bring healing and armor for each one."
+		""
+		"§e§lHow to complete:§r Kill Warden, Wither and Ender Dragon."
 	]
-	quest.2B7A5BAC79168D2A.title: "Legendary Hunter"
+	quest.2B7A5BAC79168D2A.quest_subtitle: "Warden, Wither and Dragon."
+	quest.2B7A5BAC79168D2A.title: "§fLegendary Hunter"
 	quest.30225DF3B02D8A0B.quest_desc: [
 		"Creeper Overhaul gives each biome its own creeper."
 		""
-		"§e§lHow to complete:§r Kill Jungle Creeper. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Kill Jungle Creeper. §7(Optional)§r"
 	]
-	quest.30225DF3B02D8A0B.title: "Creeper Variants"
+	quest.30225DF3B02D8A0B.title: "§fCreeper Variants"
 	quest.38D30160B339A6EC.quest_desc: [
 		"Watch your walls."
 		""
-		"§e§lHow to complete:§r Kill 10 x Creeper. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Creeper."
 	]
-	quest.38D30160B339A6EC.title: "Creepers"
+	quest.38D30160B339A6EC.title: "§fCreepers"
 	quest.3B66A01A0C6D00ED.quest_desc: [
 		"Their shells make shulker boxes."
 		""
-		"§e§lHow to complete:§r Kill 5 x Shulker. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 5 x Shulker."
 	]
-	quest.3B66A01A0C6D00ED.title: "Shulkers"
+	quest.3B66A01A0C6D00ED.title: "§fShulkers"
 	quest.404DA78C3D60642E.quest_desc: [
 		"Bastion bouncers."
 		""
-		"§e§lHow to complete:§r Kill 3 x Piglin Brute. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 3 x Piglin Brute."
 	]
-	quest.404DA78C3D60642E.title: "Piglin Brutes"
+	quest.404DA78C3D60642E.title: "§fPiglin Brutes"
 	quest.409FBCEA0E391AC5.quest_desc: [
 		"Enderman Overhaul does the same for endermen."
 		""
-		"§e§lHow to complete:§r Kill Desert Enderman. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Kill Desert Enderman. §7(Optional)§r"
 	]
-	quest.409FBCEA0E391AC5.title: "Enderman Variants"
-	quest.4AB30E7D7C09F4C9.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Skeleton. The quest completes on its own as soon as you do it."
-	]
-	quest.4AB30E7D7C09F4C9.title: "Skeletons"
-	quest.4EDB0562CBE7A8EC.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Stray. The quest completes on its own as soon as you do it."
-	]
-	quest.4EDB0562CBE7A8EC.title: "Strays"
-	quest.5FBC4785AC879A19.quest_desc: [
-		"§e§lHow to complete:§r Kill 3 x Endermite. The quest completes on its own as soon as you do it."
-	]
-	quest.5FBC4785AC879A19.title: "Endermites"
-	quest.63027DAC84ADFF37.quest_desc: [
-		"§e§lHow to complete:§r Kill 10 x Zombie. The quest completes on its own as soon as you do it."
-	]
-	quest.63027DAC84ADFF37.title: "Zombies"
-	quest.65557145F8074F4C.quest_desc: [
-		"§e§lHow to complete:§r Kill 3 x Witch. The quest completes on its own as soon as you do it."
-	]
-	quest.65557145F8074F4C.title: "Witches"
+	quest.409FBCEA0E391AC5.title: "§fEnderman Variants"
+	quest.4AB30E7D7C09F4C9.quest_desc: ["§e§lHow to complete:§r Kill 10 x Skeleton."]
+	quest.4AB30E7D7C09F4C9.title: "§fSkeletons"
+	quest.4EDB0562CBE7A8EC.quest_desc: ["§e§lHow to complete:§r Kill 10 x Stray."]
+	quest.4EDB0562CBE7A8EC.title: "§fStrays"
+	quest.5FBC4785AC879A19.quest_desc: ["§e§lHow to complete:§r Kill 3 x Endermite."]
+	quest.5FBC4785AC879A19.title: "§fEndermites"
+	quest.63027DAC84ADFF37.quest_desc: ["§e§lHow to complete:§r Kill 10 x Zombie."]
+	quest.63027DAC84ADFF37.title: "§fZombies"
+	quest.65557145F8074F4C.quest_desc: ["§e§lHow to complete:§r Kill 3 x Witch."]
+	quest.65557145F8074F4C.title: "§fWitches"
 	quest.736507F25080FA4C.quest_desc: [
-		"Evokers drop these. Keep one in your offhand!"
+		"Keep one in your offhand!"
 		""
-		"§e§lHow to complete:§r Find, mine or loot Totem of Undying and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Totem of Undying."
 	]
-	quest.736507F25080FA4C.title: "Totem of Undying"
+	quest.736507F25080FA4C.quest_subtitle: "Evokers drop these."
+	quest.736507F25080FA4C.title: "§fTotem of Undying"
 }

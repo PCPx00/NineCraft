@@ -1,0 +1,55 @@
+#Items each storage cell holds: copper, gold, diamond, netherite. (The Singularity Cell has no limit.)
+#Exactly four numbers, each at least 1.
+itemCellCapacities = [4096, 65536, 1048576, 67108864]
+#How much each fluid cell holds, in mB: copper, gold, diamond, netherite.
+#Exactly four numbers, each at least 1.
+fluidCellCapacities = [256000, 4096000, 65536000, 1048576000]
+#How much each chemical cell holds, in mB: copper, gold, diamond, netherite.
+#Exactly four numbers, each at least 1.
+chemicalCellCapacities = [256000, 4096000, 65536000, 1048576000]
+#How much each energy cell holds, in FE: copper, gold, diamond, netherite.
+#Exactly four numbers, each at least 1.
+energyCellCapacities = [16000000, 256000000, 4096000000, 65536000000]
+#How much each source cell holds, in Source: copper, gold, diamond, netherite.
+#Exactly four numbers, each at least 1.
+sourceCellCapacities = [10000, 100000, 1000000, 10000000]
+#How much each experience cell holds, in experience points: copper, gold, diamond, netherite.
+#Exactly four numbers, each at least 1.
+experienceCellCapacities = [100000, 2000000, 50000000, 2000000000]
+#How fast Import and Export Buses move things, as a multiple of the normal speed (Speed Upgrades multiply on top).
+#A bus never goes slower than its normal speed without upgrades.
+# Default: 1.0
+# Range: 0.25 ~ 64.0
+busSpeedMultiplier = 1.0
+#How fast Soul Assemblers craft, as a multiple of the normal speed (Speed Upgrades multiply on top).
+#At 1.0 a plain Assembler makes one craft every half second, so a stack of 64 takes about 32 seconds.
+# Default: 1.0
+# Range: 0.25 ~ 64.0
+assemblerSpeedMultiplier = 1.0
+#How far a Wireless Terminal reaches from its controller, in blocks (same dimension only), and how far the medium range card reaches.
+#The Singularity Terminal always reaches everywhere.
+# Default: 128
+# Range: 8 ~ 30000000
+wirelessRange = 128
+#Reach of the low range card, in blocks.
+# Default: 32
+# Range: 1 ~ 30000000
+wirelessLowRange = 32
+#Reach of the high range card, in blocks.
+# Default: 512
+# Range: 1 ~ 30000000
+wirelessHighRange = 512
+#Whether the infinite range card works (any distance, and any dimension if wirelessCrossDimension is on).
+#Off, it reaches like the high card. To stop it being crafted, remove its recipe in a datapack.
+infiniteWirelessCard = true
+#How many wireless devices one network can bind. 0 means no limit.
+# Default: 0
+# Range: 0 ~ 1000000
+wirelessBindLimit = 0
+#Whether a wireless device can bind to a network in another dimension (only the infinite card reaches that far).
+wirelessCrossDimension = true
+#FE each wireless bus (Import, Export and Machine) uses every tick, taken from its network's energy cells.
+#0 means wireless buses need no power. If the network can't pay for all of them, they stop until it can.
+# Default: 0
+# Range: 0 ~ 1000000
+wirelessBusEnergyPerTick = 0

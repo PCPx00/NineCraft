@@ -1,0 +1,879 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hamsters"
+	group: "47FDD49D5CA751DC"
+	icon: {
+		id: "adorablehamsterpets:acorn_hat"
+	}
+	id: "3D5EC405C7BB6B64"
+	images: [
+		{
+			height: 3.0d
+			id: "55E862BF1B1E218B"
+			image: "ninecraft:textures/quests/titles/hamsters.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 4.25d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "390A9D031E386F17"
+			image: "ninecraft:textures/quests/tiers/hamsters_0.png"
+			rotation: 0.0d
+			width: 13.0d
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "5730C8631F6B32AB"
+			image: "ninecraft:textures/quests/tiers/hamsters_1.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 2.25d
+			y: 5.75d
+		}
+		{
+			height: 2.0d
+			id: "7961BE4277660680"
+			image: "ninecraft:textures/quests/tiers/hamsters_2.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 5.75d
+			y: 14.0d
+		}
+		{
+			height: 2.0d
+			id: "30CD66E0DB2E5E9E"
+			image: "ninecraft:textures/quests/tiers/hamsters_3.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: 23.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "587D04D500255BC1"
+			image: "ninecraft:textures/quests/sigils/hamsters.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 16.125d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1D82914CBBEFF373"
+			image: "ninecraft:textures/quests/sigils/hamsters.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 15.5d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "13BDCB261CA52E4B"
+			image: "ninecraft:textures/quests/sigils/hamsters.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 15.5d
+			y: 31.25d
+		}
+		{
+			alpha: 38
+			height: 13.5d
+			id: "1B110BDE688F5D55"
+			image: "ninecraft:textures/quests/sigils/hamsters.png"
+			order: -6
+			rotation: 0.0d
+			width: 13.5d
+			x: 5.25d
+			y: 16.125d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5FCA2D892BE57D9A"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "77889E73E8A125C5"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "3CA25DD6823FCD99"
+			rewards: [
+				{
+					id: "7D6C1154954996F4"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "32F8E5C85C3F0A35"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "7C565CAF93F22388"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "1C21421E3C089EC0"
+				item: { count: 1, id: "adorablehamsterpets:cucumber_seeds" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3CA25DD6823FCD99"]
+			id: "70007154EE9838F4"
+			rewards: [{
+				id: "59CB1A9E5420FB58"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "32B9D00B17B7A3C8"
+				item: { count: 1, id: "adorablehamsterpets:cucumber" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["70007154EE9838F4"]
+			id: "356ECBC392DEBB5D"
+			rewards: [{
+				id: "5A588C1B352EDD06"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5D6E6A4C11A71D68"
+				item: { count: 1, id: "adorablehamsterpets:sliced_cucumber" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["356ECBC392DEBB5D"]
+			icon: {
+				id: "adorablehamsterpets:hamster_spawn_egg"
+			}
+			id: "54371AA5B82DA0D1"
+			rewards: [
+				{
+					id: "561AF6FB15844064"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "363DCE61B8BE1E11"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/tame_hamster"
+				criterion: ""
+				icon: {
+					id: "adorablehamsterpets:hamster_spawn_egg"
+				}
+				id: "517784112CBDDB11"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["356ECBC392DEBB5D"]
+			id: "3D09B220D70C88C6"
+			rewards: [{
+				id: "1B5790F8D9680A17"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3292240795D19A16"
+				item: { count: 1, id: "adorablehamsterpets:hamster_guide_book" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["54371AA5B82DA0D1"]
+			icon: {
+				id: "adorablehamsterpets:hamster_food_mix"
+			}
+			id: "39586BA9A42553AF"
+			optional: true
+			rewards: [
+				{
+					id: "3C584F78C68BD84B"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "30622EBFEA046AB9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/collector_10"
+				criterion: ""
+				icon: {
+					id: "adorablehamsterpets:hamster_food_mix"
+				}
+				id: "70F3FF070E65F43D"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["54371AA5B82DA0D1"]
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "745C680C42347842"
+			rewards: [
+				{
+					id: "52AF7CA661F4CEDE"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "5E6CF16B17DFDAAF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/breeder_1"
+				criterion: ""
+				icon: {
+					id: "minecraft:egg"
+				}
+				id: "35927357FDDFB6B5"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3CA25DD6823FCD99"]
+			hide_dependency_lines: true
+			id: "74DDCB0EFAD7D7A6"
+			rewards: [{
+				id: "522A9730D5114B1B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "588E2F5ECD79BBD4"
+				item: { count: 1, id: "adorablehamsterpets:sunflower_seeds" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["74DDCB0EFAD7D7A6"]
+			id: "556B41BBE784FEEF"
+			rewards: [{
+				id: "3D8F6A1174AF6CF5"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C225CCDCE9C936C"
+				item: { count: 1, id: "adorablehamsterpets:hamster_food_mix" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["556B41BBE784FEEF"]
+			icon: {
+				id: "minecraft:bundle"
+			}
+			id: "199BE27C9D90CB82"
+			rewards: [
+				{
+					id: "78584DE3492D06DD"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "39F1531DF4ED45D8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/cheeky_storage"
+				criterion: ""
+				icon: {
+					id: "minecraft:bundle"
+				}
+				id: "144CDB5AF0668341"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["199BE27C9D90CB82"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "55922622FDAFC222"
+			optional: true
+			rewards: [
+				{
+					id: "7E52BAE6669DE52D"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1D975367490C13BB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/chipmunk_aspirations"
+				criterion: ""
+				icon: {
+					id: "minecraft:chest"
+				}
+				id: "1B1E41C2ECBA6311"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["74DDCB0EFAD7D7A6"]
+			id: "142EF3B979D469C4"
+			rewards: [{
+				id: "37540037450DCDE3"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "37520E620C7A4E84"
+				item: { count: 1, id: "adorablehamsterpets:green_beans" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["142EF3B979D469C4"]
+			id: "17D8C3176D151527"
+			rewards: [{
+				id: "341EBD389E857E96"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7394C4F9EBB7F821"
+				item: { count: 1, id: "adorablehamsterpets:steamed_green_beans" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["17D8C3176D151527"]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "168E5BB0DAC63425"
+			rewards: [
+				{
+					id: "7B355FFADA067C0A"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "5D909609880ABB32"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/supercharged_squeaker"
+				criterion: ""
+				icon: {
+					id: "minecraft:sugar"
+				}
+				id: "1C85B6276C05BA65"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["74DDCB0EFAD7D7A6"]
+			id: "7FB4D66E3017AF44"
+			rewards: [{
+				id: "1A228EF8AD87EFBC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "19A34906193A1015"
+				item: { count: 1, id: "adorablehamsterpets:cheese" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"7FB4D66E3017AF44"
+				"54371AA5B82DA0D1"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "adorablehamsterpets:cheese"
+			}
+			id: "54E6469EA85FC883"
+			rewards: [
+				{
+					id: "5EEC67AE1CC60071"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3F238900AB3E10AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/shoulder_hamster"
+				criterion: ""
+				icon: {
+					id: "adorablehamsterpets:cheese"
+				}
+				id: "35406DBDD53E180F"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["54E6469EA85FC883"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "195F00BE1BC69094"
+			rewards: [
+				{
+					id: "10983C59BE8540F1"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "754A6CBAFF617336"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/impending_doom_squeak"
+				criterion: ""
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "586BECB0508B8F99"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["54E6469EA85FC883"]
+			icon: {
+				id: "minecraft:diamond_ore"
+			}
+			id: "74FB71C292A904DC"
+			rewards: [
+				{
+					id: "53F3A237336812D0"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1487CFB4A4372C12"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/nose_for_treasure"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond_ore"
+				}
+				id: "18F8E7A44FD768EB"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["74FB71C292A904DC"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "783F5CF05EEA9433"
+			rewards: [
+				{
+					id: "3F599B70EA52BBBD"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7ABFE21025ABB252"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/canine_aspirations"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond"
+				}
+				id: "14D520ED53183F8D"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["54E6469EA85FC883"]
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "5543A474805225E6"
+			rewards: [
+				{
+					id: "56675263BD07C70C"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "79659A9ABBD2E578"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/throw_hamster"
+				criterion: ""
+				icon: {
+					id: "minecraft:snowball"
+				}
+				id: "73A219C4FD418CAC"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["5543A474805225E6"]
+			icon: {
+				id: "minecraft:oak_leaves"
+			}
+			id: "5C04BA24CF6782DE"
+			rewards: [
+				{
+					id: "36A18F020BDB001F"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1AEB21B4680D29C0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/tree_heist"
+				criterion: ""
+				icon: {
+					id: "minecraft:oak_leaves"
+				}
+				id: "13F1E51091C833C8"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["5C04BA24CF6782DE"]
+			id: "799CAEF2B908EAC3"
+			rewards: [{
+				id: "5B5C3330F2EEEB0A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "158A0DEF662879A8"
+				item: { count: 1, id: "adorablehamsterpets:acorn" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["54371AA5B82DA0D1"]
+			hide_dependency_lines: true
+			id: "167D808742315A7B"
+			rewards: [{
+				id: "1A9248ADC95E04C7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "131F0244B4D422D4"
+				item: { count: 1, id: "adorablehamsterpets:hamster_bedding" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["167D808742315A7B"]
+			icon: {
+				id: "adorablehamsterpets:hamster_bed_oak"
+			}
+			id: "33D75321858CB2BF"
+			rewards: [
+				{
+					id: "1F54E0C8A6B94E10"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "31845AFA2B26B64C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/craft_hamster_bed"
+				criterion: ""
+				icon: {
+					id: "adorablehamsterpets:hamster_bed_oak"
+				}
+				id: "132D73C9C5649BBC"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["33D75321858CB2BF"]
+			icon: {
+				id: "adorablehamsterpets:hamster_bed_cherry"
+			}
+			id: "54A7F0B73C069971"
+			rewards: [
+				{
+					id: "70506B4D1A8AF440"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1D5786F4ADC616F4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "adorablehamsterpets:husbandry/hamster_slept_in_bed"
+				criterion: ""
+				icon: {
+					id: "adorablehamsterpets:hamster_bed_cherry"
+				}
+				id: "5CCC1ABCA739BE0A"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["799CAEF2B908EAC3"]
+			hide_dependency_lines: true
+			id: "533C9BCB6D6E39C7"
+			rewards: [{
+				id: "3422BD6DAA1CE1AB"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7BBFFB964CCD79CE"
+				item: { count: 1, id: "adorablehamsterpets:acorn_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["799CAEF2B908EAC3"]
+			hide_dependency_lines: true
+			id: "5BD07DC01DB6ED97"
+			rewards: [{
+				id: "189982A7B98278E7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "371868291E575408"
+				item: { count: 1, id: "adorablehamsterpets:acorn_hat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 31.75d
+		}
+		{
+			dependencies: ["533C9BCB6D6E39C7"]
+			id: "19458BD8F2D0A762"
+			rewards: [{
+				id: "7346D902818154A5"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3251EA110CCFCAB0"
+				item: { count: 1, id: "adorablehamsterpets:acorn_flute_harmony" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 29.75d
+		}
+		{
+			dependencies: ["533C9BCB6D6E39C7"]
+			id: "146CF21149DE3326"
+			rewards: [{
+				id: "5CBECB7A5B324F71"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E17778B4952EC22"
+				item: { count: 1, id: "adorablehamsterpets:hamster_armor_acorn" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["146CF21149DE3326"]
+			id: "7B19FD7D4C791723"
+			rewards: [{
+				id: "573EF70B4FA5A377"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B04F3AA89E951FB"
+				item: { count: 1, id: "adorablehamsterpets:hamster_armor_iron" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["7B19FD7D4C791723"]
+			id: "7AE226743854374A"
+			rewards: [{
+				id: "75B741A2EB9B476C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F1FB1CD3CF8D005"
+				item: { count: 1, id: "adorablehamsterpets:hamster_armor_diamond" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["7AE226743854374A"]
+			id: "3ECFE9B47EE1C686"
+			rewards: [
+				{
+					id: "5289C54E5D2184EA"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "55B47C8AC82C21CB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7895D6694EF83FA0"
+				item: { count: 1, id: "adorablehamsterpets:hamster_armor_netherite" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 27.75d
+		}
+	]
+}

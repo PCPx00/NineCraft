@@ -2,45 +2,47 @@
 	quest.11A121B35FEFA53C.quest_desc: [
 		"Pulls items out of the inventory the router faces."
 		""
-		"§e§lHow to complete:§r Craft or make Puller Module Mk1 and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Puller Module Mk1. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11A121B35FEFA53C.title: "Pull Items"
+	quest.11A121B35FEFA53C.title: "§fPull Items"
 	quest.11A261D921225BE4.quest_desc: [
-		"§eHow LaserIO works:§r place Laser Nodes on blocks you want to connect. Link nodes with the Laser Wrench. Then put cards in each node's side slots: an extractor card where items come from, an inserter card where they go."
+		"Link nodes with the Laser Wrench. Then put cards in each node's side slots: an extractor card where items come from, an inserter card where they go."
 		""
-		"§e§lHow to complete:§r Craft or make Laser Node and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Laser Node. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11A261D921225BE4.title: "LaserIO"
+	quest.11A261D921225BE4.quest_subtitle: "§eHow LaserIO works:§r place Laser Nodes on blocks you want to connect."
+	quest.11A261D921225BE4.title: "§fLaserIO"
 	quest.123341EA4A392F9C.quest_desc: [
-		"Slow but simple. Hoppers pull from above and push where they face."
+		"Hoppers pull from above and push where they face."
 		""
-		"§e§lHow to complete:§r Craft or make Hopper and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Hopper. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.123341EA4A392F9C.title: "The Humble Hopper"
+	quest.123341EA4A392F9C.quest_subtitle: "Slow but simple."
+	quest.123341EA4A392F9C.title: "§fThe Humble Hopper"
 	quest.127317976718F363.quest_desc: [
 		"Breaks the block in front of the router."
 		""
-		"§e§lHow to complete:§r Craft or make Breaker Module and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Breaker Module. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.127317976718F363.title: "Breaker Module"
+	quest.127317976718F363.title: "§fBreaker Module"
 	quest.128237396F6D63AF.quest_desc: [
 		"Cards tell a node what to insert or extract, and from which side."
 		""
-		"§e§lHow to complete:§r Craft or make Item Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Item Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.128237396F6D63AF.title: "Item Card"
+	quest.128237396F6D63AF.title: "§fItem Card"
 	quest.1426AF7637F3D39A.quest_desc: [
 		"Beam power alongside items."
 		""
-		"§e§lHow to complete:§r Craft or make Energy Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Energy Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1426AF7637F3D39A.title: "Energy Card"
+	quest.1426AF7637F3D39A.title: "§fEnergy Card"
 	quest.14622F2E4E8B5DD9.quest_desc: [
 		"Keeps an exact number of items in a target."
 		""
-		"§e§lHow to complete:§r Craft or make Counting Filter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Counting Filter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14622F2E4E8B5DD9.title: "Count Filter"
+	quest.14622F2E4E8B5DD9.title: "§fCount Filter"
 	quest.14CDA5F04AB9AA8D.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -53,195 +55,204 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.14CDA5F04AB9AA8D.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.14CDA5F04AB9AA8D.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.14CDA5F04AB9AA8D.title: "§fNine Craft§r - Quest Book Notice"
 	quest.15C40FCCE5A80811.quest_desc: [
 		"Move Mekanism gases with lasers."
 		""
-		"§e§lHow to complete:§r Craft or make Chemical Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Chemical Card. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.15C40FCCE5A80811.title: "Chemical Card"
+	quest.15C40FCCE5A80811.title: "§fChemical Card"
 	quest.1682236028FB1938.quest_desc: [
-		"Filters limit what a card moves. Stack them in the card's filter slot."
+		"Stack them in the card's filter slot."
 		""
-		"§e§lHow to complete:§r Craft or make Basic Filter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Basic Filter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1682236028FB1938.title: "Filters"
+	quest.1682236028FB1938.quest_subtitle: "Filters limit what a card moves."
+	quest.1682236028FB1938.title: "§fFilters"
 	quest.17010E2ECE1730E1.quest_desc: [
 		"Routers run faster with speed upgrades."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Speed Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Speed Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17010E2ECE1730E1.title: "Speed Upgrades"
+	quest.17010E2ECE1730E1.title: "§fSpeed Upgrades"
 	quest.17622F634189C9DD.quest_desc: [
 		"Crafting parts for better cards."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Logic Chip and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Logic Chip. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17622F634189C9DD.title: "Logic Chips"
+	quest.17622F634189C9DD.title: "§fLogic Chips"
 	quest.17F68BCCF93AF6CD.quest_desc: [
 		"Filters by mod."
 		""
-		"§e§lHow to complete:§r Craft or make Mod Filter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Mod Filter. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.17F68BCCF93AF6CD.title: "Mod Filter"
+	quest.17F68BCCF93AF6CD.title: "§fMod Filter"
 	quest.195203D4BACDAD22.quest_desc: [
 		"A cheap node for connecting a single side."
 		""
-		"§e§lHow to complete:§r Craft or make Laser Connector and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Laser Connector. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.195203D4BACDAD22.title: "Laser Connector"
+	quest.195203D4BACDAD22.title: "§fLaser Connector"
 	quest.195651EB1A58BF8A.quest_desc: [
-		"Trash cans delete anything piped into them. Great for overflow."
+		"Great for overflow."
 		""
-		"§e§lHow to complete:§r Craft or make Item Trash Can and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Item Trash Can. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.195651EB1A58BF8A.title: "Throw It Away"
+	quest.195651EB1A58BF8A.quest_subtitle: "Trash cans delete anything piped into them."
+	quest.195651EB1A58BF8A.title: "§fThrow It Away"
 	quest.1A08F60D4E7CF0C0.quest_desc: [
 		"Connect this to your power source."
 		""
-		"§e§lHow to complete:§r Craft or make Flux Plug and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Flux Plug. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A08F60D4E7CF0C0.title: "Flux Plug"
+	quest.1A08F60D4E7CF0C0.title: "§fFlux Plug"
 	quest.1A20AE3E63A6CCAC.quest_desc: [
-		"Machines are more fun when you don't have to feed them by hand. This chapter teaches you three ways to move things around: Modular Routers, LaserIO and Flux Networks."
+		"This chapter teaches you three ways to move things around: Modular Routers, LaserIO and Flux Networks."
 		""
 		"Grab a couple of chests to practice moving items between them."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A20AE3E63A6CCAC.title: "Items on the Move"
+	quest.1A20AE3E63A6CCAC.quest_subtitle: "Machines are more fun when you don't have to feed them by hand."
+	quest.1A20AE3E63A6CCAC.title: "§fItems on the Move"
 	quest.1A4D4E8124DB5151.quest_desc: [
 		"Charges items in your inventory from the network."
 		""
-		"§e§lHow to complete:§r Craft or make Flux Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Flux Controller. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A4D4E8124DB5151.title: "Flux Controller"
+	quest.1A4D4E8124DB5151.title: "§fFlux Controller"
 	quest.1B6BC51891564FF9.quest_desc: [
 		"Put filters on a module to only move certain items."
 		""
-		"§e§lHow to complete:§r Craft or make Tag Filter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Tag Filter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1B6BC51891564FF9.title: "Filters"
+	quest.1B6BC51891564FF9.title: "§fFilters"
 	quest.1BB417F0CD4A5D13.quest_desc: [
 		"Nine Craft's own pipe mod: items, fluids, energy and chemicals through one clean, lag-free pipe. See the §5Grim Pipe Industries§r chapter."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Reaper Item Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft 8 x Reaper Item Pipe. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1BB417F0CD4A5D13.title: "Grim Pipes"
+	quest.1BB417F0CD4A5D13.title: "§fGrim Pipes"
 	quest.1C550FC373AB471A.quest_desc: [
 		"Keeps all your spare cards organized."
 		""
-		"§e§lHow to complete:§r Craft or make Card Holder and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Card Holder. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1C550FC373AB471A.title: "Card Holder"
+	quest.1C550FC373AB471A.title: "§fCard Holder"
 	quest.1EEF826D8970E0EC.quest_desc: [
 		"Use the laser wrench to connect nodes together."
 		""
-		"§e§lHow to complete:§r Craft or make Laser Wrench and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Laser Wrench. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EEF826D8970E0EC.title: "Link Them Up"
+	quest.1EEF826D8970E0EC.title: "§fLink Them Up"
 	quest.1EF63CA633649D13.quest_desc: [
 		"The crafting core of Flux Networks."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Flux Core and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Flux Core. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EF63CA633649D13.title: "Flux Cores"
+	quest.1EF63CA633649D13.title: "§fFlux Cores"
 	quest.251FCA22EB6C76DF.quest_desc: [
 		"Places blocks."
 		""
-		"§e§lHow to complete:§r Craft or make Placer Module and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Placer Module. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.251FCA22EB6C76DF.title: "Placer Module"
+	quest.251FCA22EB6C76DF.title: "§fPlacer Module"
 	quest.2709ACE90023AD5F.quest_desc: [
 		"The same idea for liquids."
 		""
-		"§e§lHow to complete:§r Craft or make Fluid Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Fluid Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2709ACE90023AD5F.title: "Fluid Card"
+	quest.2709ACE90023AD5F.title: "§fFluid Card"
 	quest.273465B737126E1F.quest_desc: [
-		"Send energy wirelessly. Flux plugs take power in and flux points hand it out."
+		"Flux plugs take power in and flux points hand it out."
 		""
-		"§e§lHow to complete:§r Craft or make Flux Point and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Flux Point. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.273465B737126E1F.title: "Flux Networks"
+	quest.273465B737126E1F.quest_subtitle: "Send energy wirelessly."
+	quest.273465B737126E1F.title: "§fFlux Networks"
 	quest.3600DE9DB3552E37.quest_desc: [
 		"Move more items at once."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Stack Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Stack Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3600DE9DB3552E37.title: "Stack Upgrade"
+	quest.3600DE9DB3552E37.title: "§fStack Upgrade"
 	quest.3858A4D4BCE4430F.quest_desc: [
 		"Spreads items across several inventories."
 		""
-		"§e§lHow to complete:§r Craft or make Distributor Module and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Distributor Module. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3858A4D4BCE4430F.title: "Distributor Module"
+	quest.3858A4D4BCE4430F.title: "§fDistributor Module"
 	quest.3A103079174B2D48.quest_desc: [
-		"A Modular Router is a box you program with modules. Put it next to a chest, add a module and it starts working."
+		"Put it next to a chest, add a module and it starts working."
 		""
 		"§eFirst project:§r put a Sender Module in a router touching a chest, and it'll push the chest's items into whatever the router faces."
 		""
-		"§e§lHow to complete:§r Craft or make Modular Router and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Modular Router. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3A103079174B2D48.title: "Modular Routers"
+	quest.3A103079174B2D48.quest_subtitle: "A Modular Router is a box you program with modules."
+	quest.3A103079174B2D48.title: "§fModular Routers"
 	quest.4C4EDDA3891D12F2.quest_desc: [
-		"Drains fluids in a large area. Great for lava lakes."
+		"Great for lava lakes."
 		""
-		"§e§lHow to complete:§r Craft or make Pump and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Pump. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.4C4EDDA3891D12F2.title: "Ranged Pump"
+	quest.4C4EDDA3891D12F2.quest_subtitle: "Drains fluids in a large area."
+	quest.4C4EDDA3891D12F2.title: "§fRanged Pump"
 	quest.5AE18272A162FB64.quest_desc: [
 		"Send redstone signals through lasers."
 		""
-		"§e§lHow to complete:§r Craft or make Redstone Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Redstone Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5AE18272A162FB64.title: "Redstone Card"
+	quest.5AE18272A162FB64.title: "§fRedstone Card"
 	quest.5B45308C0CAC4774.quest_desc: [
 		"A buffer for the whole network."
 		""
-		"§e§lHow to complete:§r Craft or make Basic Flux Storage and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Basic Flux Storage. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.5B45308C0CAC4774.title: "Flux Storage"
+	quest.5B45308C0CAC4774.title: "§fFlux Storage"
 	quest.5BA6856FED100C40.quest_desc: [
-		"Lasers, routers and flux all set up. Your base runs itself."
+		"Your base runs itself."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Laser Node, 4 x Modular Router and 4 x Flux Point and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a base that runs itself frees your time for the bigger machines."
+		""
+		"§e§lHow to complete:§r Craft 8 x Laser Node, 4 x Modular Router and 4 x Flux Point. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5BA6856FED100C40.title: "Logistics Mastered"
+	quest.5BA6856FED100C40.quest_subtitle: "Lasers, routers and flux all set up."
+	quest.5BA6856FED100C40.title: "§fLogistics Mastered"
 	quest.5D534DB56E2BF1A8.quest_desc: [
 		"Sends items to any inventory in range, not just next to the router."
 		""
-		"§e§lHow to complete:§r Craft or make Sender Module Mk2 and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Sender Module Mk2. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5D534DB56E2BF1A8.title: "Sender Module II"
+	quest.5D534DB56E2BF1A8.title: "§fSender Module II"
 	quest.6408CC029D810D6E.quest_desc: [
 		"Sucks up items on the ground around the router."
 		""
-		"§e§lHow to complete:§r Craft or make Vacuum Module and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Vacuum Module. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6408CC029D810D6E.title: "Vacuum Module"
+	quest.6408CC029D810D6E.title: "§fVacuum Module"
 	quest.6487A8A35DFCCDAD.quest_desc: [
 		"Chests that share contents across any distance when they have the same colors."
 		""
-		"§e§lHow to complete:§r Craft or make Ender Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Ender Chest. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.6487A8A35DFCCDAD.title: "Ender Storage"
+	quest.6487A8A35DFCCDAD.title: "§fEnder Storage"
 	quest.6C70CCA23E138D15.quest_desc: [
 		"Pushes items into the inventory in front of the router."
 		""
-		"§e§lHow to complete:§r Craft or make Sender Module Mk1 and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Sender Module Mk1. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6C70CCA23E138D15.title: "Send Items"
+	quest.6C70CCA23E138D15.title: "§fSend Items"
 	quest.78E8473DC52922E5.quest_desc: [
 		"Speeds up a card's transfer rate."
 		""
-		"§e§lHow to complete:§r Craft or make Card Overclocker and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Card Overclocker. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.78E8473DC52922E5.title: "Overclock"
+	quest.78E8473DC52922E5.title: "§fOverclock"
 	quest.79C79BDA7C454E8C.quest_desc: [
 		"Every module starts as one of these."
 		""
-		"§e§lHow to complete:§r Craft or make Blank Module and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Blank Module. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.79C79BDA7C454E8C.title: "Blank Module"
+	quest.79C79BDA7C454E8C.title: "§fBlank Module"
 }

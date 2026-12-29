@@ -1,0 +1,8 @@
+#Show the see-through Garage build plan while holding a Garage Controller.
+showGaragePlan = true
+#Show little icons over golems that are stuck, out of power or have a broken part.
+showStatusIcons = true
+#Volume of golem and cub sounds, in percent (on top of the Friendly Creatures slider).
+# Default: 100
+# Range: 0 ~ 100
+golemVolume = 100

@@ -1,22 +1,23 @@
 {
 	quest.03D94E95B8F7EEC7.quest_desc: [
-		"The Digital Age brings HV and EV power, digital circuits and nuclear energy. Everything is more complex, so follow the quests closely."
+		"Everything is more complex, so follow the quests closely."
 		""
 		"Start by building a Robot Arm. You'll need a lot of them."
 		""
-		"§e§lHow to complete:§r Craft or make Robot Arm and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Robot Arm. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.03D94E95B8F7EEC7.title: "Going Digital"
+	quest.03D94E95B8F7EEC7.quest_subtitle: "The Digital Age brings HV and EV power, digital circuits and nuclear energy."
+	quest.03D94E95B8F7EEC7.title: "§6Going Digital"
 	quest.047F8A40F063E6DC.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Turbo Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Turbo Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.047F8A40F063E6DC.title: "Turbo Upgrade"
+	quest.047F8A40F063E6DC.title: "§6Turbo Upgrade"
 	quest.0B2962947AEF05DB.quest_desc: [
 		"Grown in the blast furnace."
 		""
-		"§e§lHow to complete:§r Craft or make Monocrystalline Silicon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Monocrystalline Silicon. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0B2962947AEF05DB.title: "Silicon Crystal"
+	quest.0B2962947AEF05DB.title: "§6Silicon Crystal"
 	quest.0DC6956410F343D9.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -29,199 +30,205 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.0DC6956410F343D9.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.0DC6956410F343D9.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.0DC6956410F343D9.title: "§6Nine Craft§r - Quest Book Notice"
 	quest.1256A28DFBBEC099.quest_desc: [
 		"The reactor walls."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Nuclear Alloy Casing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Nuclear Alloy Casing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1256A28DFBBEC099.title: "Nuclear Casing"
+	quest.1256A28DFBBEC099.title: "§6Nuclear Casing"
 	quest.13BB601C7A5ED92A.quest_desc: [
 		"Extended Industrialization lets one multiblock run many copies of a machine."
 		""
-		"§e§lHow to complete:§r Craft or make Processing Array and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Processing Array. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.13BB601C7A5ED92A.title: "Processing Array"
+	quest.13BB601C7A5ED92A.title: "§6Processing Array"
 	quest.143F72981838B53A.quest_desc: [
 		"Fuel rods and coolant go in here."
 		""
-		"§e§lHow to complete:§r Craft or make Nuclear Item Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Nuclear Item Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.143F72981838B53A.title: "Nuclear Hatches"
+	quest.143F72981838B53A.title: "§6Nuclear Hatches"
 	quest.16E4112FE909E2A8.quest_desc: [
 		"EV's circuit."
 		""
-		"§e§lHow to complete:§r Craft or make Processing Unit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Processing Unit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16E4112FE909E2A8.title: "Processing Unit"
+	quest.16E4112FE909E2A8.title: "§6Processing Unit"
 	quest.16F1419F93FA8430.quest_desc: [
 		"A heavy late-game metal."
 		""
-		"§e§lHow to complete:§r Craft or make Tungsten Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Tungsten Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16F1419F93FA8430.title: "Tungsten"
+	quest.16F1419F93FA8430.title: "§6Tungsten"
 	quest.174C426ADE8357C1.quest_desc: [
-		"§e§lHow to complete:§r Craft or make EV Energy Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft EV Energy Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.174C426ADE8357C1.title: "EV Energy Hatch"
+	quest.174C426ADE8357C1.title: "§6EV Energy Hatch"
 	quest.176BA29AE6875AAA.quest_desc: [
 		"Cut from the crystal."
 		""
-		"§e§lHow to complete:§r Craft or make Silicon Wafer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Silicon Wafer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.176BA29AE6875AAA.title: "Silicon Wafer"
+	quest.176BA29AE6875AAA.title: "§6Silicon Wafer"
 	quest.17E137AF37A10601.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Processing Unit Board and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Processing Unit Board. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17E137AF37A10601.title: "Processing Board"
+	quest.17E137AF37A10601.title: "§6Processing Board"
 	quest.181C785B2025C7CE.quest_desc: [
 		"Needed for the implosion compressor."
 		""
-		"§e§lHow to complete:§r Craft or make Blastproof Alloy Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Blastproof Alloy Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.181C785B2025C7CE.title: "Blastproof Alloy"
+	quest.181C785B2025C7CE.title: "§6Blastproof Alloy"
 	quest.19B1B5021B81553A.quest_desc: [
 		"For EV multiblocks."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Solid Titanium Machine Casing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Solid Titanium Machine Casing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.19B1B5021B81553A.title: "Titanium Casing"
+	quest.19B1B5021B81553A.title: "§6Titanium Casing"
 	quest.1AE5B023F2914E79.quest_desc: [
-		"§e§lHow to complete:§r Craft or make 4 x Diode and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Diode. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1AE5B023F2914E79.title: "Diode"
+	quest.1AE5B023F2914E79.title: "§6Diode"
 	quest.1B5BD1A691F6422B.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Digital Circuit Board and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Digital Circuit Board. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1B5BD1A691F6422B.title: "Digital Circuit Board"
+	quest.1B5BD1A691F6422B.title: "§6Digital Circuit Board"
 	quest.1BE0164E5FA741C3.quest_desc: [
 		"Needed for advanced alloys."
 		""
-		"§e§lHow to complete:§r Craft or make Chromium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Chromium Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1BE0164E5FA741C3.title: "Chromium"
+	quest.1BE0164E5FA741C3.title: "§6Chromium"
 	quest.1D11E149A2746BF3.quest_desc: [
 		"Carries insane amounts of power."
 		""
-		"§e§lHow to complete:§r Craft or make Superconductor Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r superconductors carry the big power loads of the endgame."
+		""
+		"§e§lHow to complete:§r Craft Superconductor Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D11E149A2746BF3.title: "Superconductor"
+	quest.1D11E149A2746BF3.title: "§6Superconductor"
 	quest.1D51D692A3B0D6A6.quest_desc: [
 		"For EV machines."
 		""
-		"§e§lHow to complete:§r Craft or make Highly Advanced Machine Hull and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Highly Advanced Machine Hull. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D51D692A3B0D6A6.title: "Highly Advanced Hull"
+	quest.1D51D692A3B0D6A6.title: "§6Highly Advanced Hull"
 	quest.1D5C1F622AB7EA3D.quest_desc: [
 		"A digital part."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Transistor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Transistor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D5C1F622AB7EA3D.title: "Transistor"
+	quest.1D5C1F622AB7EA3D.title: "§6Transistor"
 	quest.1DDBCF4E0AA58AF9.quest_desc: [
 		"Moves heat between fluids for steam."
 		""
-		"§e§lHow to complete:§r Craft or make Heat Exchanger and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Heat Exchanger. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DDBCF4E0AA58AF9.title: "Heat Exchanger"
+	quest.1DDBCF4E0AA58AF9.title: "§6Heat Exchanger"
 	quest.1E9064659D83647F.quest_desc: [
 		"Fuel for later fusion."
 		""
-		"§e§lHow to complete:§r Craft or make Deuterium Bucket and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Deuterium Bucket. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1E9064659D83647F.title: "Deuterium"
+	quest.1E9064659D83647F.title: "§6Deuterium"
 	quest.1ED73373756A8D22.quest_desc: [
 		"A tough EV metal."
 		""
-		"§e§lHow to complete:§r Craft or make Titanium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Titanium Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1ED73373756A8D22.title: "Titanium"
+	quest.1ED73373756A8D22.title: "§6Titanium"
 	quest.219E864E5CBDC14E.quest_desc: [
-		"The Nuclear Reactor is a big, flexible multiblock. You place fuel rods and coolant cells in the hatches in patterns; heat goes into coolant and turns water into steam."
+		"You place fuel rods and coolant cells in the hatches in patterns; heat goes into coolant and turns water into steam."
 		""
 		"§eTip:§r start small with a few rods and plenty of cooling. Check the guidebook for tested layouts."
 		""
-		"§e§lHow to complete:§r Craft or make Nuclear Reactor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Nuclear Reactor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.219E864E5CBDC14E.title: "Nuclear Reactor"
+	quest.219E864E5CBDC14E.quest_subtitle: "The Nuclear Reactor is a big, flexible multiblock."
+	quest.219E864E5CBDC14E.title: "§6Nuclear Reactor"
 	quest.29EAE4B90F87D1E4.quest_desc: [
 		"Another digital component."
 		""
-		"§e§lHow to complete:§r Craft or make Arithmetic Logic Unit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Arithmetic Logic Unit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.29EAE4B90F87D1E4.title: "ALU"
+	quest.29EAE4B90F87D1E4.title: "§6ALU"
 	quest.2AC57250FA2E9B41.quest_desc: [
-		"§e§lHow to complete:§r Craft or make 8 x Turbo Machine Casing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Turbo Machine Casing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2AC57250FA2E9B41.title: "Turbo Casing"
+	quest.2AC57250FA2E9B41.title: "§6Turbo Casing"
 	quest.2B9047E018D78197.quest_desc: [
 		"HV's circuit."
 		""
-		"§e§lHow to complete:§r Craft or make Digital Circuit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Digital Circuit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2B9047E018D78197.title: "Digital Circuit"
+	quest.2B9047E018D78197.title: "§6Digital Circuit"
 	quest.32E1E0047702A0B8.quest_desc: [
 		"Makes dense materials with explosives."
 		""
-		"§e§lHow to complete:§r Craft or make Implosion Compressor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Implosion Compressor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.32E1E0047702A0B8.title: "Implosion Compressor"
+	quest.32E1E0047702A0B8.title: "§6Implosion Compressor"
 	quest.4885212266332043.quest_desc: [
 		"Cool it in the freezer."
 		""
-		"§e§lHow to complete:§r Craft or make Titanium Hot Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Titanium Hot Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4885212266332043.title: "Hot Titanium"
+	quest.4885212266332043.title: "§6Hot Titanium"
 	quest.4C41C75F6623C498.quest_desc: [
 		"A better reactor coolant."
 		""
-		"§e§lHow to complete:§r Craft or make Heavy Water Bucket and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Heavy Water Bucket. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4C41C75F6623C498.title: "Heavy Water"
+	quest.4C41C75F6623C498.title: "§6Heavy Water"
 	quest.4D93DF8D3C7083F1.quest_desc: [
 		"A digital component."
 		""
-		"§e§lHow to complete:§r Craft or make Random Access Memory and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Random Access Memory. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4D93DF8D3C7083F1.title: "RAM"
+	quest.4D93DF8D3C7083F1.title: "§6RAM"
 	quest.5235A166A48FFF0A.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Memory Management Unit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Memory Management Unit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5235A166A48FFF0A.title: "Memory Management Unit"
+	quest.5235A166A48FFF0A.title: "§6Memory Management Unit"
 	quest.54BF34F3FE07B46C.quest_desc: [
 		"For HV machines."
 		""
-		"§e§lHow to complete:§r Craft or make Turbo Machine Hull and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Turbo Machine Hull. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.54BF34F3FE07B46C.title: "Turbo Hull"
+	quest.54BF34F3FE07B46C.title: "§6Turbo Hull"
 	quest.5C736DBD9025B125.quest_desc: [
-		"Made in the implosion compressor. Singularities start here."
+		"Singularities start here."
 		""
-		"§e§lHow to complete:§r Craft or make Ultradense Metal Ball and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ultradense Metal Ball. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5C736DBD9025B125.title: "Ultradense Metal"
+	quest.5C736DBD9025B125.quest_subtitle: "Made in the implosion compressor."
+	quest.5C736DBD9025B125.title: "§6Ultradense Metal"
 	quest.5FC738A8C170F1D4.quest_desc: [
 		"A huge portable power store."
 		""
-		"§e§lHow to complete:§r Craft or make Plutonium Battery and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Plutonium Battery. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.5FC738A8C170F1D4.title: "Plutonium Battery"
+	quest.5FC738A8C170F1D4.title: "§6Plutonium Battery"
 	quest.6A9403CDC52C11A5.quest_desc: [
 		"For coolant."
 		""
-		"§e§lHow to complete:§r Craft or make Nuclear Fluid Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Nuclear Fluid Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6A9403CDC52C11A5.title: "Nuclear Fluid Hatch"
+	quest.6A9403CDC52C11A5.title: "§6Nuclear Fluid Hatch"
 	quest.6B07C15625C94F65.quest_desc: [
 		"Quantum circuits and fusion wait in §5MI: Endgame§r."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Digital Circuit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r this is the step to the last tier of Modern Industrialization."
+		""
+		"§e§lHow to complete:§r Craft 4 x Digital Circuit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6B07C15625C94F65.title: "The Endgame"
+	quest.6B07C15625C94F65.title: "§6The Endgame"
 	quest.6B645DDAE4388BD2.quest_desc: [
 		"Keeps the reactor from overheating."
 		""
-		"§e§lHow to complete:§r Craft or make Cooling Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Cooling Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6B645DDAE4388BD2.title: "Cooling Cell"
+	quest.6B645DDAE4388BD2.title: "§6Cooling Cell"
 }

@@ -45,6 +45,10 @@
 	# Default: 30
 	# Range: > -2147483648
 	ySpellName = 30
+	#Offsets the spellbook in first person view
+	# Default: 5
+	# Range: 0 ~ 5
+	ySpellbook = 5
 	#If the Storage Lectern should show the recipe book icon
 	showRecipeBook = true
 	#If scrolling in the Storage Lectern should be inverted

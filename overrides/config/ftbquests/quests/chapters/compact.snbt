@@ -4,61 +4,51 @@
 	filename: "compact"
 	group: "19D37693AA763190"
 	icon: {
-		id: "compactmachines:personal_shrinking_device"
+		id: "pylons:harvester_pylon"
 	}
 	id: "7755C10A51049B17"
 	images: [
 		{
-			height: 3.0d
-			image: "ninecraft:textures/quests/titles/compact.png"
+			alpha: 150
+			height: 7.5d
+			id: "335F9EB4C1FDBADE"
+			image: "ninecraft:textures/quests/sigils/compact.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 3.6364d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "38987E90A067244C"
+			image: "ninecraft:textures/quests/sigils/compact.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 15.0d
+			y: 2.6667d
+		}
+		{
+			alpha: 38
+			height: 9.0d
+			id: "77490EB249A298EB"
+			image: "ninecraft:textures/quests/sigils/compact.png"
+			order: -6
 			rotation: 0.0d
-			width: 13.5d
-			x: 5.75d
-			y: -4.5d
-		}
-		{
-			alpha: 70
-			height: 5.0d
-			image: "item:compactmachines:new_machine"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 3.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:compactmachines:personal_shrinking_device"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 14.5d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:pylons:harvester_pylon"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
+			width: 9.0d
 			x: 5.0d
-			y: 9.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:pylons:protection_pylon"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 14.5d
-			y: 4.5d
+			y: 3.0d
 		}
 	]
 	order_index: 12
-	quest_links: [ ]
+	quest_links: [{
+		id: "3B453DA067BE180C"
+		linked_quest: "4312418F31B3C8A2"
+		x: 13.5d
+		y: -2.0d
+	}]
 	quests: [
 		{
 			id: "552DA200E2DD4FD8"
@@ -89,230 +79,125 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6048DCDD22FF71CF"
-					item: {
-						count: 1
-						id: "minecraft:ender_pearl"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 0.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["552DA200E2DD4FD8"]
-			id: "2054F786ADE4EB22"
-			rewards: [
-				{
-					id: "19834A18C8779CE1"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "04EBBF5F3D0CC82E"
-					item: {
-						count: 1
-						id: "compactmachines:personal_shrinking_device"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2054F786ADE4EB22"]
-			id: "5F40B99AF32C8EE4"
-			rewards: [
-				{
-					id: "153D59ED9AECCE57"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			tasks: [
-				{
-					id: "1BF16B73F42D47E5"
-					item: {
-						count: 1
-						id: "compactmachines:new_machine"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.0d
+			tasks: [{
+				count: 2L
+				id: "6048DCDD22FF71CF"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["552DA200E2DD4FD8"]
 			id: "1C4D9E05E49077F8"
-			optional: true
-			rewards: [
-				{
-					id: "1025F82ECC52FC5F"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DAFBADED650EC90"
-					item: {
-						count: 1
-						id: "pylons:harvester_pylon"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
+			rewards: [{
+				id: "1025F82ECC52FC5F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DAFBADED650EC90"
+				item: { count: 1, id: "pylons:harvester_pylon" }
+				type: "item"
+			}]
+			x: 3.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["1C4D9E05E49077F8"]
 			id: "1F5599FDC0419B65"
-			optional: true
-			rewards: [
-				{
-					id: "06DB64E7245EC58A"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "27F7AB0FBD431E23"
-					item: {
-						count: 1
-						id: "pylons:protection_pylon"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["1C4D9E05E49077F8"]
-			id: "0F727DA15FDD1C87"
-			optional: true
-			rewards: [
-				{
-					id: "14E3A66373CEBFF8"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DCE2E9D88BE6C80"
-					item: {
-						count: 1
-						id: "pylons:expulsion_pylon"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "06DB64E7245EC58A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "27F7AB0FBD431E23"
+				item: { count: 1, id: "pylons:protection_pylon" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["1C4D9E05E49077F8"]
+			id: "0F727DA15FDD1C87"
+			rewards: [{
+				id: "14E3A66373CEBFF8"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DCE2E9D88BE6C80"
+				item: { count: 1, id: "pylons:expulsion_pylon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1C4D9E05E49077F8"]
 			id: "197F1D7191B1073B"
 			optional: true
-			rewards: [
-				{
-					id: "1722B92F7B4D3B01"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1A0255D9F7318C9E"
-					item: {
-						count: 1
-						id: "pylons:infusion_pylon"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 5.5d
+			rewards: [{
+				id: "1722B92F7B4D3B01"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1A0255D9F7318C9E"
+				item: { count: 1, id: "pylons:infusion_pylon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1F5599FDC0419B65"]
 			id: "7D8A4405F79DECA9"
 			optional: true
-			rewards: [
-				{
-					id: "1E4A64E87A48DCB4"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15EF61DC72C68779"
-					item: {
-						count: 1
-						id: "pylons:interdiction_pylon"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 2.0d
+			rewards: [{
+				id: "1E4A64E87A48DCB4"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15EF61DC72C68779"
+				item: { count: 1, id: "pylons:interdiction_pylon" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["5F40B99AF32C8EE4", "1F5599FDC0419B65", "0F727DA15FDD1C87"]
-			id: "59EA279C16493E33"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "551B36EDB8D3DE00"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
+			dependencies: [
+				"1F5599FDC0419B65"
+				"0F727DA15FDD1C87"
 			]
+			hide_dependency_lines: true
+			id: "59EA279C16493E33"
+			rewards: [{
+				id: "551B36EDB8D3DE00"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
-					id: "616D80A8B07613CB"
-					item: {
-						count: 1
-						id: "compactmachines:new_machine"
-					}
-					type: "item"
-					count: 4L
-				}
-				{
 					id: "48D25E89D2464EEE"
-					item: {
-						count: 1
-						id: "pylons:harvester_pylon"
-					}
+					item: { count: 1, id: "pylons:harvester_pylon" }
 					type: "item"
 				}
 				{
 					id: "363DED5B16F7511F"
-					item: {
-						count: 1
-						id: "pylons:protection_pylon"
-					}
+					item: { count: 1, id: "pylons:protection_pylon" }
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 3.0d
+			x: 9.5d
+			y: 3.5d
 		}
 		{
 			icon: {
@@ -324,12 +209,10 @@
 			id: "7479C305BFACE463"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "10895F354FCA9D6C"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "10895F354FCA9D6C"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

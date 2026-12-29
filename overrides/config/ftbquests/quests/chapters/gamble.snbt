@@ -1,0 +1,796 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gamble"
+	group: "3BFDB0EAF2FD2F66"
+	icon: {
+		id: "minecraft:emerald"
+	}
+	id: "5CDF54C5F30CE79F"
+	images: [
+		{
+			height: 3.0d
+			id: "16BEAB7D6FE8D607"
+			image: "ninecraft:textures/quests/titles/gamble.png"
+			rotation: 0.0d
+			width: 6.75d
+			x: 2.375d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "1B9DDADB8DCF2F59"
+			image: "ninecraft:textures/quests/tiers/gamble_0.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "5955240AA7CDA49D"
+			image: "ninecraft:textures/quests/tiers/gamble_1.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			height: 2.0d
+			id: "3C9645CE96E065D9"
+			image: "ninecraft:textures/quests/tiers/gamble_2.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.25d
+			y: 9.25d
+		}
+		{
+			height: 2.0d
+			id: "534BA77328A4B783"
+			image: "ninecraft:textures/quests/tiers/gamble_3.png"
+			rotation: 0.0d
+			width: 6.0d
+			x: 1.75d
+			y: 13.5d
+		}
+		{
+			height: 2.0d
+			id: "1D33DC5886A9913F"
+			image: "ninecraft:textures/quests/tiers/gamble_4.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 5.75d
+			y: 17.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "37B8DA818462F9E8"
+			image: "ninecraft:textures/quests/sigils/gamble.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 10.625d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "719A0584BE627DE9"
+			image: "ninecraft:textures/quests/sigils/gamble.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 14.25d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "18B984B8A3C230B1"
+			image: "ninecraft:textures/quests/sigils/gamble.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 14.25d
+			y: 20.25d
+		}
+		{
+			alpha: 38
+			height: 12.25d
+			id: "137F8972792D2A94"
+			image: "ninecraft:textures/quests/sigils/gamble.png"
+			order: -6
+			rotation: 0.0d
+			width: 12.25d
+			x: 4.625d
+			y: 10.375d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3C5255E7A2EA250B"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "390037B1D7FFC6C7"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "15B608203D483B65"
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "784E2E1A0556D68F"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["15B608203D483B65"]
+			id: "7189BF9E1BB1C145"
+			shape: "hexagon"
+			tasks: [{
+				id: "7E35140B3B574487"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7189BF9E1BB1C145"]
+			id: "7E7AEABDA8595151"
+			repeat_cooldown: 120
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "3F225EC061382557"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "50C8E259EFF808FE"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7189BF9E1BB1C145"]
+			hide_dependency_lines: true
+			id: "3B387EA90601149B"
+			repeat_cooldown: 120
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "3C4A195B01C81ECA"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "52EFECF143DCE6C8"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7189BF9E1BB1C145"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:poisonous_potato"
+			}
+			id: "3494EA1CA95C70DB"
+			repeat_cooldown: 300
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "7A51ADEC86EA8CB8"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				icon: {
+					id: "minecraft:poisonous_potato"
+				}
+				id: "779B902610E792C9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:poisonous_potato)item(minecraft:dead_bush)item(minecraft:rabbit_foot)item(minecraft:pufferfish)item(minecraft:music_disc_13)item(minecraft:music_disc_cat)item(minecraft:sniffer_egg)item(minecraft:goat_horn))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7189BF9E1BB1C145"]
+			hide_dependency_lines: true
+			id: "3A3EDA0F45FD51B1"
+			repeat_cooldown: 86400
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "5662C455BDA64F22"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				id: "7692877F3395F55A"
+				type: "checkmark"
+			}]
+			x: 8.75d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7189BF9E1BB1C145"]
+			hide_dependency_lines: true
+			id: "3AD6C9B3D9DC4F51"
+			shape: "hexagon"
+			tasks: [{
+				id: "1B20ABAE27F9DDC1"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			id: "19E479170B8A0BA7"
+			repeat_cooldown: 300
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "3C189675FC63637E"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "545AE20B55AE2072"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.75d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			id: "35A685B745E5F6B1"
+			repeat_cooldown: 300
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "158C9F373E01D352"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "597785B9002E7B8F"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 5.75d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "37729562E1191DB5"
+			repeat_cooldown: 300
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "592E4A9F94706D85"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				id: "5DF2F2CEEF3ED1EA"
+				points: false
+				type: "xp"
+				value: 10L
+			}]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:crimson_door"
+			}
+			id: "3598C2A9F7D78A5C"
+			repeat_cooldown: 600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "143B84C6433EEBE8"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "3E8BCE69180826C6"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:warped_door"
+			}
+			id: "145C8748A6B6F08F"
+			repeat_cooldown: 600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "14A7B38A1A85B71E"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "7848251537D223E8"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "344C6C6F3D731964"
+			repeat_cooldown: 600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "17FF49A6CCB2B2BF"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "7A68448BB261D949"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3AD6C9B3D9DC4F51"]
+			hide_dependency_lines: true
+			id: "7D690F798C649703"
+			shape: "hexagon"
+			tasks: [{
+				id: "725D5EE39982F739"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7D690F798C649703"]
+			id: "140A5E36E0A7A5AE"
+			repeat_cooldown: 1800
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "70089864CCC0B38B"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "7EDD99AD67340A6B"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7D690F798C649703"]
+			hide_dependency_lines: true
+			id: "5E8A3C7FD75F79D8"
+			repeat_cooldown: 1800
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "7BB89BE23CA02C18"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "7BDFDADC140C3A1D"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 11.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7D690F798C649703"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "16665025CDB18847"
+			repeat_cooldown: 1800
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "7D1FE80789D7E96B"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				id: "546A8D4B58C5FE8F"
+				points: false
+				type: "xp"
+				value: 30L
+			}]
+			x: 4.5d
+			y: 11.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7D690F798C649703"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "30E7039C2157C562"
+			repeat_cooldown: 1800
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "3A9BF6AA9753AE5C"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				icon: {
+					id: "minecraft:wither_skeleton_skull"
+				}
+				id: "7FBFE6C65460A7AE"
+				type: "kill"
+				value: 20L
+			}]
+			x: 5.75d
+			y: 11.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7D690F798C649703"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "3CB73CA42DB3F043"
+			repeat_cooldown: 1800
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "35A71C705B49F923"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "5B4E5BE1EEB7E1A1"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7D690F798C649703"]
+			hide_dependency_lines: true
+			id: "75B8E54618FDB0D4"
+			shape: "hexagon"
+			tasks: [{
+				id: "5CD814E2DCDF0E3F"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["75B8E54618FDB0D4"]
+			id: "56E1E9E4CEFA6CB3"
+			repeat_cooldown: 3600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "78B7A8A82358984C"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "53A79A634623391A"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["75B8E54618FDB0D4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "545A1F8EFE45BE74"
+			repeat_cooldown: 3600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "1F9B7778A6A872BD"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				id: "3F5C15C3EDC10F75"
+				points: false
+				type: "xp"
+				value: 100L
+			}]
+			x: 3.25d
+			y: 15.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["75B8E54618FDB0D4"]
+			hide_dependency_lines: true
+			id: "7CEDD53B33EC74AB"
+			repeat_cooldown: 3600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "1C8D157752D5DDD9"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "12CF1302B845CE1D"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 15.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["75B8E54618FDB0D4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_rose"
+			}
+			id: "5DA4EC5D4A10BC4F"
+			repeat_cooldown: 3600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "7E3EEEE7ECE8E0F3"
+				team_reward: true
+				type: "custom"
+			}]
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: {
+					id: "minecraft:wither_rose"
+				}
+				id: "7FC8CAC80222728E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.75d
+			y: 15.5d
+		}
+		{
+			dependencies: ["75B8E54618FDB0D4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "7C16BD159EE44EFB"
+			shape: "hexagon"
+			tasks: [{
+				id: "5755B70B2E9F72C7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7C16BD159EE44EFB"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "7C7E68390A33C911"
+			repeat_cooldown: 3600
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "3F2AA243B0A6E4A3"
+				team_reward: true
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "3628890B536D2D7A"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "1678D511C20C9D62"
+					item: { count: 1, id: "minecraft:netherite_block" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "53EFDAB4BD276DFE"
+					item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "7DE8716BFE7D13DB"
+					item: { count: 1, id: "allthemodium:vibranium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5EBA69F18F5254D0"
+					item: { count: 1, id: "allthemodium:unobtainium_ingot" }
+					type: "item"
+				}
+				{
+					id: "5AA726E7359CA736"
+					points: false
+					type: "xp"
+					value: 100L
+				}
+			]
+			x: 2.5d
+			y: 20.25d
+		}
+	]
+}

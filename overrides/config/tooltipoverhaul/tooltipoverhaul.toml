@@ -25,8 +25,8 @@
 	EFFECTS_BEHIND_TEXT = false
 	# Effects. Options: bubbles, cinder, crystals, echo, fireflies, galaxy, magic_orbs, speed_lines, nebula, spiral, white_dust,
 	# metal_shining, rim_light, ripples, sonar, stars, fireflies_2, steel_shining, floating_stars, prism, snowfall, opal, aurora,
-	# fluorite, astral, comets, storm, sunbeams, fireworks, eruption, searchlights, blasts, firebreath, shield, lasers, missiles, wisps.
-	# You can chain effects together, for example: 'white_dust, nebula'
+	# fluorite, astral, comets, storm, sunbeams, fireworks, eruption, searchlights, blasts, firebreath, shield, lasers, missiles, wisps,
+	# matrix, hearts. You can chain effects together, for example: 'white_dust, nebula'
 	# 
 	# Default:
 	EFFECTS = ""
@@ -180,6 +180,11 @@
 	# 
 	# Default:
 	GLOBAL_FRAME_OVERLAY_LOCATION = ""
+	# Render the frame overlay texture behind the tooltip text instead of on top of it. Custom frames can override it with
+	# frameBehindText.
+	# 
+	# Default: false
+	FRAME_BEHIND_TEXT = false
 	# Disable tooltip scrolling
 	# 
 	# Default: false
@@ -188,11 +193,21 @@
 	# 
 	# Default: true
 	AUTO_SCROLL_TOOLTIPS = true
+	# Reopen the config screen and the frame editor where you left them (category, entry and section) instead of starting from the top
+	# every time. Remembered until the game closes.
+	# 
+	# Default: true
+	REMEMBER_LAST_PAGE = true
 	# Always show the equipment comparison tooltip when hovering a comparable item, without needing to hold the compare key (Left Shift
 	# by default).
 	# 
 	# Default: false
 	ALWAYS_SHOW_COMPARISON = false
+	# Treat the items shown in FTB Quests tasks and rewards as regular items, so they get their custom frames, icon and the rest of the
+	# item styling. Off by default, as modpacks usually replace their descriptions.
+	# 
+	# Default: false
+	FTB_QUESTS_ITEM_TOOLTIPS = false
 	# Maximum number of tooltips that can be pinned at the same time. Pinning past the limit replaces the oldest one.
 	# 
 	# Default: 3
@@ -203,11 +218,6 @@
 	# 
 	# Default: true
 	SHOW_TOOLTIP_WITHOUT_STACK = true
-	# Reopen the config screen and the frame editor where you left them (category, entry and section) instead of starting from the top
-	# every time. Remembered until the game closes.
-	# 
-	# Default: true
-	REMEMBER_LAST_PAGE = true
 
 # divider §§
 [divider]
@@ -272,6 +282,10 @@
 	# 
 	# Default: left
 	RATING_X_ALIGNMENT = "left"
+	# Center the title and rating over the whole tooltip width instead of the space left next to the icon.
+	# 
+	# Default: false
+	ALIGNMENT_IGNORES_ICON = false
 	# Show rating text.
 	# 
 	# Default: false
@@ -289,10 +303,6 @@
 	# 
 	# Default: false
 	SHOW_REGISTRY_NAME = false
-	# Center the title and rating over the whole tooltip width instead of the space left next to the icon.
-	# 
-	# Default: false
-	ALIGNMENT_IGNORES_ICON = false
 
 # icon §§
 [icon]
@@ -316,7 +326,7 @@
 	# Disable the item icon.
 	# 
 	# Default: false
-	DISABLE_ICON = false
+	DISABLE_ICON = true
 	# Animation style for the icon appearance.
 	# 
 	# Default: skew

@@ -66,14 +66,7 @@
 			}
 			weight: 4.0f
 		}
-		{
-			id: "36291F1721274BBD"
-			item: {
-				count: 1
-				id: "minecraft:elytra"
-			}
-			weight: 1.0f
-		}
+		{ id: "36291F1721274BBD", item: { count: 1, id: "minecraft:elytra" } }
 		{
 			count: 48
 			id: "535C969506563D41"
@@ -314,6 +307,30 @@
 		{
 			id: "5ED5EEA689B05856"
 			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								jump: {
+									stats: {
+										count: {
+											initialQuality: 2
+										}
+										slow_fall_duration: {
+											initialQuality: 9
+										}
+										updraft_bonus: {
+											initialQuality: 7
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
 				count: 1
 				id: "artifacts:cloud_in_a_bottle"
 			}
@@ -322,27 +339,31 @@
 		{
 			id: "16CF098D40458B19"
 			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								magnetism: {
+									stats: {
+										radius: {
+											initialQuality: 5
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
 				count: 1
 				id: "artifacts:universal_attractor"
 			}
 			weight: 2.0f
 		}
-		{
-			id: "1A2303AE950DD988"
-			item: {
-				count: 1
-				id: "relics:springy_boot"
-			}
-			weight: 1.0f
-		}
-		{
-			id: "5BD4EB687AE22A6A"
-			item: {
-				count: 1
-				id: "relics:roller_skate"
-			}
-			weight: 1.0f
-		}
+		{ id: "1A2303AE950DD988", item: { components: { "relics:data": { abilities: { abilities: { bounce: { stats: { damage: { initialQuality: 8 }, damage_modifier: { initialQuality: 8 }, power: { initialQuality: 9 }, radius: { }, stun: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:springy_boot" } }
+		{ id: "5BD4EB687AE22A6A", item: { components: { "relics:data": { abilities: { abilities: { skating: { stats: { damage: { }, ignite: { initialQuality: 9 }, resistance: { initialQuality: 2 }, speed: { initialQuality: 2 }, step_height: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:roller_skate" } }
 		{
 			count: 16
 			id: "4B4A549BFB1776A8"

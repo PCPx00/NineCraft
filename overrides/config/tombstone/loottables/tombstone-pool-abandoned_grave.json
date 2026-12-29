@@ -68,7 +68,7 @@
         {
           "type": "weapon",
           "enchanted_chance": 50,
-          "random_enchantability": 60,
+          "random_enchantability": 10,
           "function": "tombstone:enchanted_equipment"
         }
       ],
@@ -81,7 +81,7 @@
         {
           "type": "tool",
           "enchanted_chance": 50,
-          "random_enchantability": 60,
+          "random_enchantability": 10,
           "function": "tombstone:enchanted_equipment"
         }
       ],
@@ -94,7 +94,7 @@
         {
           "type": "armor",
           "enchanted_chance": 50,
-          "random_enchantability": 60,
+          "random_enchantability": 10,
           "function": "tombstone:enchanted_equipment"
         }
       ],

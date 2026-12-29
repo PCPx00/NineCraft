@@ -1,0 +1,133 @@
+#The Garage
+[garage]
+	#Seconds a full Garage repair takes, before set bonuses and Steel Emitters.
+	# Default: 120
+	# Range: 5 ~ 3600
+	repairSeconds = 120
+	#Units of a part's material the Garage charges per damaged part. 0 makes repairs free.
+	# Default: 1
+	# Range: 0 ~ 64
+	costPerPart = 1
+
+#Wear and power
+[wear]
+	#Multiplies all part wear. 0 turns wear off, 2 doubles it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	wearMultiplier = 1.0
+	#Rain and desert sand wear down unsealed parts.
+	weatherWear = true
+	#Copper parts slowly oxidize.
+	copperAging = true
+	#Multiplies how fast golems use power. 0 means they never run out.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	powerDrainMultiplier = 1.0
+
+#Golems and players
+[golems]
+	#Most golems one player can have out at once. 0 = no limit.
+	# Default: 0
+	# Range: 0 ~ 1000
+	maxGolemsPerPlayer = 0
+	#Most golems that can be placed in one chunk (16x16 area). 0 = no limit.
+	# Default: 0
+	# Range: 0 ~ 1000
+	maxGolemsPerChunk = 0
+	#Golems pause their jobs while their owner is offline or further away than this
+	#many blocks (or in another dimension). 0 = they always work.
+	# Default: 0
+	# Range: 0 ~ 100000
+	workRangeFromOwner = 0
+	#Other players can pick up golems and cubs they don't own.
+	othersCanPickUp = false
+	#Other players can open, edit and link golems they don't own.
+	othersCanEdit = false
+	#Whether golems fight players: NEVER, PVP (only other players, and only when PvP is on)
+	#or ALWAYS (any player but their owner).
+	#Allowed Values: NEVER, PVP, ALWAYS
+	playerDamage = "PVP"
+	#Monsters killed by a golem drop experience and player-only loot, as if its owner
+	#had killed them (the owner must be online and in the same dimension).
+	killsCountAsOwner = false
+	#Golems only harvest crops when the mobGriefing game rule is on.
+	harvestNeedsMobGriefing = false
+	#Minutes a dropped golem or cub item lies on the ground before it despawns.
+	#0 = it never despawns. (Other items despawn after 5 minutes.)
+	# Default: 0
+	# Range: 0 ~ 1440
+	itemDespawnMinutes = 0
+
+#Turning features off
+[features]
+	#Rule actions golems can't use, by name, for example ["harvest_crops", "pick_up_items"].
+	#Names: follow_owner, go_to_post, wait, stroll, attack_hostile, defend_owner, take_from_a,
+	#deposit_to_b, take_from_nearest, deposit_to_nearest, pick_up_items, harvest_crops, recharge,
+	#repair_self, go_to_garage, emit_signal, give_to_golem, patrol, go_home.
+	disabledActions = []
+	#Upgrade modules that can't be installed: magnet, lamp, speed, storage, plating, regen, self_repair.
+	disabledModules = []
+	#Part shapes that can't be fitted to golems, by id, for example ["scythe_arms"].
+	disabledShapes = []
+
+#Materials
+[materials]
+	#Materials whose parts can't be fitted to golems, by id, for example ["netherite"].
+	blockedMaterials = []
+	#Per-material multipliers, one entry per material:
+	#"material;health=1.2;durability=1.5;speed=1.0;power=1.0;work=1.0;damage=1.0".
+	#Leave out any stat to keep it as it is. Example: ["diamond;durability=2", "gold;speed=1.2"]
+	materialStats = []
+
+#Cubs
+[cubs]
+	#How many blocks away a cub's item magnet picks up items. 0 turns the magnet off.
+	# Default: 3
+	# Range: 0 ~ 16
+	magnetRange = 3
+	#Most cubs one player can have out at once. 0 = no limit.
+	# Default: 0
+	# Range: 0 ~ 1000
+	maxCubsPerPlayer = 0
+
+#The wasteland
+[wasteland]
+	#Generate scrapyards and abandoned garages in new chunks.
+	generateWastelandFinds = true
+	#Dust storms sweep through deserts, badlands and savannas now and then.
+	dustStorms = true
+	#Raider convoys of rogue golems can attack players' bases at nightfall.
+	raids = true
+	#Chance each night that a player who qualifies is raided (0 to 1).
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	raidChance = 0.15
+	#A player needs at least this many golems before raiders come for them.
+	# Default: 3
+	# Range: 0 ~ 1000
+	raidMinGolems = 3
+	#With at least this many golems, a raid can bring a Junk Titan (one raid in three).
+	# Default: 12
+	# Range: 0 ~ 1000
+	titanMinGolems = 12
+	#The Foundry story: a buried golem near where each player starts, and radio signals to follow.
+	story = true
+	#Cubs and golems that are following you come along when you teleport or change dimension.
+	#Cubs left behind in unloaded chunks are brought back too.
+	companionsTeleport = true
+	#Rival garages drive up some mornings to trade, race and duel.
+	rivals = true
+
+#Commands and getting started
+[general]
+	#Give every player a Golem Engineer's Manual the first time they join.
+	giveManualOnJoin = true
+	#Show new players a one-time tip at key moments (first part, first golem, first breakdown...).
+	hints = true
+	#Players can use /golemgarage list, find, recall, rename, stop and resume on their own golems.
+	#Admin commands always need operator permission.
+	playerCommands = true
+	#Seconds a player must wait between /golemgarage recall uses. Operators skip it.
+	# Default: 60
+	# Range: 0 ~ 86400
+	recallCooldownSeconds = 60

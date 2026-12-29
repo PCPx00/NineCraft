@@ -1,0 +1,4 @@
+// Nine Craft quest view: the tiled backdrop behind the quest tree is the animated purple tile.
+// Only the "background" key is overridden; everything else keeps the FTB Quests defaults.
+[*]
+background: ninecraft:block/nc_bg; tile_size=96; color=#FFFFFFFF

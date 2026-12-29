@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "0D566181146AABE3"
 			image: "ninecraft:textures/quests/titles/grimsoul.png"
 			rotation: 0.0d
 			width: 16.5d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:grimsoul:reaper_block"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 14.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:grimsoul:simulation_chamber"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 24.5d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:grimsoul:soul_forge"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 10.0d
-			y: 31.5d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:grimsoul:reapers_lantern"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 24.5d
-			y: 27.0d
-		}
-		{
 			height: 1.0d
+			id: "38D194413D26EBD4"
 			image: "ninecraft:textures/quests/tiers/grimsoul_0.png"
 			rotation: 0.0d
 			width: 6.5d
@@ -66,27 +28,94 @@
 		}
 		{
 			height: 1.0d
+			id: "75E9490671E3DC9E"
 			image: "ninecraft:textures/quests/tiers/grimsoul_1.png"
 			rotation: 0.0d
 			width: 11.0d
 			x: 4.25d
-			y: 12.0d
+			y: 13.75d
 		}
 		{
 			height: 1.0d
+			id: "28EC924AEEB136BC"
 			image: "ninecraft:textures/quests/tiers/grimsoul_2.png"
 			rotation: 0.0d
 			width: 9.0d
 			x: 3.25d
-			y: 21.0d
+			y: 20.5d
 		}
 		{
 			height: 1.0d
+			id: "4E3DCA6AF6A6C163"
 			image: "ninecraft:textures/quests/tiers/grimsoul_3.png"
 			rotation: 0.0d
 			width: 9.0d
 			x: 3.25d
-			y: 26.5d
+			y: 27.25d
+		}
+		{
+			height: 2.0d
+			id: "78113A6435503673"
+			image: "ninecraft:textures/quests/tiers/grimsoul_4.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 3.75d
+			y: 32.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "30F9CB04543ED40F"
+			image: "ninecraft:textures/quests/sigils/grimsoul.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 21.2356d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "32F936EB00175F47"
+			image: "ninecraft:textures/quests/sigils/grimsoul.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 20.5d
+			y: 2.8718d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "79864EEBFA45CACF"
+			image: "ninecraft:textures/quests/sigils/grimsoul.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 20.5d
+			y: 41.0d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "7FDFB8F49DFB2AC2"
+			image: "ninecraft:textures/quests/sigils/grimsoul.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 6.55d
+			y: 10.5d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "7578D06178EF06B4"
+			image: "ninecraft:textures/quests/sigils/grimsoul.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 8.95d
+			y: 31.5d
 		}
 	]
 	order_index: 5
@@ -120,86 +149,64 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "5764BF9AB922DAD9"
-					item: {
-						count: 1
-						id: "minecraft:amethyst_shard"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 0.0d
-			y: 6.5d
+			tasks: [{
+				count: 16L
+				id: "5764BF9AB922DAD9"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1ED03CA2FEF0DBFB"]
 			id: "1F03AA620EE32629"
-			rewards: [
-				{
-					id: "0A61C56F4280E73E"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "75BDAC5D2196F550"
-					item: {
-						count: 1
-						id: "grimsoul:guide_book"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 5.5d
+			rewards: [{
+				id: "0A61C56F4280E73E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75BDAC5D2196F550"
+				item: { count: 1, id: "grimsoul:guide_book" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1ED03CA2FEF0DBFB"]
 			id: "1493CD485D195F69"
-			rewards: [
-				{
-					id: "5A039E66D815CDEB"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "136B5B94A042D467"
-					item: {
-						count: 1
-						id: "grimsoul:reapers_lantern"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.5d
+			rewards: [{
+				id: "5A039E66D815CDEB"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "136B5B94A042D467"
+				item: { count: 1, id: "grimsoul:reapers_lantern" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1493CD485D195F69"]
 			id: "195F8646294634D3"
-			rewards: [
-				{
-					id: "1EA87451AA715858"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:zombie"
-					id: "6A12E8A7E944596B"
-					type: "kill"
-					value: 5L
-				}
-			]
+			rewards: [{
+				id: "1EA87451AA715858"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "6A12E8A7E944596B"
+				type: "kill"
+				value: 5L
+			}]
 			x: 5.0d
-			y: 6.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["195F8646294634D3"]
@@ -229,320 +236,227 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "1A9F72246BB9C76F"
-					item: {
-						count: 1
-						id: "grimsoul:reaper_block"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 6.5d
+			tasks: [{
+				id: "1A9F72246BB9C76F"
+				item: { count: 1, id: "grimsoul:reaper_block" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1ED1A67F5A866D7A"]
+			hide_dependency_lines: true
 			id: "13227473A672DD90"
-			rewards: [
-				{
-					id: "19289D94B9436638"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1C4A06DD905F81A9"
-					item: {
-						count: 1
-						id: "grimsoul:mob_fan"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 10.0d
+			rewards: [{
+				id: "19289D94B9436638"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C4A06DD905F81A9"
+				item: { count: 1, id: "grimsoul:mob_fan" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1ED1A67F5A866D7A"]
+			hide_dependency_lines: true
 			id: "4F59916FB5D28F70"
-			hide_dependent_lines: true
-			rewards: [
-				{
-					id: "1EE43E1FB781F086"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "19512A550C72ED57"
-					item: {
-						count: 1
-						id: "grimsoul:xp_tank"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 5.0d
+			rewards: [{
+				id: "1EE43E1FB781F086"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19512A550C72ED57"
+				item: { count: 1, id: "grimsoul:xp_tank" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1ED1A67F5A866D7A"]
+			hide_dependency_lines: true
 			id: "58121D0BF64147EE"
-			hide_dependent_lines: true
-			rewards: [
-				{
-					id: "135FFDB4EBE74D67"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "02A9EB1F47948BFD"
-					item: {
-						count: 1
-						id: "grimsoul:output_crate"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 6.5d
+			rewards: [{
+				id: "135FFDB4EBE74D67"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "02A9EB1F47948BFD"
+				item: { count: 1, id: "grimsoul:output_crate" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1ED1A67F5A866D7A"]
 			id: "0AD4770C4CBE0A56"
-			rewards: [
-				{
-					id: "17111472A6E145E1"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			tasks: [
-				{
-					id: "610F77FF0800FA32"
-					item: {
-						count: 1
-						id: "minecraft:paper"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 10.0d
-			y: 3.0d
+			rewards: [{
+				id: "17111472A6E145E1"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 16L
+				id: "610F77FF0800FA32"
+				item: { count: 1, id: "minecraft:paper" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["0AD4770C4CBE0A56"]
+			hide_dependency_lines: true
 			id: "1AC90C1E1EE75374"
-			rewards: [
-				{
-					id: "1B48294259D0184C"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "089BA358460CA7C0"
-					item: {
-						count: 1
-						id: "grimsoul:speed_card"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 7.0d
+			rewards: [{
+				id: "1B48294259D0184C"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "089BA358460CA7C0"
+				item: { count: 1, id: "grimsoul:speed_card" }
+				type: "item"
+			}]
+			x: 10.25d
+			y: 10.0d
 		}
 		{
 			dependencies: ["0AD4770C4CBE0A56"]
 			id: "024C8622FD7594FE"
-			rewards: [
-				{
-					id: "084F15286933A55E"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "07C3FEB0823279FB"
-					item: {
-						count: 1
-						id: "grimsoul:range_card"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 8.5d
+			rewards: [{
+				id: "084F15286933A55E"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "07C3FEB0823279FB"
+				item: { count: 1, id: "grimsoul:range_card" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0AD4770C4CBE0A56"]
 			id: "1740BB2BF77E1FB9"
-			rewards: [
-				{
-					id: "1343FF31538F0E2E"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "37BFAE0C026993F7"
-					item: {
-						count: 1
-						id: "grimsoul:damage_card"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
+			rewards: [{
+				id: "1343FF31538F0E2E"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37BFAE0C026993F7"
+				item: { count: 1, id: "grimsoul:damage_card" }
+				type: "item"
+			}]
+			x: 11.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["0AD4770C4CBE0A56"]
 			id: "306FFD57A039E5A3"
-			rewards: [
-				{
-					id: "07ED7A959B42C773"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1F054B4764948A1A"
-					item: {
-						count: 1
-						id: "grimsoul:storage_card"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 2.5d
+			rewards: [{
+				id: "07ED7A959B42C773"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F054B4764948A1A"
+				item: { count: 1, id: "grimsoul:storage_card" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["306FFD57A039E5A3"]
 			id: "1A68E7CCF9AAC103"
-			rewards: [
-				{
-					id: "1F63F32C4C89ED90"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15BC976316E22C18"
-					item: {
-						count: 1
-						id: "grimsoul:void_card"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1740BB2BF77E1FB9"]
-			id: "16D818BEC72FD4C3"
-			rewards: [
-				{
-					id: "7EBDA6B360E1AD15"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "165EECCE6D491CE0"
-					item: {
-						count: 1
-						id: "grimsoul:fire_aspect_card"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["1740BB2BF77E1FB9"]
-			id: "5A75C637E1D42E04"
-			rewards: [
-				{
-					id: "1E59DFE3168753B7"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "16E51F16ABF98CE2"
-					item: {
-						count: 1
-						id: "grimsoul:beheading_card"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["0AD4770C4CBE0A56"]
-			id: "1266578039723930"
-			rewards: [
-				{
-					id: "1862E154A7E40A79"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "14CC5FFEE2A3C02D"
-					item: {
-						count: 1
-						id: "grimsoul:harvest_card"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
+			rewards: [{
+				id: "1F63F32C4C89ED90"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15BC976316E22C18"
+				item: { count: 1, id: "grimsoul:void_card" }
+				type: "item"
+			}]
+			x: 11.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["1740BB2BF77E1FB9"]
-			id: "1B25394923760283"
-			rewards: [
-				{
-					id: "1F310AAC08B3211D"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "196B3F0762E0195F"
-					item: {
-						count: 1
-						id: "grimsoul:player_kill_card"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
+			id: "16D818BEC72FD4C3"
+			rewards: [{
+				id: "7EBDA6B360E1AD15"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "165EECCE6D491CE0"
+				item: { count: 1, id: "grimsoul:fire_aspect_card" }
+				type: "item"
+			}]
+			x: 11.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["1740BB2BF77E1FB9"]
+			id: "5A75C637E1D42E04"
+			rewards: [{
+				id: "1E59DFE3168753B7"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16E51F16ABF98CE2"
+				item: { count: 1, id: "grimsoul:beheading_card" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0AD4770C4CBE0A56"]
+			id: "1266578039723930"
+			rewards: [{
+				id: "1862E154A7E40A79"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "14CC5FFEE2A3C02D"
+				item: { count: 1, id: "grimsoul:harvest_card" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1740BB2BF77E1FB9"]
+			id: "1B25394923760283"
+			rewards: [{
+				id: "1F310AAC08B3211D"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "196B3F0762E0195F"
+				item: { count: 1, id: "grimsoul:player_kill_card" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1B25394923760283"]
@@ -553,44 +467,43 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1384A9A694DC856A"
-					item: {
-						count: 1
-						id: "grimsoul:looting_card"
-					}
-					type: "item"
+					id: "0305AA0964FA9F31"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 17.5d
-			y: 2.0d
+			tasks: [{
+				id: "1384A9A694DC856A"
+				item: { count: 1, id: "grimsoul:looting_card" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1ED1A67F5A866D7A"]
 			id: "6AFAB8952B89334A"
-			rewards: [
-				{
-					id: "1F6661DC4DEB8568"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "07157B4FA3F35D64"
-					item: {
-						count: 1
-						id: "grimsoul:settings_card"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 8.5d
+			rewards: [{
+				id: "1F6661DC4DEB8568"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "07157B4FA3F35D64"
+				item: { count: 1, id: "grimsoul:settings_card" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.5d
 		}
 		{
+			dep_line_visibility: {
+				13227473A672DD90: 0b
+				1AC90C1E1EE75374: 0b
+				4F59916FB5D28F70: 0b
+				58121D0BF64147EE: 0b
+			}
 			dependencies: [
 				"1AC90C1E1EE75374"
 				"024C8622FD7594FE"
@@ -628,38 +541,29 @@
 			tasks: [
 				{
 					id: "1D0CD5B2960D791F"
-					item: {
-						count: 1
-						id: "grimsoul:reaper_block"
-					}
+					item: { count: 1, id: "grimsoul:reaper_block" }
 					type: "item"
 				}
 				{
-					id: "2F77D61F27681CD4"
-					item: {
-						count: 1
-						id: "grimsoul:speed_card"
-					}
-					type: "item"
 					count: 8L
+					id: "2F77D61F27681CD4"
+					item: { count: 1, id: "grimsoul:speed_card" }
+					type: "item"
 				}
 				{
-					id: "117EFC0C2012EE77"
-					item: {
-						count: 1
-						id: "grimsoul:range_card"
-					}
-					type: "item"
 					count: 4L
+					id: "117EFC0C2012EE77"
+					item: { count: 1, id: "grimsoul:range_card" }
+					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 7.5d
+			x: 11.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0B75A41B5B35A664"]
-			id: "0E45962E7F5398FD"
 			hide_dependency_lines: true
+			id: "0E45962E7F5398FD"
 			rewards: [
 				{
 					id: "1DA4FA612B0F9243"
@@ -684,182 +588,135 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "1816BE1F02A2707F"
-					item: {
-						count: 1
-						id: "grimsoul:reaper_generator"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1816BE1F02A2707F"
+				item: { count: 1, id: "grimsoul:reaper_generator" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 15.5d
+			y: 16.25d
 		}
 		{
 			dependencies: ["0E45962E7F5398FD"]
 			id: "67D216C266479DE8"
-			hide_dependent_lines: true
-			rewards: [
-				{
-					id: "551BA1072656A30D"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0D3B53729C06EAF3"
-					item: {
-						count: 1
-						id: "grimsoul:energy_cell"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 15.0d
+			rewards: [{
+				id: "551BA1072656A30D"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D3B53729C06EAF3"
+				item: { count: 1, id: "grimsoul:energy_cell" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.25d
 		}
 		{
 			dependencies: ["0E45962E7F5398FD"]
 			id: "7A5257956171C822"
-			rewards: [
-				{
-					id: "1F621A317BB0CEBF"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15C93CE6701E7780"
-					item: {
-						count: 1
-						id: "grimsoul:essence_spawner"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 16.5d
+			rewards: [{
+				id: "1F621A317BB0CEBF"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15C93CE6701E7780"
+				item: { count: 1, id: "grimsoul:essence_spawner" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.25d
 		}
 		{
 			dependencies: ["7A5257956171C822"]
 			id: "66A1EF3E206C1707"
-			rewards: [
-				{
-					id: "1D8D105638AC9A50"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2468EB3163B4DDA6"
-					item: {
-						count: 1
-						id: "grimsoul:count_card"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 13.5d
+			rewards: [{
+				id: "1D8D105638AC9A50"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2468EB3163B4DDA6"
+				item: { count: 1, id: "grimsoul:count_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.25d
 		}
 		{
 			dependencies: ["7A5257956171C822"]
+			hide_dependency_lines: true
 			id: "11036351A7A46424"
-			rewards: [
-				{
-					id: "174D48A2F97517E2"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0AD1441903239979"
-					item: {
-						count: 1
-						id: "grimsoul:no_player_needed_card"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 15.5d
+			rewards: [{
+				id: "174D48A2F97517E2"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0AD1441903239979"
+				item: { count: 1, id: "grimsoul:no_player_needed_card" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 18.25d
 		}
 		{
 			dependencies: ["7A5257956171C822"]
 			id: "188AB11A8594A21D"
-			rewards: [
-				{
-					id: "4155E669D1E29436"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "177532F219559FB7"
-					item: {
-						count: 1
-						id: "grimsoul:ignore_light_card"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 17.0d
+			rewards: [{
+				id: "4155E669D1E29436"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "177532F219559FB7"
+				item: { count: 1, id: "grimsoul:ignore_light_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.25d
 		}
 		{
 			dependencies: ["188AB11A8594A21D"]
 			id: "1EF9518B8733271A"
-			rewards: [
-				{
-					id: "1627CEE6EFC4B181"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "145030F9B84A1158"
-					item: {
-						count: 1
-						id: "grimsoul:ignore_spawn_conditions_card"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 16.0d
+			rewards: [{
+				id: "1627CEE6EFC4B181"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "145030F9B84A1158"
+				item: { count: 1, id: "grimsoul:ignore_spawn_conditions_card" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.25d
 		}
 		{
 			dependencies: ["7A5257956171C822"]
+			hide_dependency_lines: true
 			id: "14BDE3C6F115F48D"
-			rewards: [
-				{
-					id: "15DDA89EFCC7C52A"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "124DB0249E62ABD5"
-					item: {
-						count: 1
-						id: "grimsoul:no_ai_card"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 19.0d
+			rewards: [{
+				id: "15DDA89EFCC7C52A"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "124DB0249E62ABD5"
+				item: { count: 1, id: "grimsoul:no_ai_card" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 18.25d
 		}
 		{
+			dep_line_visibility: {
+				11036351A7A46424: 0b
+				14BDE3C6F115F48D: 0b
+				66A1EF3E206C1707: 0b
+				67D216C266479DE8: 0b
+			}
 			dependencies: [
 				"66A1EF3E206C1707"
 				"11036351A7A46424"
@@ -874,44 +731,43 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
+				{
+					id: "09CFDF7416606D5F"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
 			]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "3D21C6CB266DDBC8"
-					item: {
-						count: 1
-						id: "grimsoul:essence_spawner"
-					}
+					item: { count: 1, id: "grimsoul:essence_spawner" }
 					type: "item"
 				}
 				{
-					id: "1505174784C3B864"
-					item: {
-						count: 1
-						id: "grimsoul:count_card"
-					}
-					type: "item"
 					count: 4L
+					id: "1505174784C3B864"
+					item: { count: 1, id: "grimsoul:count_card" }
+					type: "item"
 				}
 				{
-					id: "138F2F64083AB0B0"
-					item: {
-						count: 1
-						id: "grimsoul:speed_card"
-					}
-					type: "item"
 					count: 16L
+					id: "138F2F64083AB0B0"
+					item: { count: 1, id: "grimsoul:speed_card" }
+					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 16.0d
+			x: 8.5d
+			y: 16.25d
 		}
 		{
-			dependencies: ["02E1535B548B0D78", "1B25394923760283"]
-			id: "1959E7BDBCC13ECE"
+			dependencies: [
+				"02E1535B548B0D78"
+				"1B25394923760283"
+			]
 			hide_dependency_lines: true
+			id: "1959E7BDBCC13ECE"
 			rewards: [
 				{
 					id: "23D2AED9DDF9E284"
@@ -928,18 +784,13 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "7F4FC839AAF71C97"
-					item: {
-						count: 1
-						id: "grimsoul:data_core"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7F4FC839AAF71C97"
+				item: { count: 1, id: "grimsoul:data_core" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 23.5d
+			y: 23.0d
 		}
 		{
 			dependencies: ["1959E7BDBCC13ECE"]
@@ -960,121 +811,104 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "minecraft:zombie"
-					id: "126C4C1E4833DA4D"
-					type: "kill"
-					value: 25L
-				}
-			]
-			x: 2.5d
-			y: 22.5d
+			shape: "octagon"
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "126C4C1E4833DA4D"
+				type: "kill"
+				value: 25L
+			}]
+			x: 2.0d
+			y: 23.0d
 		}
 		{
 			dependencies: ["1959E7BDBCC13ECE"]
 			id: "12C239A7FA1778F0"
-			rewards: [
-				{
-					id: "31F5E2E7629D955B"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-			]
-			tasks: [
-				{
-					id: "1D738F974F2E789B"
-					item: {
-						count: 1
-						id: "minecraft:netherite_scrap"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 24.5d
+			rewards: [{
+				id: "31F5E2E7629D955B"
+				type: "xp_levels"
+				xp_levels: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 4L
+				id: "1D738F974F2E789B"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 25.0d
 		}
 		{
-			dependencies: ["24C53145AB1AEC33", "12C239A7FA1778F0"]
+			dep_line_visibility: {
+				12C239A7FA1778F0: 0b
+			}
+			dependencies: [
+				"24C53145AB1AEC33"
+				"12C239A7FA1778F0"
+			]
 			id: "14B62C2E599F80BF"
-			rewards: [
-				{
-					id: "187526FF3E5EB075"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "158280A1D8C4509E"
-					item: {
-						count: 1
-						id: "grimsoul:simulation_chamber"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 23.5d
+			rewards: [{
+				id: "187526FF3E5EB075"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "158280A1D8C4509E"
+				item: { count: 1, id: "grimsoul:simulation_chamber" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 23.0d
 		}
 		{
 			dependencies: ["14B62C2E599F80BF"]
 			id: "5E6E790FD770F5CC"
-			rewards: [
-				{
-					id: "1AD126A1ED18FE0E"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1B4F68A794E37591"
-					item: {
-						count: 1
-						id: "grimsoul:efficiency_card"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 22.5d
+			rewards: [{
+				id: "1AD126A1ED18FE0E"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B4F68A794E37591"
+				item: { count: 1, id: "grimsoul:efficiency_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 25.0d
 		}
 		{
 			dependencies: ["14B62C2E599F80BF"]
 			id: "126D66C02D318A1F"
-			rewards: [
-				{
-					id: "72445488D84F1209"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "72445488D84F1209"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "5198A46775C64DDC"
-					item: {
-						count: 1
-						id: "grimsoul:player_kill_card"
-					}
+					item: { count: 1, id: "grimsoul:player_kill_card" }
 					type: "item"
 				}
 				{
-					id: "105B961DB7A14FC7"
-					item: {
-						count: 1
-						id: "grimsoul:speed_card"
-					}
-					type: "item"
 					count: 16L
+					id: "105B961DB7A14FC7"
+					item: { count: 1, id: "grimsoul:speed_card" }
+					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 24.5d
+			x: 6.0d
+			y: 23.0d
 		}
 		{
-			dependencies: ["126D66C02D318A1F", "5E6E790FD770F5CC"]
+			dep_line_visibility: {
+				5E6E790FD770F5CC: 0b
+			}
+			dependencies: [
+				"126D66C02D318A1F"
+				"5E6E790FD770F5CC"
+			]
 			id: "1114353C55484A54"
 			rewards: [
 				{
@@ -1090,55 +924,48 @@
 					}
 					type: "item"
 				}
+				{
+					id: "19EFB5D596E67638"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
 			]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
-					id: "137DBC5DB2DDDF3A"
-					item: {
-						count: 1
-						id: "grimsoul:simulation_chamber"
-					}
-					type: "item"
 					count: 4L
+					id: "137DBC5DB2DDDF3A"
+					item: { count: 1, id: "grimsoul:simulation_chamber" }
+					type: "item"
 				}
 				{
-					id: "73A06C3C12B5B23B"
-					item: {
-						count: 1
-						id: "grimsoul:data_core"
-					}
-					type: "item"
 					count: 4L
+					id: "73A06C3C12B5B23B"
+					item: { count: 1, id: "grimsoul:data_core" }
+					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 23.5d
+			x: 8.5d
+			y: 23.0d
 		}
 		{
 			dependencies: ["1114353C55484A54"]
-			id: "40BFAD9E297307B5"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1BEF29A50F8AD701"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-			]
-			tasks: [
-				{
-					id: "178733174B23C870"
-					item: {
-						count: 1
-						id: "minecraft:nether_star"
-					}
-					type: "item"
-				}
-			]
+			id: "40BFAD9E297307B5"
+			rewards: [{
+				id: "1BEF29A50F8AD701"
+				type: "xp_levels"
+				xp_levels: 9
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "178733174B23C870"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 28.0d
+			y: 29.25d
 		}
 		{
 			dependencies: ["40BFAD9E297307B5"]
@@ -1168,66 +995,47 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "128F8A2B7B4BD914"
-					item: {
-						count: 1
-						id: "grimsoul:soul_steel"
-					}
-					type: "item"
-					count: 6L
-				}
-			]
-			x: 2.5d
-			y: 28.0d
+			tasks: [{
+				count: 6L
+				id: "128F8A2B7B4BD914"
+				item: { count: 1, id: "grimsoul:soul_steel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 29.25d
 		}
 		{
 			dependencies: ["1B27023083CAC8C9"]
 			id: "1B0A00060E62F34C"
-			rewards: [
-				{
-					id: "1C48FF8E3D980B72"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "39578FE7B0A220DB"
-					item: {
-						count: 1
-						id: "grimsoul:soul_forge_casing"
-					}
-					type: "item"
-					count: 24L
-				}
-			]
-			x: 5.0d
-			y: 28.0d
+			rewards: [{
+				id: "1C48FF8E3D980B72"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 24L
+				id: "39578FE7B0A220DB"
+				item: { count: 1, id: "grimsoul:soul_forge_casing" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 29.25d
 		}
 		{
 			dependencies: ["1B0A00060E62F34C"]
 			id: "3BC5170127E57102"
-			rewards: [
-				{
-					id: "2A3C0A2B4824DD19"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "145A24A830F87141"
-					item: {
-						count: 1
-						id: "grimsoul:soul_forge"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 28.0d
+			rewards: [{
+				id: "2A3C0A2B4824DD19"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "145A24A830F87141"
+				item: { count: 1, id: "grimsoul:soul_forge" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 29.25d
 		}
 		{
 			dependencies: ["3BC5170127E57102"]
@@ -1238,19 +1046,19 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1572AACF61BFCD8C"
-					item: {
-						count: 1
-						id: "grimsoul:boss_core_card"
-					}
-					type: "item"
+					id: "668E74B8C5FFE45E"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 10.0d
-			y: 28.0d
+			tasks: [{
+				id: "1572AACF61BFCD8C"
+				item: { count: 1, id: "grimsoul:boss_core_card" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 29.25d
 		}
 		{
 			dependencies: [
@@ -1262,61 +1070,44 @@
 				"1266578039723930"
 				"6AFAB8952B89334A"
 			]
-			id: "192BF222A7420B2D"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "12B288D12DFF0649"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			id: "192BF222A7420B2D"
+			rewards: [{
+				id: "12B288D12DFF0649"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "18F89BE90F94236D"
-					item: {
-						count: 1
-						id: "grimsoul:reaper_block"
-					}
+					item: { count: 1, id: "grimsoul:reaper_block" }
 					type: "item"
 				}
 				{
 					id: "158B30DE6CE946AF"
-					item: {
-						count: 1
-						id: "grimsoul:essence_spawner"
-					}
+					item: { count: 1, id: "grimsoul:essence_spawner" }
 					type: "item"
 				}
 				{
 					id: "02E23CD27A3BEDC1"
-					item: {
-						count: 1
-						id: "grimsoul:simulation_chamber"
-					}
+					item: { count: 1, id: "grimsoul:simulation_chamber" }
 					type: "item"
 				}
 				{
 					id: "1C144D84B7F2D9D7"
-					item: {
-						count: 1
-						id: "grimsoul:soul_forge"
-					}
+					item: { count: 1, id: "grimsoul:soul_forge" }
 					type: "item"
 				}
 				{
 					id: "267808200FF00D51"
-					item: {
-						count: 1
-						id: "grimsoul:energy_cell"
-					}
+					item: { count: 1, id: "grimsoul:energy_cell" }
 					type: "item"
 				}
 			]
-			x: 20.5d
-			y: 14.0d
+			x: 10.5d
+			y: 29.75d
 		}
 		{
 			icon: {
@@ -1328,14 +1119,238 @@
 			id: "6BBA6146985EE68C"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "021B4076543D697A"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "021B4076543D697A"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["1ED1A67F5A866D7A"]
+			hide_dependency_lines: true
+			id: "3C3557735EE2468E"
+			rewards: [{
+				id: "365C0738B41DF15F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BD68B97CCB6310C"
+				item: { count: 1, id: "grimsoul:soul_tether" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["3BC5170127E57102"]
+			hide_dependency_lines: true
+			id: "1F621B55090A465F"
+			rewards: [{
+				id: "1907BAC9582A74F0"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "741209173E97A79F"
+				item: { count: 1, id: "grimsoul:parallel_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["3BC5170127E57102"]
+			hide_dependency_lines: true
+			id: "59C3AC2F3D18B150"
+			rewards: [{
+				id: "5A3F04A4559F7CEF"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1261066C3FC4514F"
+				item: { count: 1, id: "grimsoul:wither_sigil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["59C3AC2F3D18B150"]
+			icon: {
+				id: "grimsoul:wither_heart"
+			}
+			id: "70348F143966202C"
+			rewards: [
+				{
+					id: "3CDCC258B5B7FF3D"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "5ACE8B4E607729D6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "grimsoul:soul_wither"
+				icon: {
+					id: "grimsoul:wither_heart"
+				}
+				id: "7BFC9C018930248A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 35.0d
+		}
+		{
+			dependencies: ["70348F143966202C"]
+			id: "1F651978AFB0562A"
+			rewards: [{
+				id: "1456624136A1CCF5"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "515BFFADCCB7ED26"
+				item: { count: 1, id: "grimsoul:soul_scythe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 37.5d
+		}
+		{
+			dependencies: ["70348F143966202C"]
+			id: "364F92BBB9E0187F"
+			rewards: [{
+				id: "55934D7284E38313"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "163FDEBA3835F06C"
+				item: { count: 1, id: "grimsoul:warden_sigil" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["364F92BBB9E0187F"]
+			icon: {
+				id: "grimsoul:warden_heart"
+			}
+			id: "7FEE5CFDCD4EEA27"
+			rewards: [
+				{
+					id: "5267A018261C746E"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "540C94F65EB82CFB"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "grimsoul:soul_warden"
+				icon: {
+					id: "grimsoul:warden_heart"
+				}
+				id: "7C7A4E7D578AB578"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 35.0d
+		}
+		{
+			dep_line_visibility: {
+				1F651978AFB0562A: 0b
+			}
+			dependencies: [
+				"1F651978AFB0562A"
+				"7FEE5CFDCD4EEA27"
+			]
+			id: "7EB005E6770C7183"
+			rewards: [
+				{
+					id: "7A6C9877554F0EC9"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "73061BB65490B18D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "1D9386B5AA639F63"
+				item: { count: 1, id: "grimsoul:awakened_soul_scythe" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 35.0d
+		}
+		{
+			dependencies: ["1B27023083CAC8C9"]
+			hide_dependency_lines: true
+			id: "194F8310F8A43F6F"
+			rewards: [{
+				id: "7B9E96C342648EA5"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7DB23D57D648E631"
+				item: { count: 1, id: "grimsoul:soul_plating" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 39.5d
+		}
+		{
+			dependencies: ["194F8310F8A43F6F"]
+			icon: {
+				id: "grimsoul:soul_chestplate"
+			}
+			id: "30DCD45C25C39829"
+			rewards: [
+				{
+					id: "73FE1DE18C651C1E"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "53FCFC0FCE72BE29"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "grimsoul:soul_armor"
+				criterion: ""
+				icon: {
+					id: "grimsoul:soul_chestplate"
+				}
+				id: "7AA4A63DDA74F4A1"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 39.5d
 		}
 	]
 }

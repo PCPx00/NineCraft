@@ -1,0 +1,1911 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "golemgarage"
+	group: "47FDD49D5CA751DC"
+	icon: {
+		id: "golemgarage:manual"
+	}
+	id: "11D9888F6073E098"
+	images: [
+		{
+			height: 3.0d
+			id: "39F8CC05E617A72F"
+			image: "ninecraft:textures/quests/titles/golemgarage.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 4.25d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "12EDE1AA450C98A2"
+			image: "ninecraft:textures/quests/tiers/golemgarage_0.png"
+			rotation: 0.0d
+			width: 13.0d
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "57ABCF2253FCA168"
+			image: "ninecraft:textures/quests/tiers/golemgarage_1.png"
+			rotation: 0.0d
+			width: 13.0d
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			height: 2.0d
+			id: "1D290669360897E3"
+			image: "ninecraft:textures/quests/tiers/golemgarage_2.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 18.0d
+		}
+		{
+			height: 2.0d
+			id: "5A450A0DE27B6A8E"
+			image: "ninecraft:textures/quests/tiers/golemgarage_3.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.25d
+			y: 26.25d
+		}
+		{
+			height: 2.0d
+			id: "316405C0617BF263"
+			image: "ninecraft:textures/quests/tiers/golemgarage_4.png"
+			rotation: 0.0d
+			width: 6.0d
+			x: 1.75d
+			y: 37.5d
+		}
+		{
+			height: 2.0d
+			id: "12F8178AB25D29AB"
+			image: "ninecraft:textures/quests/tiers/golemgarage_5.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 46.75d
+		}
+		{
+			height: 2.0d
+			id: "723494FF8B771566"
+			image: "ninecraft:textures/quests/tiers/golemgarage_6.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: 55.0d
+		}
+		{
+			height: 2.0d
+			id: "3453B0EE8FA9DAAB"
+			image: "ninecraft:textures/quests/tiers/golemgarage_7.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: 64.75d
+		}
+		{
+			height: 2.0d
+			id: "313951D01B60EEED"
+			image: "ninecraft:textures/quests/tiers/golemgarage_8.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 3.75d
+			y: 71.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3D3593A8530E4A2B"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 38.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1938B9AE4842E884"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "17484C2A8CB8704D"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 19.0d
+			y: 75.5d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "110DC10C45AAE53D"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 5.8d
+			y: 12.75d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "39EC08D8495A3D50"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 8.2d
+			y: 38.25d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "1E4A8661DC907D8E"
+			image: "ninecraft:textures/quests/sigils/golemgarage.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 5.8d
+			y: 63.75d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7FF8E43A02A19746"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "5A4E1CE616533DB3"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "3D18C3C87CCC24B5"
+			rewards: [
+				{
+					id: "33DC288DE987AF1B"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "558122B23F31EB38"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 32
+					id: "39D828F2809F8350"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "7E3E78814A37B8BE"
+				item: { count: 1, id: "golemgarage:manual" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D18C3C87CCC24B5"]
+			id: "181AD2C8683CBE1A"
+			rewards: [{
+				id: "73F3E38A9D4ECB70"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7221D7F3432001FC"
+				item: { count: 1, id: "golemgarage:golem" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["181AD2C8683CBE1A"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "18366AD26C498DC8"
+			rewards: [
+				{
+					id: "79C504C8708DC09C"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "12BE882D948C9A72"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:first_golem"
+				criterion: ""
+				icon: {
+					id: "minecraft:carved_pumpkin"
+				}
+				id: "3F02F3157B62A335"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18366AD26C498DC8"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "51E8AAEFFDD97856"
+			rewards: [
+				{
+					id: "7A709F18D9956C31"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3053920167163B66"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:fit_part"
+				criterion: ""
+				icon: {
+					id: "minecraft:iron_ingot"
+				}
+				id: "572C61184B873FA2"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["51E8AAEFFDD97856"]
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "548BE8BBAB38CB26"
+			rewards: [{
+				id: "123FEA8ED3D97508"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:redstone_block"
+				}
+				id: "15C4E57B77F6015C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(golemgarage:redstone_core)item(golemgarage:furnace_core)item(golemgarage:lightning_core)item(golemgarage:solar_core)item(golemgarage:medic_core)item(golemgarage:soul_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["51E8AAEFFDD97856"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "3C04D791B281E16B"
+			rewards: [
+				{
+					id: "329022F06811A633"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3DECA188E4F72DD2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:matched_set"
+				criterion: ""
+				icon: {
+					id: "minecraft:gold_ingot"
+				}
+				id: "163E89021838663F"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18366AD26C498DC8"]
+			id: "1ABF6EA25A9A07FE"
+			rewards: [{
+				id: "5D7FCEA342E9F3F8"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "7BEFC90FBD9126DD"
+				item: { count: 1, id: "golemgarage:repair_kit" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3C04D791B281E16B"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "14935160CCB5F4EA"
+			rewards: [
+				{
+					id: "11ABD9A07C89502D"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "10A6CF3779B0CDF4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:endgame_part"
+				criterion: ""
+				icon: {
+					id: "minecraft:netherite_ingot"
+				}
+				id: "341D7612BA50FB99"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18366AD26C498DC8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "golemgarage:rule_card"
+			}
+			id: "51D1EA7D84438DA2"
+			rewards: [
+				{
+					id: "351BB0DCA87D7A90"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3D4A5AB0D439C3AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:rules"
+				criterion: ""
+				icon: {
+					id: "golemgarage:rule_card"
+				}
+				id: "119CBE4AED0D0F01"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["51D1EA7D84438DA2"]
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "72D1D56510CDB71F"
+			rewards: [{
+				id: "332A97CCC8B38ED7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:iron_hoe"
+				}
+				id: "5641CF34AA24A303"
+				item: { components: { "ftbfiltersystem:filter": "or(item(golemgarage:scythe_arms)item(golemgarage:grabber_claws))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["51D1EA7D84438DA2"]
+			icon: {
+				id: "golemgarage:golem_linker"
+			}
+			id: "77DDCA6C7F2F6F72"
+			rewards: [
+				{
+					id: "7E7FCAF97321691F"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "12715EB1F2368017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:linked"
+				criterion: ""
+				icon: {
+					id: "golemgarage:golem_linker"
+				}
+				id: "5203D017804EA6B9"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["51D1EA7D84438DA2"]
+			id: "3FB74D1E7A694917"
+			rewards: [{
+				id: "524F026D8FFE199E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "1235D78BE24F5A12"
+				item: { count: 1, id: "golemgarage:rule_card" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["77DDCA6C7F2F6F72"]
+			id: "1C9B6257A6ED5A73"
+			rewards: [{
+				id: "32B28A1A89430F59"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "35E3F6687E1713F2"
+				item: { count: 1, id: "golemgarage:golem_dock" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["77DDCA6C7F2F6F72"]
+			id: "1528EE9D43C4A6A9"
+			rewards: [{
+				id: "306712F5073D3AE0"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "317E551422467FD6"
+				item: { count: 1, id: "golemgarage:signal_plate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.25d
+		}
+		{
+			dependencies: ["3FB74D1E7A694917"]
+			icon: {
+				id: "golemgarage:crew_board"
+			}
+			id: "1415CE5075D6694F"
+			rewards: [
+				{
+					id: "77DFC88704D8C516"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "5754E1E4FC7E9CF7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:crew"
+				criterion: ""
+				icon: {
+					id: "golemgarage:crew_board"
+				}
+				id: "5C252E9080378577"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["77DDCA6C7F2F6F72"]
+			icon: {
+				id: "golemgarage:golem_tablet"
+			}
+			id: "50ECFDAAAB9E0522"
+			rewards: [
+				{
+					id: "39A925D88A1BC5AF"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "38181FF528710EEC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:tablet"
+				criterion: ""
+				icon: {
+					id: "golemgarage:golem_tablet"
+				}
+				id: "7B471BF337055EE5"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["3FB74D1E7A694917"]
+			id: "54E3DA3F0272F51F"
+			rewards: [{
+				id: "749D2B9D59B33765"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D61A8403F542A4E"
+				item: { count: 1, id: "golemgarage:blueprint" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 15.75d
+		}
+		{
+			dependencies: ["51E8AAEFFDD97856"]
+			hide_dependency_lines: true
+			id: "1BEDBFC6E6523A14"
+			rewards: [{
+				id: "56E1FE963452FCF7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "39DD3D1456695ADB"
+				item: { count: 1, id: "golemgarage:module_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["1BEDBFC6E6523A14"]
+			icon: {
+				id: "golemgarage:module_speed"
+			}
+			id: "1636ECE7B8FB5072"
+			rewards: [
+				{
+					id: "768D47E470C95E26"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "71BE8A1BEA387AC2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:module"
+				criterion: ""
+				icon: {
+					id: "golemgarage:module_speed"
+				}
+				id: "1128A17E2CC839C5"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["1636ECE7B8FB5072"]
+			icon: {
+				id: "golemgarage:module_magnet"
+			}
+			id: "13880525BE7E69B9"
+			rewards: [
+				{
+					id: "5391492EA7D73757"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "11EC0A358E72D06A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:two_modules"
+				criterion: ""
+				icon: {
+					id: "golemgarage:module_magnet"
+				}
+				id: "5573D23099040422"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["51E8AAEFFDD97856"]
+			hide_dependency_lines: true
+			id: "5ADCD6856BA70368"
+			rewards: [{
+				id: "7785EA3970AF1584"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FBE2C746C63B61C"
+				item: { count: 1, id: "golemgarage:fabricator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["51E8AAEFFDD97856"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:red_dye"
+			}
+			id: "3D942452C22448AF"
+			optional: true
+			rewards: [
+				{
+					id: "11B0C24D653E37E8"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1AF225663F5D98C0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "golemgarage:paint"
+				criterion: ""
+				icon: {
+					id: "minecraft:red_dye"
+				}
+				id: "1892707EC0BE9CFA"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3D942452C22448AF"]
+			icon: {
+				id: "golemgarage:spray_can_flames"
+			}
+			id: "38217D11894046FE"
+			optional: true
+			rewards: [
+				{
+					id: "737B27084ECB0802"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3A87F37F985B85E8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "golemgarage:spray"
+				criterion: ""
+				icon: {
+					id: "golemgarage:spray_can_flames"
+				}
+				id: "545EC52D731ACC3A"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3D18C3C87CCC24B5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "golemgarage:garage_controller"
+			}
+			id: "1BF7A4D3E95514CE"
+			rewards: [
+				{
+					id: "3D9D03841E4A0EFB"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "1465BCDFCE70431F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:garage_build"
+				criterion: ""
+				icon: {
+					id: "golemgarage:garage_controller"
+				}
+				id: "5B67BAB7C0E931EF"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 28.75d
+		}
+		{
+			dependencies: ["1BF7A4D3E95514CE"]
+			id: "309E844255BFE8C1"
+			rewards: [{
+				id: "1B1C5839E87E0B3B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "11396513A04D8696"
+				item: { count: 1, id: "golemgarage:laser_emitter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["309E844255BFE8C1"]
+			icon: {
+				id: "golemgarage:garage_blueprint"
+			}
+			id: "1E4529FEFF07B632"
+			rewards: [
+				{
+					id: "1BEA3A1068AD6852"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "39BCFC1944C417C7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:auto_build"
+				criterion: ""
+				icon: {
+					id: "golemgarage:garage_blueprint"
+				}
+				id: "7F7E1EE179480402"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 30.75d
+		}
+		{
+			dependencies: ["309E844255BFE8C1"]
+			icon: {
+				id: "golemgarage:garage_door"
+			}
+			id: "5694DCB855A24215"
+			rewards: [
+				{
+					id: "1A4FA2879FA24EBE"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "51D95F9F99D4B7DD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:garage_repair"
+				criterion: ""
+				icon: {
+					id: "golemgarage:garage_door"
+				}
+				id: "100B9B4E8262B0F8"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["5694DCB855A24215"]
+			id: "16DE5BA1D7045854"
+			rewards: [{
+				id: "75EAF5F1BA28DD48"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50AC016877A59FDB"
+				item: { count: 1, id: "golemgarage:steel_emitter" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3D18C3C87CCC24B5"]
+			hide_dependency_lines: true
+			id: "14138630DFE2EF85"
+			rewards: [{
+				id: "3628614DC0ABBF19"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "58C30B7AED99E916"
+				item: { count: 1, id: "golemgarage:scrap" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["14138630DFE2EF85"]
+			icon: {
+				id: "golemgarage:solar_panel"
+			}
+			id: "51369C4E31322B5B"
+			rewards: [
+				{
+					id: "7818C6095581279A"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "59ADF72736E40FF7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:power"
+				criterion: ""
+				icon: {
+					id: "golemgarage:solar_panel"
+				}
+				id: "50CBEE19E6348113"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["51369C4E31322B5B"]
+			id: "55621B85AB0C67E4"
+			rewards: [{
+				id: "713032AB58E5781E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1565F6D628CB76F2"
+				item: { count: 1, id: "golemgarage:battery" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["1BF7A4D3E95514CE"]
+			id: "7C3C3175E5EE674C"
+			optional: true
+			rewards: [{
+				id: "344914F98CBAF759"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "39B448147EE99E29"
+				item: { count: 1, id: "golemgarage:garage_radio" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 31.25d
+		}
+		{
+			dependencies: ["14138630DFE2EF85"]
+			id: "17BAFB5C666678A5"
+			optional: true
+			rewards: [{
+				id: "1AFFD7926FDEC976"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "324493244ECC0861"
+				item: { count: 1, id: "golemgarage:chain_hoist" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 35.25d
+		}
+		{
+			dependencies: ["3D18C3C87CCC24B5"]
+			hide_dependency_lines: true
+			id: "7F85EB18FA687617"
+			rewards: [
+				{
+					id: "5C3448CB738E9F4B"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "754C0456ABBAB56E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "368B06FC8977E3AE"
+				item: { count: 1, id: "golemgarage:cub" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 42.0d
+		}
+		{
+			dependencies: ["7F85EB18FA687617"]
+			id: "3EF6852CC9C942BC"
+			rewards: [{
+				id: "7E252FDD76CC241F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "325D7D275328B7BD"
+				item: { count: 1, id: "golemgarage:cub_bed" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["3EF6852CC9C942BC"]
+			id: "718118C43346586C"
+			rewards: [{
+				id: "58B3E188CD908E80"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B1D4A2E746B92D2"
+				item: { count: 1, id: "golemgarage:cub_charger" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["7F85EB18FA687617"]
+			icon: {
+				id: "golemgarage:outfit_cap"
+			}
+			id: "15C423DA1931CB04"
+			optional: true
+			rewards: [
+				{
+					id: "36485915C96EBD5C"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "78D7881DE4C9498F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "golemgarage:cub_dress"
+				criterion: ""
+				icon: {
+					id: "golemgarage:outfit_cap"
+				}
+				id: "3D4388B8D206E377"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 39.5d
+		}
+		{
+			dependencies: ["15C423DA1931CB04"]
+			icon: {
+				id: "golemgarage:outfit_witch_hat"
+			}
+			id: "105389D8F398F826"
+			optional: true
+			rewards: [
+				{
+					id: "7654C0ECE820767E"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "7509D9288438A338"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "golemgarage:cub_full_set"
+				criterion: ""
+				icon: {
+					id: "golemgarage:outfit_witch_hat"
+				}
+				id: "3F2AB0222DF1AF83"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 39.5d
+		}
+		{
+			dependencies: ["7F85EB18FA687617"]
+			icon: {
+				id: "minecraft:cookie"
+			}
+			id: "395785C2C43FBCE3"
+			rewards: [
+				{
+					id: "1CF0ADFAC5A1B7A1"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "5BA1D4AC04330DC6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:cub_grow"
+				criterion: ""
+				icon: {
+					id: "minecraft:cookie"
+				}
+				id: "176CD106893D7ACD"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 44.5d
+		}
+		{
+			dependencies: ["51D1EA7D84438DA2"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "396EAE17F5E4110B"
+			rewards: [
+				{
+					id: "7B376F521F0F31A2"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "71A1975A9DC6B7FA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:golem_kill"
+				criterion: ""
+				icon: {
+					id: "minecraft:iron_sword"
+				}
+				id: "34DCC4389AC69E59"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 50.75d
+		}
+		{
+			dependencies: ["396EAE17F5E4110B"]
+			icon: {
+				id: "golemgarage:war_horn"
+			}
+			id: "338D9FC07A193444"
+			rewards: [
+				{
+					id: "3E73ADF3DF3BC4C8"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3BD47D0CD58F3132"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:war_horn"
+				criterion: ""
+				icon: {
+					id: "golemgarage:war_horn"
+				}
+				id: "1754EAED19E076AA"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 52.75d
+		}
+		{
+			dependencies: ["396EAE17F5E4110B"]
+			icon: {
+				id: "minecraft:golden_sword"
+			}
+			id: "3CDAA1F6CC41735D"
+			rewards: [
+				{
+					id: "1D0D0DE62BCEC554"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3A64044FD384F27F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:veteran"
+				criterion: ""
+				icon: {
+					id: "minecraft:golden_sword"
+				}
+				id: "54DC53DE789D3477"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 50.75d
+		}
+		{
+			dependencies: ["3CDAA1F6CC41735D"]
+			icon: {
+				id: "golemgarage:legend_medal"
+			}
+			id: "59B41258A51B8E2B"
+			rewards: [
+				{
+					id: "3D0A52EDD8F6CE80"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "5FB2800259F70E74"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:legend"
+				criterion: ""
+				icon: {
+					id: "golemgarage:legend_medal"
+				}
+				id: "1FDFA75F9A5755C3"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 50.75d
+		}
+		{
+			dependencies: ["396EAE17F5E4110B"]
+			icon: {
+				id: "golemgarage:arena_bell"
+			}
+			id: "7BC3CC27E2CFDCBF"
+			rewards: [
+				{
+					id: "56D033387EE05EA9"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "507A60E6C1BF1C10"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:arena_win"
+				criterion: ""
+				icon: {
+					id: "golemgarage:arena_bell"
+				}
+				id: "53C21406A1735AA4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["7BC3CC27E2CFDCBF"]
+			icon: {
+				id: "golemgarage:arena_cup"
+			}
+			id: "19E03B3B69DC3DB3"
+			rewards: [
+				{
+					id: "165A41BC95CCF6A9"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "126723B2803D9A2D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:cup_won"
+				criterion: ""
+				icon: {
+					id: "golemgarage:arena_cup"
+				}
+				id: "72265D6409DA03BD"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["3CDAA1F6CC41735D"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "5150310D6D33EE64"
+			optional: true
+			rewards: [
+				{
+					id: "360EC4227125D64C"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "36093BFDF43B13D9"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "golemgarage:golem_kill_warden"
+				criterion: ""
+				icon: {
+					id: "minecraft:echo_shard"
+				}
+				id: "349431CE23B386E3"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 52.75d
+		}
+		{
+			dependencies: ["14138630DFE2EF85"]
+			hide_dependency_lines: true
+			id: "3A76F7090B7DE202"
+			rewards: [
+				{
+					id: "507C5A87195F13AC"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "12ED8FC6C0DF8159"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3A95404E4A388591"
+				item: { count: 1, id: "golemgarage:rig" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 59.5d
+		}
+		{
+			dependencies: ["3A76F7090B7DE202"]
+			icon: {
+				id: "golemgarage:rig_interceptor"
+			}
+			id: "7758D951898CF4A7"
+			rewards: [
+				{
+					id: "1610C93BC8F99921"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "55949CE2A195C1BF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:rig_fleet"
+				criterion: ""
+				icon: {
+					id: "golemgarage:rig_interceptor"
+				}
+				id: "1502287AD393F763"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 57.0d
+		}
+		{
+			dependencies: ["3A76F7090B7DE202"]
+			id: "7D4D16B2FC073A29"
+			rewards: [{
+				id: "3F1F4F5CFE389ECC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EAB35A62058C889"
+				item: { count: 1, id: "golemgarage:rig_turret" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 59.5d
+		}
+		{
+			dependencies: ["7D4D16B2FC073A29"]
+			id: "3E66DE7670CBB078"
+			rewards: [{
+				id: "717163272033BB5E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B30DB8C30BF95E8"
+				item: { count: 1, id: "golemgarage:rig_harpoon" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 59.5d
+		}
+		{
+			dependencies: ["3A76F7090B7DE202"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "180D4A21DED5CBE6"
+			rewards: [
+				{
+					id: "3FB873544ED66F87"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "58DDA4C30E80FC24"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:scavenge"
+				criterion: ""
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "17EAF786F0A5A5F3"
+				type: "advancement"
+			}]
+			x: 1.75d
+			y: 57.0d
+		}
+		{
+			dependencies: ["3A76F7090B7DE202"]
+			icon: {
+				id: "golemgarage:rig_plating"
+			}
+			id: "5626F633471CB07B"
+			rewards: [
+				{
+					id: "1D7E14D14908CA71"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "71BE61D6B91A1E5F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:raid_won"
+				criterion: ""
+				icon: {
+					id: "golemgarage:rig_plating"
+				}
+				id: "5FADA9A210F6070F"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 62.0d
+		}
+		{
+			dependencies: ["5626F633471CB07B"]
+			icon: {
+				id: "golemgarage:titan_head"
+			}
+			id: "5E196C28C418696B"
+			rewards: [
+				{
+					id: "55A56537A2C7A6FD"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "3BD8F05160DB7709"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:titan"
+				criterion: ""
+				icon: {
+					id: "golemgarage:titan_head"
+				}
+				id: "1F6D787AD441E357"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 62.0d
+		}
+		{
+			dependencies: ["18366AD26C498DC8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "32E05E39D13E6EE8"
+			rewards: [
+				{
+					id: "7A68576FB5AE7A40"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "505BFC72B17480E2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:rival_met"
+				criterion: ""
+				icon: {
+					id: "minecraft:emerald"
+				}
+				id: "7FB8D16A5D23CC86"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 67.25d
+		}
+		{
+			dependencies: ["32E05E39D13E6EE8"]
+			icon: {
+				id: "golemgarage:tyre"
+			}
+			id: "3E79F83E1B59BC72"
+			rewards: [
+				{
+					id: "377E1341331E44CB"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3BBFB465B881907A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:rival_beaten"
+				criterion: ""
+				icon: {
+					id: "golemgarage:tyre"
+				}
+				id: "18B48FADE88304D3"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 67.25d
+		}
+		{
+			dependencies: ["3E79F83E1B59BC72"]
+			icon: {
+				id: "minecraft:poppy"
+			}
+			id: "3E210B0A8B56E602"
+			rewards: [
+				{
+					id: "3CEA18A9DAEC62F1"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "505136145329F9F0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:rival_friend"
+				criterion: ""
+				icon: {
+					id: "minecraft:poppy"
+				}
+				id: "3B4AE9957852F80A"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 67.25d
+		}
+		{
+			dependencies: ["32E05E39D13E6EE8"]
+			icon: {
+				id: "golemgarage:race_board"
+			}
+			id: "1D0907377A6369D6"
+			rewards: [
+				{
+					id: "77D466C85B4A6972"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "103C1408BE560D5B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:race_won"
+				criterion: ""
+				icon: {
+					id: "golemgarage:race_board"
+				}
+				id: "52FA4822083A8F51"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 69.25d
+		}
+		{
+			dependencies: ["3D18C3C87CCC24B5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_shovel"
+			}
+			id: "1A4571B17E1F2D77"
+			rewards: [
+				{
+					id: "1004394AE8A4C792"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7EC9E40600AA96E1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:story_dig"
+				criterion: ""
+				icon: {
+					id: "minecraft:iron_shovel"
+				}
+				id: "17D94E48194CC38B"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["1A4571B17E1F2D77"]
+			icon: {
+				id: "golemgarage:field_radio"
+			}
+			id: "7F9ECAA7CCB7AA8F"
+			rewards: [
+				{
+					id: "799A2F4811B1868E"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "333EC9CD2167F523"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:story_wake"
+				criterion: ""
+				icon: {
+					id: "golemgarage:field_radio"
+				}
+				id: "5E8B4EDC695CC133"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 74.0d
+		}
+		{
+			dependencies: ["7F9ECAA7CCB7AA8F"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "3044DCDCA26E90D5"
+			rewards: [
+				{
+					id: "18E04519238D1A38"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3127B2DA481BE1F9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:story_1"
+				criterion: ""
+				icon: {
+					id: "minecraft:lightning_rod"
+				}
+				id: "7A8FF210053CE912"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["3044DCDCA26E90D5"]
+			icon: {
+				id: "golemgarage:tyre_stack"
+			}
+			id: "39A39B5CA4A46A26"
+			rewards: [
+				{
+					id: "53E9155E62ED4D4C"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "31020AE21E85F7C1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:story_2"
+				criterion: ""
+				icon: {
+					id: "golemgarage:tyre_stack"
+				}
+				id: "78C582E1C1FFD32F"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["39A39B5CA4A46A26"]
+			icon: {
+				id: "golemgarage:link_core"
+			}
+			id: "730B7985B3BB87EC"
+			rewards: [
+				{
+					id: "384C744A28567051"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "34EF439FDFAFF828"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:story_3"
+				criterion: ""
+				icon: {
+					id: "golemgarage:link_core"
+				}
+				id: "7156253E2AEAE61A"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["730B7985B3BB87EC"]
+			icon: {
+				id: "golemgarage:link_core"
+			}
+			id: "7CDBD8CDB1A5D1EF"
+			rewards: [
+				{
+					id: "70E1CA7FE95134EB"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "73FD8EE51B008DE7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:colossus"
+				criterion: ""
+				icon: {
+					id: "golemgarage:link_core"
+				}
+				id: "77DF9991405F0BA7"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 76.0d
+		}
+		{
+			dependencies: ["730B7985B3BB87EC"]
+			icon: {
+				id: "golemgarage:titan_head"
+			}
+			id: "758C91C7941D1786"
+			rewards: [
+				{
+					id: "309FD58AB3E20A09"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "11A0BC3D101B302F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "golemgarage:story_4"
+				criterion: ""
+				icon: {
+					id: "golemgarage:titan_head"
+				}
+				id: "5CF5338177353808"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["758C91C7941D1786"]
+			icon: {
+				id: "golemgarage:foundry_heart"
+			}
+			id: "3173B41752129DB6"
+			rewards: [
+				{
+					id: "3A8C69248B1B81DD"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "1946BC64D6C49268"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "golemgarage:foreman"
+				criterion: ""
+				icon: {
+					id: "golemgarage:foundry_heart"
+				}
+				id: "5D1F2A2E53BD4D22"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 74.0d
+		}
+	]
+}

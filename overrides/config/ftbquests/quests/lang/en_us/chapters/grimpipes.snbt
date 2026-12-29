@@ -1,92 +1,104 @@
 {
 	quest.104D25730471C208.quest_desc: [
-		"Iron and amethyst. The only tool you need."
+		"The only tool you need."
 		""
 		"§eClick a pipe end§r to switch it between §5Output§r (purple plate) and §6Input§r (gold plate, pulls from the block). Sneak-click an end to disconnect that side, and sneak-click a pipe's core to take that one strand out. Wrenches from other mods work too."
 		""
-		"§e§lHow to complete:§r Craft or make Reaper Wrench and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Reaper Wrench. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.104D25730471C208.title: "Reaper Wrench"
+	quest.104D25730471C208.quest_subtitle: "Iron and amethyst."
+	quest.104D25730471C208.title: "§5Reaper Wrench"
 	quest.10805BABEB01ECAD.quest_desc: [
 		"Empty-hand right-click an §6Input§r end to open its screen: a speed card slot, a 9-slot filter, redstone control and how it shares items out (Round-robin, Nearest first or Random)."
 		""
-		"Right-click an §5Output§r end to set its priority and its own filter. Higher priority fills first."
+		"Right-click an §5Output§r end to set its priority and its own filter. Higher priority fills first. An Output can also set a stock limit: it keeps at most that many of each item or fluid in the block, and the rest flows on."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Hopper and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Hopper. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.10805BABEB01ECAD.title: "Input and Output Ends"
+	quest.10805BABEB01ECAD.title: "§5Input and Output Ends"
 	quest.10E515CB77F13718.quest_desc: [
-		"Paper, amethyst and a glow ink sac. Sneak-click an end to copy its settings, then click other ends to paste them. Speed cards stay put. Great for big sorting walls."
+		"Sneak-click an end to copy its settings, then click other ends to paste them. Speed cards stay put. Great for big sorting walls."
 		""
-		"§e§lHow to complete:§r Craft or make Reaper Imprint and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Reaper Imprint. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.10E515CB77F13718.title: "Reaper Imprint"
+	quest.10E515CB77F13718.quest_subtitle: "Paper, amethyst and a glow ink sac."
+	quest.10E515CB77F13718.title: "§5Reaper Imprint"
 	quest.112744859E5087D1.quest_desc: [
 		"A full Soulforged Omni line: items, fluids, power and chemicals through one clean pipe at top speed, with zero lag."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Reaper Omni Pipe and 4 x Soulforged Pipe Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Reaper Omni Pipe and 4 x Soulforged Pipe Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.112744859E5087D1.title: "Grim Pipe Master"
+	quest.112744859E5087D1.title: "§5Grim Pipe Master"
 	quest.1185BACA85DC1797.quest_desc: [
-		"Item, Fluid and Energy Pipes around an ender pearl. One pipe that moves all four kinds: items, fluids, energy and chemicals."
+		"One pipe that moves all four kinds: items, fluids, energy and chemicals."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Reaper Omni Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Reaper Omni Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1185BACA85DC1797.title: "Reaper Omni Pipe"
+	quest.1185BACA85DC1797.quest_subtitle: "Item, Fluid and Energy Pipes around an ender pearl."
+	quest.1185BACA85DC1797.title: "§5Reaper Omni Pipe"
 	quest.119C51A28D6DF438.quest_desc: [
-		"Nine Craft's own pipe mod, made by §dxTri6§r. Small, black-and-purple, lag-free pipes for items, fluids, energy and Mekanism chemicals, built to match Grim Soul Industries."
+		"Small, black-and-purple, lag-free pipes for items, fluids, energy and Mekanism chemicals, built to match Grim Soul Industries."
 		""
 		"§eThe idea:§r place a pipe, flip the end that should pull to §6Input§r with the Reaper Wrench, and you're done. Speed comes from one card in the Input end, never from the pipes in between."
 		""
 		"Every pipe is polished deepslate and amethyst, so dig up some deepslate to start."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 32 x Cobbled Deepslate and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eTip:§r right-click a pipe with a dye to paint it. Pipes of different colors never join, so lines can run side by side."
+		""
+		"§e§lHow to complete:§r Find or loot 32 x Cobbled Deepslate."
 	]
+	quest.119C51A28D6DF438.quest_subtitle: "Nine Craft's own pipe mod, made by §dxTri6§r."
 	quest.119C51A28D6DF438.title: "§5Grim Pipe Industries"
 	quest.1287D35F7921B7B3.quest_desc: [
-		"Gold, amethyst and redstone. Put it in an §6Input§r end: 32 items a second instead of 8, and 8,000 FE a tick instead of 1,000. One card speeds up the whole line."
+		"Put it in an §6Input§r end: 32 items a second instead of 8, and 8,000 FE a tick instead of 1,000. One card speeds up the whole line."
 		""
-		"§e§lHow to complete:§r Craft or make Whispering Pipe Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Whispering Pipe Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1287D35F7921B7B3.title: "Whispering Pipe Upgrade"
+	quest.1287D35F7921B7B3.quest_subtitle: "Gold, amethyst and redstone."
+	quest.1287D35F7921B7B3.title: "§5Whispering Pipe Upgrade"
 	quest.12A91DAEE72A540A.quest_desc: [
-		"Right-click a placed pipe with a different kind of pipe and both share that one block. Each strand connects to the same face of a machine on its own, so one face can take items, fluids and power at once."
+		"Each strand connects to the same face of a machine on its own, so one face can take items, fluids and power at once."
 		""
 		"Sneak-click an empty-handed pipe to see every end in that block on one screen."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Reaper Item Pipe, 4 x Reaper Fluid Pipe and 4 x Reaper Energy Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Reaper Item Pipe, 4 x Reaper Fluid Pipe and 4 x Reaper Energy Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12A91DAEE72A540A.title: "Bundle Them Up"
+	quest.12A91DAEE72A540A.quest_subtitle: "Right-click a placed pipe with a different kind of pipe and both share that one block."
+	quest.12A91DAEE72A540A.title: "§5Bundle Them Up"
 	quest.147134F4E3D9D601.quest_desc: [
-		"Amethyst, ender pearls and an echo shard (or a Reaper's Lantern if you have Grim Soul Industries). Click one pipe, then another anywhere in the same dimension, and their networks join with no pipe in between. Both ends must be loaded."
+		"Click one pipe, then another anywhere in the same dimension, and their networks join with no pipe in between. Both ends must be loaded."
 		""
-		"§e§lHow to complete:§r Craft or make Soul Link and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Soul Link. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.147134F4E3D9D601.title: "Soul Link"
+	quest.147134F4E3D9D601.quest_subtitle: "Amethyst, ender pearls and an echo shard (or a Reaper's Lantern if you have Grim Soul Industries)."
+	quest.147134F4E3D9D601.title: "§5Soul Link"
 	quest.14DEEA21925D4CE5.quest_desc: [
-		"A Restless card with crying obsidian and ender pearls. 640 items a second and 512,000 FE a tick."
+		"640 items a second and 512,000 FE a tick."
 		""
-		"§e§lHow to complete:§r Craft or make Wraithbound Pipe Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wraithbound Pipe Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14DEEA21925D4CE5.title: "Wraithbound Pipe Upgrade"
+	quest.14DEEA21925D4CE5.quest_subtitle: "A Restless card with crying obsidian and ender pearls."
+	quest.14DEEA21925D4CE5.title: "§5Wraithbound Pipe Upgrade"
 	quest.14ED0356DCD1A4D0.quest_desc: [
-		"Paper, amethyst and redstone. Put it in any filter slot and type rules: §e#c:ingots§r for a tag, §e@mekanism§r for a whole mod, or §e*_log§r with a wildcard. It shows what matches as you type."
+		"Put it in any filter slot and type rules: §e#c:ingots§r for a tag, §e@mekanism§r for a whole mod, or §e*_log§r with a wildcard. It shows what matches as you type."
 		""
-		"§e§lHow to complete:§r Craft or make Reaper Tag Filter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Reaper Tag Filter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14ED0356DCD1A4D0.title: "Reaper Tag Filter"
+	quest.14ED0356DCD1A4D0.quest_subtitle: "Paper, amethyst and redstone."
+	quest.14ED0356DCD1A4D0.title: "§5Reaper Tag Filter"
 	quest.177E23A10974CB39.quest_desc: [
-		"The same recipe with a bucket in the middle. Moves any fluid from any tank."
+		"Moves any fluid from any tank."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Reaper Fluid Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Reaper Fluid Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.177E23A10974CB39.title: "Reaper Fluid Pipe"
+	quest.177E23A10974CB39.quest_subtitle: "The same recipe with a bucket in the middle."
+	quest.177E23A10974CB39.title: "§5Reaper Fluid Pipe"
 	quest.1CCB37735217149B.quest_desc: [
-		"A book and an Item Pipe make a 10-page guide that teaches the whole mod in-game."
+		"A book and an Item Pipe make a 13-page guide that teaches the whole mod in-game, with pages on advancements and looking at pipes."
 		""
-		"§e§lHow to complete:§r Craft or make Reaper Field Guide and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Reaper Field Guide. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1CCB37735217149B.title: "Reaper Field Guide"
+	quest.1CCB37735217149B.title: "§5Reaper Field Guide"
 	quest.1F01ED0572BC6047.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -101,43 +113,48 @@
 	quest.1F01ED0572BC6047.quest_subtitle: "Copyright (c) 2026 Nine Craft"
 	quest.1F01ED0572BC6047.title: "§5Nine Craft§r - Quest Book Notice"
 	quest.24EEC9A4CF00A41E.quest_desc: [
-		"A Wraithbound card with netherite scrap and echo shards (or Grim Soul Speed Cards). 5,120 items a second and over 4 million FE a tick: the top tier."
+		"5,120 items a second and over 4 million FE a tick: the top tier."
 		""
-		"§e§lHow to complete:§r Craft or make Soulforged Pipe Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Soulforged Pipe Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.24EEC9A4CF00A41E.title: "Soulforged Pipe Upgrade"
+	quest.24EEC9A4CF00A41E.quest_subtitle: "A Wraithbound card with netherite scrap and echo shards (or Grim Soul Speed Cards)."
+	quest.24EEC9A4CF00A41E.title: "§5Soulforged Pipe Upgrade"
 	quest.29B845CD7BCC3E77.quest_desc: [
 		"Build a line that sorts: one Input end pulls from a storage chest, and each Output end has a whitelist filter (ores into one chest, food into another). Give the leftover chest the lowest priority."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Reaper Item Pipe and 4 x Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Reaper Item Pipe and 4 x Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.29B845CD7BCC3E77.title: "Sorting Wall"
+	quest.29B845CD7BCC3E77.title: "§5Sorting Wall"
 	quest.2BDBC1FC875E40E1.quest_desc: [
-		"The same recipe with an osmium ingot in the middle. Moves Mekanism gases, infuse types, pigments and slurries."
+		"Moves Mekanism gases, infuse types, pigments and slurries."
 		""
 		"§eTip:§r like Mekanism's own tubes, set the machine's side configuration to Output on the side you pull from."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Reaper Chemical Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Reaper Chemical Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2BDBC1FC875E40E1.title: "Reaper Chemical Pipe"
+	quest.2BDBC1FC875E40E1.quest_subtitle: "The same recipe with an osmium ingot in the middle."
+	quest.2BDBC1FC875E40E1.title: "§5Reaper Chemical Pipe"
 	quest.4FA01EA1D3D27852.quest_desc: [
-		"The same recipe with a block of redstone in the middle. Moves Forge Energy from any generator or battery."
+		"Moves Forge Energy from any generator or battery."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Reaper Energy Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Reaper Energy Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4FA01EA1D3D27852.title: "Reaper Energy Pipe"
+	quest.4FA01EA1D3D27852.quest_subtitle: "The same recipe with a block of redstone in the middle."
+	quest.4FA01EA1D3D27852.title: "§5Reaper Energy Pipe"
 	quest.5BB130FB187103CC.quest_desc: [
-		"A Whispering card with diamonds and amethyst. 128 items a second and 1,600 mB of fluid a tick."
+		"128 items a second and 1,600 mB of fluid a tick."
 		""
-		"§e§lHow to complete:§r Craft or make Restless Pipe Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Restless Pipe Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5BB130FB187103CC.title: "Restless Pipe Upgrade"
+	quest.5BB130FB187103CC.quest_subtitle: "A Whispering card with diamonds and amethyst."
+	quest.5BB130FB187103CC.title: "§5Restless Pipe Upgrade"
 	quest.5BF41E41E7E6E436.quest_desc: [
-		"Polished deepslate, amethyst and a hopper. Moves items from any inventory: chests, machines, AE2, Refined Storage and more."
+		"Moves items from any inventory: chests, machines, AE2, Refined Storage and more."
 		""
 		"§eTry it:§r run a pipe from a chest to a furnace and set the chest end to Input with the wrench. Items arrive instantly, with nothing flying around inside the pipe."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Reaper Item Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Reaper Item Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5BF41E41E7E6E436.title: "Reaper Item Pipe"
+	quest.5BF41E41E7E6E436.quest_subtitle: "Polished deepslate, amethyst and a hopper."
+	quest.5BF41E41E7E6E436.title: "§5Reaper Item Pipe"
 }

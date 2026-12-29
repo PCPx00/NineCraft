@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "movingthings"
-	group: "52EFC26130EB4672"
+	group: ""
 	icon: {
 		id: "minecraft:hopper"
 	}
@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "52FCF00D08AA49A4"
 			image: "ninecraft:textures/quests/titles/movingthings.png"
 			rotation: 0.0d
 			width: 14.25d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:laserio:laser_node"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 14.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:modularrouters:modular_router"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 22.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:fluxnetworks:flux_point"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 9.0d
-			y: 32.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:minecraft:hopper"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 22.0d
-			y: 27.0d
-		}
-		{
 			height: 1.0d
+			id: "6C5BF1DE6FD33DB2"
 			image: "ninecraft:textures/quests/tiers/movingthings_0.png"
 			rotation: 0.0d
 			width: 10.0d
@@ -66,15 +28,65 @@
 		}
 		{
 			height: 1.0d
+			id: "4ADC06377E5654C6"
 			image: "ninecraft:textures/quests/tiers/movingthings_1.png"
 			rotation: 0.0d
 			width: 6.5d
 			x: 2.0d
-			y: 17.5d
+			y: 8.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "51252E9CEDA1B688"
+			image: "ninecraft:textures/quests/sigils/movingthings.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 8.2781d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1A17A26000869E7B"
+			image: "ninecraft:textures/quests/sigils/movingthings.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 18.5d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3D1E1D69EC6C1A55"
+			image: "ninecraft:textures/quests/sigils/movingthings.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 18.5d
+			y: 15.0d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "3E42028724D1423A"
+			image: "ninecraft:textures/quests/sigils/movingthings.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 6.75d
+			y: 8.0d
 		}
 	]
-	order_index: 2
-	quest_links: [ ]
+	order_index: 4
+	quest_links: [{
+		id: "4F067AEE5FE7BBE8"
+		linked_quest: "0A753369CDE4AE50"
+		x: 21.0d
+		y: -2.0d
+	}]
 	quests: [
 		{
 			id: "1A20AE3E63A6CCAC"
@@ -95,45 +107,33 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "4EAD64818001DEDD"
-					item: {
-						count: 1
-						id: "minecraft:chest"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 0.0d
-			y: 11.0d
+			tasks: [{
+				count: 2L
+				id: "4EAD64818001DEDD"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
 			id: "123341EA4A392F9C"
-			rewards: [
-				{
-					id: "19C4870582CA7865"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "13D641A1FD7B5A6D"
-					item: {
-						count: 1
-						id: "minecraft:hopper"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 6.0d
+			rewards: [{
+				id: "19C4870582CA7865"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13D641A1FD7B5A6D"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["123341EA4A392F9C"]
+			dependencies: ["79C79BDA7C454E8C"]
 			id: "3A103079174B2D48"
 			rewards: [
 				{
@@ -151,92 +151,66 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "12D0A77B06E50CBE"
-					item: {
-						count: 1
-						id: "modularrouters:modular_router"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "12D0A77B06E50CBE"
+				item: { count: 1, id: "modularrouters:modular_router" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["123341EA4A392F9C"]
+			id: "79C79BDA7C454E8C"
+			rewards: [{
+				id: "67044D8E5C95C3D4"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7951FD99DF855A0E"
+				item: { count: 1, id: "modularrouters:blank_module" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3A103079174B2D48"]
-			id: "79C79BDA7C454E8C"
-			rewards: [
-				{
-					id: "67044D8E5C95C3D4"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7951FD99DF855A0E"
-					item: {
-						count: 1
-						id: "modularrouters:blank_module"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["79C79BDA7C454E8C"]
 			id: "6C70CCA23E138D15"
-			rewards: [
-				{
-					id: "22524D4660FAF51A"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1F061F66AFA5BA94"
-					item: {
-						count: 1
-						id: "modularrouters:sender_module_1"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 0.0d
+			rewards: [{
+				id: "22524D4660FAF51A"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F061F66AFA5BA94"
+				item: { count: 1, id: "modularrouters:sender_module_1" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["79C79BDA7C454E8C"]
-			id: "11A121B35FEFA53C"
-			rewards: [
-				{
-					id: "1D2F14E6EE2FE58F"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1C5F6DBBAEDDE63B"
-					item: {
-						count: 1
-						id: "modularrouters:puller_module_1"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["1A20AE3E63A6CCAC"]
-			id: "11A261D921225BE4"
+			dependencies: ["3A103079174B2D48"]
 			hide_dependency_lines: true
+			id: "11A121B35FEFA53C"
+			rewards: [{
+				id: "1D2F14E6EE2FE58F"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C5F6DBBAEDDE63B"
+				item: { count: 1, id: "modularrouters:puller_module_1" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["195203D4BACDAD22"]
+			id: "11A261D921225BE4"
 			rewards: [
 				{
 					id: "63E95233EB01DC6C"
@@ -262,487 +236,351 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "6621CB81AD9E51FA"
-					item: {
-						count: 1
-						id: "laserio:laser_node"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 22.0d
+			tasks: [{
+				id: "6621CB81AD9E51FA"
+				item: { count: 1, id: "laserio:laser_node" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.75d
 		}
 		{
-			dependencies: ["11A261D921225BE4"]
+			dependencies: ["17622F634189C9DD"]
 			id: "195203D4BACDAD22"
-			rewards: [
-				{
-					id: "213FC7DC6440D872"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "65401899E2F57776"
-					item: {
-						count: 1
-						id: "laserio:laser_connector"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 20.5d
+			rewards: [{
+				id: "213FC7DC6440D872"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65401899E2F57776"
+				item: { count: 1, id: "laserio:laser_connector" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["11A261D921225BE4"]
 			id: "128237396F6D63AF"
-			rewards: [
-				{
-					id: "198863D740F86932"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1E0F6C5FC6CB998E"
-					item: {
-						count: 1
-						id: "laserio:card_item"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 22.0d
+			rewards: [{
+				id: "198863D740F86932"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E0F6C5FC6CB998E"
+				item: { count: 1, id: "laserio:card_item" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
 			id: "2709ACE90023AD5F"
-			rewards: [
-				{
-					id: "15F97F731AFEB775"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "19156AC15DCC9C07"
-					item: {
-						count: 1
-						id: "laserio:card_fluid"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 21.25d
+			rewards: [{
+				id: "15F97F731AFEB775"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19156AC15DCC9C07"
+				item: { count: 1, id: "laserio:card_fluid" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.25d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
+			hide_dependency_lines: true
 			id: "1426AF7637F3D39A"
-			rewards: [
-				{
-					id: "157AA4F61E9FF46B"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2F4834AEAAED3095"
-					item: {
-						count: 1
-						id: "laserio:card_energy"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 23.0d
+			rewards: [{
+				id: "157AA4F61E9FF46B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F4834AEAAED3095"
+				item: { count: 1, id: "laserio:card_energy" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 14.25d
 		}
 		{
 			dependencies: ["11A261D921225BE4"]
 			id: "1EEF826D8970E0EC"
-			rewards: [
-				{
-					id: "7DED6B63FBD010EC"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "19949AE66448AD7A"
-					item: {
-						count: 1
-						id: "laserio:laser_wrench"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 24.0d
+			rewards: [{
+				id: "7DED6B63FBD010EC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19949AE66448AD7A"
+				item: { count: 1, id: "laserio:laser_wrench" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.75d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
 			id: "1682236028FB1938"
-			rewards: [
-				{
-					id: "3C8DB9DEE791AC47"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5A7E101ACA3AF850"
-					item: {
-						count: 1
-						id: "laserio:filter_basic"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 19.5d
+			rewards: [{
+				id: "3C8DB9DEE791AC47"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5A7E101ACA3AF850"
+				item: { count: 1, id: "laserio:filter_basic" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
+			hide_dependency_lines: true
 			id: "78E8473DC52922E5"
 			optional: true
-			rewards: [
-				{
-					id: "149D5AB658966AED"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "76207472D61B9E81"
-					item: {
-						count: 1
-						id: "laserio:overclocker_card"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 24.75d
+			rewards: [{
+				id: "149D5AB658966AED"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "76207472D61B9E81"
+				item: { count: 1, id: "laserio:overclocker_card" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 14.25d
 		}
 		{
 			dependencies: ["1EF63CA633649D13"]
 			id: "273465B737126E1F"
-			rewards: [
-				{
-					id: "10AD7EA3B976DFAD"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4F5891AC6ECE8BE9"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_point"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 15.5d
+			rewards: [{
+				id: "10AD7EA3B976DFAD"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F5891AC6ECE8BE9"
+				item: { count: 1, id: "fluxnetworks:flux_point" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["273465B737126E1F"]
 			id: "1A08F60D4E7CF0C0"
-			rewards: [
-				{
-					id: "113656456D0DB559"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "65E51969F5EC92BC"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_plug"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 15.5d
+			rewards: [{
+				id: "113656456D0DB559"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65E51969F5EC92BC"
+				item: { count: 1, id: "fluxnetworks:flux_plug" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1A08F60D4E7CF0C0"]
 			id: "5B45308C0CAC4774"
 			optional: true
-			rewards: [
-				{
-					id: "17EA94CCBE5DC775"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3EDA8536EE453E84"
-					item: {
-						count: 1
-						id: "fluxnetworks:basic_flux_storage"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 15.5d
+			rewards: [{
+				id: "17EA94CCBE5DC775"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EDA8536EE453E84"
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
 			id: "4C4EDDA3891D12F2"
 			optional: true
-			rewards: [
-				{
-					id: "3826992B8960A61C"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3EB0E49627E12B6D"
-					item: {
-						count: 1
-						id: "rangedpumps:pump"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 8.5d
+			rewards: [{
+				id: "3826992B8960A61C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EB0E49627E12B6D"
+				item: { count: 1, id: "rangedpumps:pump" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
+			hide_dependency_lines: true
 			id: "195651EB1A58BF8A"
 			optional: true
-			rewards: [
-				{
-					id: "14B97F6853FC4F36"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1AC702E9FF061CEA"
-					item: {
-						count: 1
-						id: "trashcans:item_trash_can"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 10.0d
+			rewards: [{
+				id: "14B97F6853FC4F36"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1AC702E9FF061CEA"
+				item: { count: 1, id: "trashcans:item_trash_can" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
+			hide_dependency_lines: true
 			id: "6487A8A35DFCCDAD"
 			optional: true
-			rewards: [
-				{
-					id: "127B56D5953FC2C2"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5FE6C3D1CAFD1093"
-					item: {
-						count: 1
-						id: "enderstorage:ender_chest"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 12.0d
+			rewards: [{
+				id: "127B56D5953FC2C2"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FE6C3D1CAFD1093"
+				item: { count: 1, id: "enderstorage:ender_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
+			hide_dependency_lines: true
 			id: "1BB417F0CD4A5D13"
 			optional: true
-			rewards: [
-				{
-					id: "12FCB020536FA85B"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "475F8E554FD8543C"
-					item: {
-						count: 1
-						id: "grimpipes:item_pipe"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 13.5d
-		}
-		{
-			dependencies: ["79C79BDA7C454E8C"]
-			id: "6408CC029D810D6E"
-			rewards: [
-				{
-					id: "14BB8FF66150D3F4"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1AC126611E1D55BC"
-					item: {
-						count: 1
-						id: "modularrouters:vacuum_module"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["79C79BDA7C454E8C"]
-			id: "127317976718F363"
-			rewards: [
-				{
-					id: "5674984EE0B2001B"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1098BA2A1198B5C4"
-					item: {
-						count: 1
-						id: "modularrouters:breaker_module"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["79C79BDA7C454E8C"]
-			id: "251FCA22EB6C76DF"
-			rewards: [
-				{
-					id: "5456DB1DA8633284"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "36872F951A92CA81"
-					item: {
-						count: 1
-						id: "modularrouters:placer_module"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 7.0d
+			rewards: [{
+				id: "12FCB020536FA85B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "475F8E554FD8543C"
+				item: { count: 1, id: "grimpipes:item_pipe" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3A103079174B2D48"]
+			hide_dependency_lines: true
+			id: "6408CC029D810D6E"
+			rewards: [{
+				id: "14BB8FF66150D3F4"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1AC126611E1D55BC"
+				item: { count: 1, id: "modularrouters:vacuum_module" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["3A103079174B2D48"]
+			hide_dependency_lines: true
+			id: "127317976718F363"
+			rewards: [{
+				id: "5674984EE0B2001B"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1098BA2A1198B5C4"
+				item: { count: 1, id: "modularrouters:breaker_module" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 6.25d
+		}
+		{
+			dependencies: ["3A103079174B2D48"]
+			hide_dependency_lines: true
+			id: "251FCA22EB6C76DF"
+			rewards: [{
+				id: "5456DB1DA8633284"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36872F951A92CA81"
+				item: { count: 1, id: "modularrouters:placer_module" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.25d
+		}
+		{
+			dependencies: ["3A103079174B2D48"]
+			hide_dependency_lines: true
 			id: "17010E2ECE1730E1"
-			rewards: [
-				{
-					id: "62A8C6EC445E2D8D"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "462A65EE15D565B0"
-					item: {
-						count: 1
-						id: "modularrouters:speed_upgrade"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 7.5d
-			y: 6.0d
+			rewards: [{
+				id: "62A8C6EC445E2D8D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "462A65EE15D565B0"
+				item: { count: 1, id: "modularrouters:speed_upgrade" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3A103079174B2D48"]
 			id: "3600DE9DB3552E37"
-			rewards: [
-				{
-					id: "11C511518315E74A"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "092771700D39C553"
-					item: {
-						count: 1
-						id: "modularrouters:stack_upgrade"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 7.5d
-			y: 7.5d
+			rewards: [{
+				id: "11C511518315E74A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "092771700D39C553"
+				item: { count: 1, id: "modularrouters:stack_upgrade" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6C70CCA23E138D15"]
 			id: "5D534DB56E2BF1A8"
-			rewards: [
-				{
-					id: "11DFA4EC56A996F1"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DF6D3EE25C1E019"
-					item: {
-						count: 1
-						id: "modularrouters:sender_module_2"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 0.5d
+			rewards: [{
+				id: "11DFA4EC56A996F1"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DF6D3EE25C1E019"
+				item: { count: 1, id: "modularrouters:sender_module_2" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5D534DB56E2BF1A8"]
@@ -753,137 +591,106 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "12E267B600F6DE51"
-					item: {
-						count: 1
-						id: "modularrouters:distributor_module"
-					}
-					type: "item"
+					id: "6F18B625709C253F"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 15.0d
-			y: 0.5d
+			tasks: [{
+				id: "12E267B600F6DE51"
+				item: { count: 1, id: "modularrouters:distributor_module" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["79C79BDA7C454E8C"]
 			id: "1B6BC51891564FF9"
-			rewards: [
-				{
-					id: "6442DF45EC1C637D"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "581F3D897AC32D23"
-					item: {
-						count: 1
-						id: "modularrouters:tag_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 8.5d
+			rewards: [{
+				id: "6442DF45EC1C637D"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "581F3D897AC32D23"
+				item: { count: 1, id: "modularrouters:tag_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
+			hide_dependency_lines: true
 			id: "1C550FC373AB471A"
 			optional: true
-			rewards: [
-				{
-					id: "2317E9849AE0E809"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1B4FA62682921777"
-					item: {
-						count: 1
-						id: "laserio:card_holder"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 26.5d
+			rewards: [{
+				id: "2317E9849AE0E809"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B4FA62682921777"
+				item: { count: 1, id: "laserio:card_holder" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 15.5d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
+			hide_dependency_lines: true
 			id: "5AE18272A162FB64"
-			rewards: [
-				{
-					id: "3E25A28684EEFF41"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "57926579D0793189"
-					item: {
-						count: 1
-						id: "laserio:card_redstone"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 28.25d
+			rewards: [{
+				id: "3E25A28684EEFF41"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57926579D0793189"
+				item: { count: 1, id: "laserio:card_redstone" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["128237396F6D63AF"]
+			hide_dependency_lines: true
 			id: "15C40FCCE5A80811"
 			optional: true
-			rewards: [
-				{
-					id: "132BE10DB838F63F"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "197E7EC41C26C48D"
-					item: {
-						count: 1
-						id: "laserio:card_chemical"
-					}
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: 24.75d
+			rewards: [{
+				id: "132BE10DB838F63F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "197E7EC41C26C48D"
+				item: { count: 1, id: "laserio:card_chemical" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 15.5d
 		}
 		{
-			dependencies: ["128237396F6D63AF"]
+			dependencies: ["1A20AE3E63A6CCAC"]
+			hide_dependency_lines: true
 			id: "17622F634189C9DD"
-			rewards: [
-				{
-					id: "1126024F72898116"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1EA014EE304CAC0B"
-					item: {
-						count: 1
-						id: "laserio:logic_chip"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 7.0d
-			y: 26.5d
+			rewards: [{
+				id: "1126024F72898116"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "1EA014EE304CAC0B"
+				item: { count: 1, id: "laserio:logic_chip" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["1682236028FB1938"]
@@ -894,135 +701,107 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1DA9BFC31DB9AB47"
-					item: {
-						count: 1
-						id: "laserio:filter_count"
-					}
-					type: "item"
+					id: "10F121A259462198"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 7.5d
-			y: 19.0d
+			tasks: [{
+				id: "1DA9BFC31DB9AB47"
+				item: { count: 1, id: "laserio:filter_count" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["1682236028FB1938"]
 			id: "17F68BCCF93AF6CD"
 			optional: true
-			rewards: [
-				{
-					id: "14CBD3C4857F72B0"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7EC913E680A5E29D"
-					item: {
-						count: 1
-						id: "laserio:filter_mod"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 20.5d
+			rewards: [{
+				id: "14CBD3C4857F72B0"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7EC913E680A5E29D"
+				item: { count: 1, id: "laserio:filter_mod" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.75d
 		}
 		{
 			dependencies: ["1A20AE3E63A6CCAC"]
 			id: "1EF63CA633649D13"
-			rewards: [
-				{
-					id: "18B79BE9AEED747B"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "764BF0108267AB0A"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_core"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 15.5d
+			rewards: [{
+				id: "18B79BE9AEED747B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "764BF0108267AB0A"
+				item: { count: 1, id: "fluxnetworks:flux_core" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5B45308C0CAC4774"]
 			id: "1A4D4E8124DB5151"
-			rewards: [
-				{
-					id: "6C635070A18C098E"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BE6B167320DB54F"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_controller"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 15.5d
+			rewards: [{
+				id: "6C635070A18C098E"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BE6B167320DB54F"
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["78E8473DC52922E5", "3858A4D4BCE4430F", "1A4D4E8124DB5151"]
-			id: "5BA6856FED100C40"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "5C4B23E6650D48B7"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
+			dependencies: [
+				"78E8473DC52922E5"
+				"3858A4D4BCE4430F"
+				"1A4D4E8124DB5151"
 			]
+			hide_dependency_lines: true
+			id: "5BA6856FED100C40"
+			rewards: [{
+				id: "5C4B23E6650D48B7"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
-					id: "27F5E748889A8F04"
-					item: {
-						count: 1
-						id: "laserio:laser_node"
-					}
-					type: "item"
 					count: 8L
+					id: "27F5E748889A8F04"
+					item: { count: 1, id: "laserio:laser_node" }
+					type: "item"
 				}
 				{
+					count: 4L
 					id: "03E8D6ED3D9894FA"
-					item: {
-						count: 1
-						id: "modularrouters:modular_router"
-					}
+					item: { count: 1, id: "modularrouters:modular_router" }
 					type: "item"
-					count: 4L
 				}
 				{
-					id: "250F024EDB2C1F6A"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_point"
-					}
-					type: "item"
 					count: 4L
+					id: "250F024EDB2C1F6A"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 14.0d
+			x: 12.5d
+			y: 13.0d
 		}
 		{
 			icon: {
@@ -1034,12 +813,10 @@
 			id: "14CDA5F04AB9AA8D"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "16A1D4A25175AB22"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "16A1D4A25175AB22"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

@@ -39,6 +39,8 @@
 		maxLogLines = 2096
 		#If environment variables can be accessed from guest languages. Only enable this on private servers and if you know what you are doing.
 		graalAllowEnvironment = false
+		#The number of spaces that tab inserts in the scripting terminal editor.
+		terminalScriptingIndentSize = 2
 		#Allows the guest application to access java. nio. ByteBuffers as values with buffer elements.
 		graalAllowHostBufferAccess = true
 		#The maximum number of statements that can be executed in one evaluation. This is to avoid infinite loops or very complex programs. Set to -1 to disable limit (not recommended).

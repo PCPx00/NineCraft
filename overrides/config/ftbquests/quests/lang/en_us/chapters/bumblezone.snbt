@@ -1,58 +1,64 @@
 {
 	quest.072097DEFCE90D1C.quest_desc: [
-		"The Bumblezone is a whole dimension inside a beehive. Friendly bees, sticky honey, strange structures and a Bee Queen who hands out quests."
+		"Friendly bees, sticky honey, strange structures and a Bee Queen who hands out quests."
 		""
 		"§eHow to get in:§r throw an ender pearl at a beehive or bee nest. You'll teleport into the Bumblezone. To leave, fly or climb above y 256 (or below the bottom). Grab some honey bottles first."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Honey Bottle and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Honey Bottle. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.072097DEFCE90D1C.title: "A Dimension of Bees"
+	quest.072097DEFCE90D1C.quest_subtitle: "The Bumblezone is a whole dimension inside a beehive."
+	quest.072097DEFCE90D1C.title: "§aA Dimension of Bees"
 	quest.0D9D50B7D774C3FC.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Stingless Bee Helmet and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Stingless Bee Helmet. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0D9D50B7D774C3FC.title: "Stingless Helmet"
+	quest.0D9D50B7D774C3FC.title: "§aStingless Helmet"
 	quest.104A46BA35CEA0DB.quest_desc: [
-		"Queen's essence and the hive's best gear. The bees accept you as one of their own."
+		"The bees accept you as one of their own."
 		""
-		"§e§lHow to complete:§r Craft or make Essence of the Bees, Bee Cannon, Honey Crystal Shield and Stinger Spear and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r the queen's essence finishes the Bumblezone path."
+		""
+		"§e§lHow to complete:§r Craft Essence of the Bees, Bee Cannon, Honey Crystal Shield and Stinger Spear. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.104A46BA35CEA0DB.title: "Honorary Bee"
+	quest.104A46BA35CEA0DB.quest_subtitle: "Queen's essence and the hive's best gear."
+	quest.104A46BA35CEA0DB.title: "§aHonorary Bee"
 	quest.10CD385F8BCC1985.quest_desc: [
 		"Climb walls and dig faster."
 		""
-		"§e§lHow to complete:§r Craft or make Carpenter Bee Boots and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Carpenter Bee Boots. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.10CD385F8BCC1985.title: "Carpenter Boots"
+	quest.10CD385F8BCC1985.title: "§aCarpenter Boots"
 	quest.1301505AA64A29F7.quest_desc: [
 		"From angry bees."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 4 x Bee Stinger and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 4 x Bee Stinger."
 	]
-	quest.1301505AA64A29F7.title: "Bee Stingers"
+	quest.1301505AA64A29F7.title: "§aBee Stingers"
 	quest.13A60858F300755B.quest_desc: [
 		"Throw an ender pearl into a beehive or bee nest to teleport in."
 		""
-		"§e§lHow to complete:§r Travel to the Bumblezone. The quest completes on its own as soon as you do it."
+		"§eWhy it matters:§r this is how you reach the Bumblezone, the hive dimension."
+		""
+		"§e§lHow to complete:§r Travel to the Bumblezone."
 	]
-	quest.13A60858F300755B.title: "Get Inside"
+	quest.13A60858F300755B.title: "§aGet Inside"
 	quest.143418DD36424AF0.quest_desc: [
 		"Feed it to hatch baby bees."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Honeycomb Brood Block and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Honeycomb Brood Block."
 	]
-	quest.143418DD36424AF0.title: "Brood Block"
+	quest.143418DD36424AF0.title: "§aBrood Block"
 	quest.1689EF66754C2CEA.quest_desc: [
 		"Explore temples, cell mazes and honey caves hidden in the walls."
 		""
-		"§e§lHow to complete:§r Craft or make Honey Compass and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Honey Compass. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1689EF66754C2CEA.title: "Hive Temples"
+	quest.1689EF66754C2CEA.title: "§aHive Temples"
 	quest.16A90AF2B13B8E48.quest_desc: [
 		"A rare, precious treat."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Royal Jelly Bottle and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Royal Jelly Bottle."
 	]
-	quest.16A90AF2B13B8E48.title: "Royal Jelly"
+	quest.16A90AF2B13B8E48.title: "§aRoyal Jelly"
 	quest.16D0062CAE71E9C3.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -65,99 +71,101 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.16D0062CAE71E9C3.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.16D0062CAE71E9C3.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.16D0062CAE71E9C3.title: "§aNine Craft§r - Quest Book Notice"
 	quest.174A4F68A07D52EE.quest_desc: [
 		"Feed it to bees to make them friendly."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Bee Bread and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Bee Bread."
 	]
-	quest.174A4F68A07D52EE.title: "Bee Bread"
+	quest.174A4F68A07D52EE.title: "§aBee Bread"
 	quest.17BFC4499D749DAB.quest_desc: [
-		"Armor made from the hive. Each piece has its own bee perk."
+		"Each piece has its own bee perk."
 		""
-		"§e§lHow to complete:§r Craft or make Bumble Bee Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bumble Bee Chestplate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17BFC4499D749DAB.title: "Bee Armor"
+	quest.17BFC4499D749DAB.quest_subtitle: "Armor made from the hive."
+	quest.17BFC4499D749DAB.title: "§aBee Armor"
 	quest.17E0AC3EBCC4C169.quest_desc: [
 		"Throw them to pollinate flowers or make bees breed."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 8 x Pollen Puff and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Pollen Puff."
 	]
-	quest.17E0AC3EBCC4C169.title: "Pollen Puffs"
+	quest.17E0AC3EBCC4C169.title: "§aPollen Puffs"
 	quest.199ECCDF1701FD3F.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Honey Bee Leggings and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Honey Bee Leggings. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.199ECCDF1701FD3F.title: "Honey Leggings"
+	quest.199ECCDF1701FD3F.title: "§aHoney Leggings"
 	quest.1B2EFC456B6E747E.quest_desc: [
 		"Bees love it."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Sugar Water Bucket and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Sugar Water Bucket."
 	]
-	quest.1B2EFC456B6E747E.title: "Sugar Water"
+	quest.1B2EFC456B6E747E.title: "§aSugar Water"
 	quest.1DB514A169ADF638.quest_desc: [
 		"Sparkly shards found around the hive walls."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 8 x Honey Crystal Shards and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Honey Crystal Shards."
 	]
-	quest.1DB514A169ADF638.title: "Honey Crystals"
+	quest.1DB514A169ADF638.title: "§aHoney Crystals"
 	quest.1EE0C4B0C2BF6BE3.quest_desc: [
 		"A sticky slime that lives in the hive."
 		""
-		"§e§lHow to complete:§r Kill Honey Slime. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Honey Slime."
 	]
-	quest.1EE0C4B0C2BF6BE3.title: "Honey Slime"
+	quest.1EE0C4B0C2BF6BE3.title: "§aHoney Slime"
 	quest.1EF1EA56A34702BC.quest_desc: [
 		"Shoot bees at your enemies."
 		""
-		"§e§lHow to complete:§r Craft or make Bee Cannon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bee Cannon. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EF1EA56A34702BC.title: "Bee Cannon"
+	quest.1EF1EA56A34702BC.title: "§aBee Cannon"
 	quest.1F6004C52E3BA6EE.quest_desc: [
-		"Find the Bee Queen in her throne room. Trade her items for rewards, and do her tasks to earn Essence of the Bees. Holding the essence makes bees friendly."
+		"Trade her items for rewards, and do her tasks to earn Essence of the Bees. Holding the essence makes bees friendly."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Essence of the Bees and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Essence of the Bees."
 	]
-	quest.1F6004C52E3BA6EE.title: "Essence of the Bees"
+	quest.1F6004C52E3BA6EE.quest_subtitle: "Find the Bee Queen in her throne room."
+	quest.1F6004C52E3BA6EE.title: "§aEssence of the Bees"
 	quest.21039FAD43FEAFBB.quest_desc: [
 		"The walls of the hive."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 8 x Porous Honeycomb Block and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Porous Honeycomb Block."
 	]
-	quest.21039FAD43FEAFBB.title: "Honeycomb Blocks"
+	quest.21039FAD43FEAFBB.title: "§aHoneycomb Blocks"
 	quest.2BB4C3C5BDDB20B1.quest_desc: [
 		"Carry bees around and send them at mobs."
 		""
-		"§e§lHow to complete:§r Craft or make Buzzing Briefcase and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Buzzing Briefcase. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.2BB4C3C5BDDB20B1.title: "Buzzing Briefcase"
+	quest.2BB4C3C5BDDB20B1.title: "§aBuzzing Briefcase"
 	quest.5CF8A1FC11FCA2DF.quest_desc: [
 		"The queen's special trials each give a unique essence."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Essence of Raging and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Essence of Raging."
 	]
-	quest.5CF8A1FC11FCA2DF.title: "Queen's Essences"
+	quest.5CF8A1FC11FCA2DF.title: "§aQueen's Essences"
 	quest.65A40FEE6A9F3AF3.quest_desc: [
 		"A super-bouncy rare block."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Royal Jelly Block and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Royal Jelly Block."
 	]
-	quest.65A40FEE6A9F3AF3.title: "Royal Jelly Block"
+	quest.65A40FEE6A9F3AF3.title: "§aRoyal Jelly Block"
 	quest.6EDBF622DC0AF4B8.quest_desc: [
 		"A shield that repairs with honey."
 		""
-		"§e§lHow to complete:§r Craft or make Honey Crystal Shield and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Honey Crystal Shield. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6EDBF622DC0AF4B8.title: "Honey Shield"
+	quest.6EDBF622DC0AF4B8.title: "§aHoney Shield"
 	quest.71BCAAD5720F083B.quest_desc: [
 		"A spear that poisons."
 		""
-		"§e§lHow to complete:§r Craft or make Stinger Spear and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Stinger Spear. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.71BCAAD5720F083B.title: "Stinger Spear"
+	quest.71BCAAD5720F083B.title: "§aStinger Spear"
 	quest.7561EF10B50E6584.quest_desc: [
 		"Fires honey crystal shards."
 		""
-		"§e§lHow to complete:§r Craft or make Crystal Cannon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Crystal Cannon. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7561EF10B50E6584.title: "Crystal Cannon"
+	quest.7561EF10B50E6584.title: "§aCrystal Cannon"
 }

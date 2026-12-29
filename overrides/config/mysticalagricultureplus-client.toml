@@ -1,0 +1,16 @@
+#Set once the Seed of Seeds creator message has been shown.
+#Reset with /dev mysticalagricultureplus creator reset.
+creator_message_shown = false
+
+[crafting_panel]
+	#Whether the Crafting Panel's search box is kept in step with JEI's (its J button).
+	jei_sync = false
+	#How the Crafting Panel's list is sorted: 0 by count, 1 by name, 2 by mod.
+	# Default: 0
+	# Range: 0 ~ 2
+	sort = 0
+
+[hud]
+	#Shows the Energy Shield in the bottom right corner while it is worn: its energy and about how
+	#much damage that stops in one hit.
+	energy_shield = true

@@ -2,53 +2,58 @@
 	quest.0F727DA15FDD1C87.quest_desc: [
 		"Keeps other players out of your chunk."
 		""
-		"§e§lHow to complete:§r Craft or make Expulsion Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Expulsion Pylon. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.0F727DA15FDD1C87.title: "Expulsion Pylon"
+	quest.0F727DA15FDD1C87.title: "§bExpulsion Pylon"
 	quest.197F1D7191B1073B.quest_desc: [
 		"Gives permanent potion effects to everyone nearby."
 		""
-		"§e§lHow to complete:§r Craft or make Infusion Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Infusion Pylon. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.197F1D7191B1073B.title: "Infusion Pylon"
+	quest.197F1D7191B1073B.title: "§bInfusion Pylon"
 	quest.1C4D9E05E49077F8.quest_desc: [
-		"Pylons do jobs in an area. The Harvester Pylon collects crops for you."
+		"The Harvester Pylon collects crops for you."
 		""
-		"§e§lHow to complete:§r Craft or make Harvester Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Harvester Pylon. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1C4D9E05E49077F8.title: "Pylons"
+	quest.1C4D9E05E49077F8.quest_subtitle: "Pylons do jobs in an area."
+	quest.1C4D9E05E49077F8.title: "§bPylons"
 	quest.1F5599FDC0419B65.quest_desc: [
 		"Keeps hostile mobs away."
 		""
-		"§e§lHow to complete:§r Craft or make Protection Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Protection Pylon. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1F5599FDC0419B65.title: "Protection Pylon"
+	quest.1F5599FDC0419B65.title: "§bProtection Pylon"
 	quest.2054F786ADE4EB22.quest_desc: [
 		"Your guide and your way out of the room."
 		""
-		"§e§lHow to complete:§r Craft or make Personal Shrinking Device and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Personal Shrinking Device. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2054F786ADE4EB22.title: "Personal Shrinking Device"
+	quest.2054F786ADE4EB22.title: "§bPersonal Shrinking Device"
 	quest.552DA200E2DD4FD8.quest_desc: [
 		"Compact Machines puts a whole room inside a single block, so you can hide a big factory in a tiny space."
 		""
 		"§eHow:§r craft a Compact Machine, place it, and right-click it with a Personal Shrinking Device to go inside. Items, fluids and power go in through tunnels on the walls. Grab a couple of ender pearls first."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 2 x Ender Pearl and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 2 x Ender Pearl."
 	]
-	quest.552DA200E2DD4FD8.title: "Bigger on the Inside"
+	quest.552DA200E2DD4FD8.title: "§bBigger on the Inside"
 	quest.59EA279C16493E33.quest_desc: [
 		"Four compact machines and a pair of pylons guarding your base."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x New Machine, Harvester Pylon and Protection Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a pocket factory keeps your machines safe and in one place."
+		""
+		"§e§lHow to complete:§r Craft 4 x New Machine, Harvester Pylon and Protection Pylon. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.59EA279C16493E33.title: "Pocket Factory"
+	quest.59EA279C16493E33.title: "§bPocket Factory"
 	quest.5F40B99AF32C8EE4.quest_desc: [
 		"Place it and right-click with the PSD to enter."
 		""
-		"§e§lHow to complete:§r Craft or make New Machine and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r compact machines let you build a whole room inside one block."
+		""
+		"§e§lHow to complete:§r Craft New Machine. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5F40B99AF32C8EE4.title: "Compact Machine"
+	quest.5F40B99AF32C8EE4.title: "§bCompact Machine"
 	quest.7479C305BFACE463.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -61,11 +66,11 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.7479C305BFACE463.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.7479C305BFACE463.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.7479C305BFACE463.title: "§bNine Craft§r - Quest Book Notice"
 	quest.7D8A4405F79DECA9.quest_desc: [
 		"Stops chosen mobs spawning nearby."
 		""
-		"§e§lHow to complete:§r Craft or make Interdiction Pylon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Interdiction Pylon. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.7D8A4405F79DECA9.title: "Interdiction Pylon"
+	quest.7D8A4405F79DECA9.title: "§bInterdiction Pylon"
 }

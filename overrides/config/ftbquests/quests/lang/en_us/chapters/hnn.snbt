@@ -1,90 +1,98 @@
 {
 	quest.0242C0C26A96FD89.quest_desc: [
-		"Grim Soul Industries has its own simulator: the Reaper Virtualization Chamber. It runs on Soul Cards that level up as they're used. See the §5Grim Soul Industries§r chapter."
+		"It runs on Soul Cards that level up as they're used. See the §5Grim Soul Industries§r chapter."
 		""
-		"§e§lHow to complete:§r Craft or make Reaper Virtualization Chamber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Reaper Virtualization Chamber. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.0242C0C26A96FD89.title: "Another Way to Simulate"
+	quest.0242C0C26A96FD89.quest_subtitle: "Grim Soul Industries has its own simulator: the Reaper Virtualization Chamber."
+	quest.0242C0C26A96FD89.title: "§dAnother Way to Simulate"
 	quest.03CDC222DC26F601.quest_desc: [
 		"From Nether mobs."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Generalized Nether Prediction and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Generalized Nether Prediction."
 	]
-	quest.03CDC222DC26F601.title: "Nether Prediction"
+	quest.03CDC222DC26F601.title: "§dNether Prediction"
 	quest.112E0C9F4CFA7882.quest_desc: [
-		"A data center, a fabricator and a row of chambers. Every mob is at your fingertips."
+		"Every mob is at your fingertips."
 		""
-		"§e§lHow to complete:§r Craft or make Data Center, Loot Fabricator and 4 x Simulation Chamber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a data center and chambers let you clone and fabricate any mob you need."
+		""
+		"§e§lHow to complete:§r Craft Data Center, Loot Fabricator and 4 x Simulation Chamber. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.112E0C9F4CFA7882.title: "Network Master"
+	quest.112E0C9F4CFA7882.quest_subtitle: "A data center, a fabricator and a row of chambers."
+	quest.112E0C9F4CFA7882.title: "§dNetwork Master"
 	quest.11343448301F756D.quest_desc: [
 		"A pristine prediction from overworld mobs."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Generalized Overworld Prediction and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Generalized Overworld Prediction."
 	]
-	quest.11343448301F756D.title: "Overworld Prediction"
+	quest.11343448301F756D.title: "§dOverworld Prediction"
 	quest.11E756BF1DF39A16.quest_desc: [
 		"§eHow the simulation chamber works:§r put a data model in the top slot and prediction matrices in the input. Give it power and it produces predictions. Higher-tier models (Basic, Advanced, Superior, Self-Aware) make predictions more reliably."
 		""
-		"§e§lHow to complete:§r Craft or make Simulation Chamber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Simulation Chamber. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11E756BF1DF39A16.title: "Simulation Chamber"
+	quest.11E756BF1DF39A16.title: "§dSimulation Chamber"
 	quest.1303C3AA73F978D2.quest_desc: [
 		"Blaze models make blaze rods forever."
 		""
-		"§e§lHow to complete:§r Kill 10 x Blaze. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Blaze."
 	]
-	quest.1303C3AA73F978D2.title: "Blaze Model"
+	quest.1303C3AA73F978D2.title: "§dBlaze Model"
 	quest.142B8DD5DE97F83C.quest_desc: [
 		"Wither skulls for summoning."
 		""
-		"§e§lHow to complete:§r Kill 10 x Wither Skeleton. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Wither Skeleton."
 	]
-	quest.142B8DD5DE97F83C.title: "Wither Skeleton Model"
+	quest.142B8DD5DE97F83C.title: "§dWither Skeleton Model"
 	quest.146E426A5556F7F4.quest_desc: [
-		"Kill zombies with your Deep Learner in your inventory. Watch the model's data bar fill up."
+		"Watch the model's data bar fill up."
 		""
-		"§e§lHow to complete:§r Kill 20 x Zombie. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 20 x Zombie."
 	]
-	quest.146E426A5556F7F4.title: "Train a Model"
+	quest.146E426A5556F7F4.quest_subtitle: "Kill zombies with your Deep Learner in your inventory."
+	quest.146E426A5556F7F4.title: "§dTrain a Model"
 	quest.152211B8FDDC4831.quest_desc: [
 		"A multiblock that runs many models at once."
 		""
-		"§e§lHow to complete:§r Craft or make Data Center and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Data Center. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.152211B8FDDC4831.title: "Data Center"
+	quest.152211B8FDDC4831.title: "§dData Center"
 	quest.1ACB8341201F71E2.quest_desc: [
-		"Turns predictions into real mob drops. Choose which drop you want."
+		"Choose which drop you want."
 		""
-		"§e§lHow to complete:§r Craft or make Loot Fabricator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Loot Fabricator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1ACB8341201F71E2.title: "Loot Fabricator"
+	quest.1ACB8341201F71E2.quest_subtitle: "Turns predictions into real mob drops."
+	quest.1ACB8341201F71E2.title: "§dLoot Fabricator"
 	quest.1E736E5740B2E9FD.quest_desc: [
 		"Hostile Neural Networks trains data models by letting you kill mobs, then simulates those fights for loot. No mob farm needed!"
 		""
 		"§eThe path:§r attune a blank model to a mob, put it in your Deep Learner and kill that mob to level it up. Then run it in a Simulation Chamber with power and prediction matrices. Start by collecting some rotten flesh."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Rotten Flesh and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Rotten Flesh."
 	]
-	quest.1E736E5740B2E9FD.title: "Simulated Mob Farms"
+	quest.1E736E5740B2E9FD.title: "§dSimulated Mob Farms"
 	quest.1F8D7EF61A80F0B9.quest_desc: [
 		"From End mobs."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Generalized Ender Prediction and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Generalized Ender Prediction."
 	]
-	quest.1F8D7EF61A80F0B9.title: "End Prediction"
+	quest.1F8D7EF61A80F0B9.title: "§dEnd Prediction"
 	quest.3A1643E0370D4994.quest_desc: [
 		"Train a Wither model and farm Nether Stars without ever fighting it again."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 4 x Nether Star and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a Wither model replaces a dangerous fight with a steady source of Nether Stars."
+		""
+		"§e§lHow to complete:§r Find or loot 4 x Nether Star."
 	]
-	quest.3A1643E0370D4994.title: "Model the Wither"
+	quest.3A1643E0370D4994.title: "§dModel the Wither"
 	quest.55FA1F1647109AAA.quest_desc: [
 		"Feeds items in and out of the data center."
 		""
-		"§e§lHow to complete:§r Craft or make Data Center IO Port and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Data Center IO Port. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.55FA1F1647109AAA.title: "Data Center Port"
+	quest.55FA1F1647109AAA.title: "§dData Center Port"
 	quest.6BB0D00BB5A7DF36.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -97,41 +105,44 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.6BB0D00BB5A7DF36.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.6BB0D00BB5A7DF36.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.6BB0D00BB5A7DF36.title: "§dNine Craft§r - Quest Book Notice"
 	quest.702C507DE95BEF78.quest_desc: [
 		"Attune it to a mob by right-clicking that mob type or crafting it in JEI."
 		""
-		"§e§lHow to complete:§r Craft or make Model Framework and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Model Framework. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.702C507DE95BEF78.title: "Blank Data Model"
+	quest.702C507DE95BEF78.title: "§dBlank Data Model"
 	quest.7211EACA6B9BEE33.quest_desc: [
 		"You can even model the Ender Dragon!"
 		""
-		"§e§lHow to complete:§r Kill Ender Dragon. The quest completes on its own as soon as you do it. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Kill Ender Dragon. §7(Optional)§r"
 	]
-	quest.7211EACA6B9BEE33.title: "Dragon Model"
+	quest.7211EACA6B9BEE33.title: "§dDragon Model"
 	quest.76C1FEF04769B697.quest_desc: [
-		"Simulations use one matrix each. Make them by the stack."
+		"Make them by the stack."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Prediction Matrix and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Prediction Matrix. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.76C1FEF04769B697.title: "Prediction Matrix"
+	quest.76C1FEF04769B697.quest_subtitle: "Simulations use one matrix each."
+	quest.76C1FEF04769B697.title: "§dPrediction Matrix"
 	quest.785D2111B0D47DFB.quest_desc: [
-		"Hold this with models inside. Every kill of that mob adds data."
+		"Every kill of that mob adds data."
 		""
-		"§e§lHow to complete:§r Craft or make Deep Learner and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Deep Learner. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.785D2111B0D47DFB.title: "Deep Learner"
+	quest.785D2111B0D47DFB.quest_subtitle: "Hold this with models inside."
+	quest.785D2111B0D47DFB.title: "§dDeep Learner"
 	quest.7A29850F0A1E37CB.quest_desc: [
 		"Ender pearls on demand."
 		""
-		"§e§lHow to complete:§r Kill 10 x Enderman. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill 10 x Enderman."
 	]
-	quest.7A29850F0A1E37CB.title: "Enderman Model"
+	quest.7A29850F0A1E37CB.title: "§dEnderman Model"
 	quest.7FD1D026C43A3C32.quest_desc: [
-		"A trained model. The higher the tier, the better it simulates."
+		"The higher the tier, the better it simulates."
 		""
-		"§e§lHow to complete:§r Craft or make Data Model and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Data Model. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7FD1D026C43A3C32.title: "Data Model"
+	quest.7FD1D026C43A3C32.quest_subtitle: "A trained model."
+	quest.7FD1D026C43A3C32.title: "§dData Model"
 }

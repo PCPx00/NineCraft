@@ -1,3 +1,5 @@
 [
-  {"version":2}
+  {"version":2},
+  {"recipe":"mekanism:metallurgic_infuser","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:factory/basic/infusing","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
 ]

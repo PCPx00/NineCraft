@@ -1,0 +1,1412 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "antarchy"
+	group: "5088679F40EF8933"
+	icon: {
+		id: "antarchy:brown_ant_nest"
+	}
+	id: "37D0CFE20B4FC901"
+	images: [
+		{
+			height: 3.0d
+			id: "3D4473E3535E5821"
+			image: "ninecraft:textures/quests/titles/antarchy.png"
+			rotation: 0.0d
+			width: 8.25d
+			x: 3.125d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "72C510DDE580EEF7"
+			image: "ninecraft:textures/quests/tiers/antarchy_0.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "30974244E474F475"
+			image: "ninecraft:textures/quests/tiers/antarchy_1.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 2.25d
+			y: 8.75d
+		}
+		{
+			height: 2.0d
+			id: "372CD7F650205017"
+			image: "ninecraft:textures/quests/tiers/antarchy_2.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 22.0d
+		}
+		{
+			height: 2.0d
+			id: "7D35EF97A5EE03EA"
+			image: "ninecraft:textures/quests/tiers/antarchy_3.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 34.25d
+		}
+		{
+			height: 2.0d
+			id: "326E43029CF794B3"
+			image: "ninecraft:textures/quests/tiers/antarchy_4.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: 49.5d
+		}
+		{
+			height: 2.0d
+			id: "79D1A5689B38D352"
+			image: "ninecraft:textures/quests/tiers/antarchy_5.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.25d
+			y: 60.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3955DFD722202903"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 35.125d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1454A005C0A04364"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 13.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "59F00A28CC3ABC96"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 13.0d
+			y: 69.25d
+		}
+		{
+			alpha: 38
+			height: 11.0d
+			id: "3C17D5D18778215D"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.0d
+			x: 2.8d
+			y: 11.7083d
+		}
+		{
+			alpha: 38
+			height: 11.0d
+			id: "1BE9864839E70CB0"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.0d
+			x: 5.2d
+			y: 35.125d
+		}
+		{
+			alpha: 38
+			height: 11.0d
+			id: "50199AA710872313"
+			image: "ninecraft:textures/quests/sigils/antarchy.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.0d
+			x: 2.8d
+			y: 58.5417d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1FF7E52C695D39BB"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "3FDC85DB2981D9F9"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "5A7A19D402E8E6ED"
+			rewards: [
+				{
+					id: "7875FB446F7827F4"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "1656206174416D3A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "18FA5A1584BDFC93"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "73606EE07D033F6E"
+				item: { count: 1, id: "antarchy:duct_tape" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			id: "5BBC3F7E4DAC146B"
+			rewards: [{
+				id: "1BE342A70FC4C3F1"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1ED7E0AAF3D5A334"
+				item: { count: 1, id: "antarchy:critter_cage" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			id: "1835A07F93DE678B"
+			rewards: [{
+				id: "7C1196971EA30B45"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FFE72005D997225"
+				item: { count: 1, id: "antarchy:anvil_cannon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1835A07F93DE678B"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "19C22A487EA1BC0D"
+			optional: true
+			rewards: [
+				{
+					id: "3ED9386C5DACE9E1"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "15AC7D05A580A098"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "antarchy:flattened"
+				criterion: ""
+				icon: {
+					id: "minecraft:anvil"
+				}
+				id: "3B74052EE523E812"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			icon: {
+				id: "antarchy:kraken_tooth"
+			}
+			id: "5494B6E0072D5B21"
+			rewards: [
+				{
+					id: "5549931B5EAB1AE1"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1297ADD6E67A7291"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:kraken"
+				icon: {
+					id: "antarchy:kraken_tooth"
+				}
+				id: "58E3F7D83AEE42BF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:brown_ant_nest"
+			}
+			id: "7B5E4460F6EF110C"
+			rewards: [
+				{
+					id: "531B599533DBD0FF"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "7DB6498E093C8361"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "antarchy:visit_elythia"
+				criterion: ""
+				icon: {
+					id: "antarchy:brown_ant_nest"
+				}
+				id: "7661589B4EE25629"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 14.25d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			id: "17C961C65B09B419"
+			rewards: [{
+				id: "18B10EC34B058B5C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "539724ECD8B0733D"
+				item: { count: 1, id: "antarchy:titanium_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.25d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			id: "11CCAD9166399887"
+			rewards: [{
+				id: "10D0B9606A3B9C73"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "534A63303D2B0BEA"
+				item: { count: 1, id: "antarchy:uranium_ingot" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 19.75d
+		}
+		{
+			dep_line_visibility: {
+				11CCAD9166399887: 0b
+			}
+			dependencies: [
+				"17C961C65B09B419"
+				"11CCAD9166399887"
+			]
+			id: "50C5FD6C414F8652"
+			rewards: [{
+				id: "1151BF05FF09D1AB"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3628A7E6706C1A2B"
+				item: { count: 1, id: "antarchy:spirit_apple" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 14.25d
+		}
+		{
+			dependencies: ["50C5FD6C414F8652"]
+			icon: {
+				id: "antarchy:glimmer_bottle"
+			}
+			id: "7AAD96CE5AA56A7E"
+			optional: true
+			rewards: [
+				{
+					id: "50D72492E1A9953A"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1B28076B1B4CE11E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "antarchy:glimmer_keeper"
+				criterion: ""
+				icon: {
+					id: "antarchy:glimmer_bottle"
+				}
+				id: "73E3C7B0968AC412"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 14.25d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:stratoshark_fin"
+			}
+			id: "36307CDC29F299F7"
+			rewards: [
+				{
+					id: "772EFFD25CB836D3"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3E7A81EC2FF7F261"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "antarchy:stratoshark"
+				icon: {
+					id: "antarchy:stratoshark_fin"
+				}
+				id: "79C9A7275AFC77F6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.75d
+			y: 19.75d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:basilisk_fang"
+			}
+			id: "59EA17576DED4FDF"
+			rewards: [
+				{
+					id: "5B3CDB4BC8380E20"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "521397325FC31592"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "antarchy:basilisk"
+				icon: {
+					id: "antarchy:basilisk_fang"
+				}
+				id: "3B39E7A3F01C5175"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 19.75d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:mantis_claw"
+			}
+			id: "5AE63BFBD52A175E"
+			rewards: [
+				{
+					id: "1B2BEE4FCECF132C"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "72DA6C1F360D5F81"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "antarchy:alpha_mantis"
+				icon: {
+					id: "antarchy:mantis_claw"
+				}
+				id: "52570BDC26089E73"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.25d
+			y: 19.75d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			icon: {
+				id: "antarchy:brutalfly_wing"
+			}
+			id: "37CFF5B36956AF7F"
+			rewards: [
+				{
+					id: "55EC232AC1D3C0DA"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1794442232FBE852"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:brutalfly"
+				icon: {
+					id: "antarchy:brutalfly_wing"
+				}
+				id: "5FA136D959409343"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["37CFF5B36956AF7F"]
+			id: "10FAD51E89DAC9B8"
+			rewards: [{
+				id: "75F263923273C107"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "169033CC866372D0"
+				item: { count: 1, id: "antarchy:brutalfly_elytra" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			icon: {
+				id: "antarchy:primordial_scute"
+			}
+			id: "756574E6E5147048"
+			rewards: [
+				{
+					id: "7260657EDA634EF9"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "70C95A7D1CB34658"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:toreterror"
+				icon: {
+					id: "antarchy:primordial_scute"
+				}
+				id: "369EFE295BF53ABA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 11.25d
+		}
+		{
+			dependencies: ["756574E6E5147048"]
+			id: "3DD835DCAF7E0515"
+			rewards: [{
+				id: "57F8AD2A05B57230"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A5E22DC69D90740"
+				item: { count: 1, id: "antarchy:primordial_chestplate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:myrmite"
+			}
+			id: "5EA4BF0C78FA7439"
+			rewards: [
+				{
+					id: "7F3B7860DC006D9A"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "74AFDF4559E123B0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "antarchy:visit_cavaryn"
+				criterion: ""
+				icon: {
+					id: "antarchy:myrmite"
+				}
+				id: "3F967AEB236646D2"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 26.5d
+		}
+		{
+			dependencies: ["5EA4BF0C78FA7439"]
+			icon: {
+				id: "antarchy:tigers_eye_block"
+			}
+			id: "3182C5D3D448BF70"
+			rewards: [
+				{
+					id: "72FAD11BAB900906"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7B1ECA7FE234B471"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "antarchy:hive_awakened"
+				criterion: ""
+				icon: {
+					id: "antarchy:tigers_eye_block"
+				}
+				id: "5E2AB5B4B6822559"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3182C5D3D448BF70"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "3A652B18183805BA"
+			rewards: [
+				{
+					id: "5E9F718E37E9FF6F"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "39CE2C5FAAFF9CFC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "antarchy:survived_the_horde"
+				criterion: ""
+				icon: {
+					id: "minecraft:shield"
+				}
+				id: "7A1AF0098A239252"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["5EA4BF0C78FA7439"]
+			icon: {
+				id: "antarchy:molevore_nose"
+			}
+			id: "58B341A8450B0A38"
+			rewards: [
+				{
+					id: "5833836BC16E7B93"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "397BD84DA95A4825"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "antarchy:molevore"
+				icon: {
+					id: "antarchy:molevore_nose"
+				}
+				id: "7EC6129001FFB23E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["58B341A8450B0A38"]
+			id: "5B76C02F39611458"
+			rewards: [{
+				id: "7B94702BA9EF5926"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52FBB84E22636EC5"
+				item: { count: 1, id: "antarchy:snout_compass" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["5EA4BF0C78FA7439"]
+			id: "577C4D11436A4437"
+			rewards: [{
+				id: "3AA29D3B6313DCC9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E4B3E26DA03FBF8"
+				item: { count: 1, id: "antarchy:worm_hook" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["5EA4BF0C78FA7439"]
+			icon: {
+				id: "antarchy:hercules_horn"
+			}
+			id: "199DA8C6C161BDFB"
+			rewards: [
+				{
+					id: "3961085E6FE4CE60"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "7C02BA4401C24A02"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:hercules_beetle"
+				icon: {
+					id: "antarchy:hercules_horn"
+				}
+				id: "5CA7443A93AF9502"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 31.5d
+		}
+		{
+			dep_line_visibility: {
+				11CCAD9166399887: 0b
+			}
+			dependencies: [
+				"199DA8C6C161BDFB"
+				"11CCAD9166399887"
+			]
+			id: "553E7B64FAED2E18"
+			rewards: [{
+				id: "5B20C8BC5FF57500"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A064E75ED20B8AD"
+				item: { count: 1, id: "antarchy:attitude_adjuster" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["3A652B18183805BA"]
+			icon: {
+				id: "antarchy:antzilla_scale"
+			}
+			id: "741A680428C66555"
+			rewards: [
+				{
+					id: "3517F4EF6F80A640"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "1FF20A840D020257"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:antzilla"
+				icon: {
+					id: "antarchy:antzilla_scale"
+				}
+				id: "3D354490B607F346"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 26.5d
+		}
+		{
+			dependencies: ["5A7A19D402E8E6ED"]
+			hide_dependency_lines: true
+			icon: {
+				id: "antarchy:red_ant_nest"
+			}
+			id: "50D5CB272FF49B60"
+			rewards: [
+				{
+					id: "7E50742E7542C544"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3CF1AA8DFD1277B6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "antarchy:visit_thoraxis"
+				criterion: ""
+				icon: {
+					id: "antarchy:red_ant_nest"
+				}
+				id: "31BDFCB257BE99E2"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 41.75d
+		}
+		{
+			dependencies: ["50D5CB272FF49B60"]
+			icon: {
+				id: "antarchy:dream_sand"
+			}
+			id: "5DB1D537A1ED2820"
+			rewards: [
+				{
+					id: "1C2FAFB4BAF96C23"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7A93A3160786F75E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "antarchy:through_the_throat"
+				criterion: ""
+				icon: {
+					id: "antarchy:dream_sand"
+				}
+				id: "1307BAAB62321407"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 39.25d
+		}
+		{
+			dependencies: ["50D5CB272FF49B60"]
+			icon: {
+				id: "antarchy:lucid_eye"
+			}
+			id: "5118FC9AD7F2F817"
+			rewards: [
+				{
+					id: "36010B74F99F56F3"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7D425C6E0E378593"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "antarchy:lucid"
+				icon: {
+					id: "antarchy:lucid_eye"
+				}
+				id: "5267238AD56E6AB2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 41.75d
+		}
+		{
+			dep_line_visibility: {
+				11CCAD9166399887: 0b
+				17C961C65B09B419: 0b
+			}
+			dependencies: [
+				"5118FC9AD7F2F817"
+				"17C961C65B09B419"
+				"11CCAD9166399887"
+			]
+			id: "130EA81FFE0B5B33"
+			rewards: [{
+				id: "5A03F2F0C8072C25"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1085C472F3FCE0E5"
+				item: { count: 1, id: "antarchy:gravity_gun" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 41.75d
+		}
+		{
+			dependencies: ["50D5CB272FF49B60"]
+			id: "324CF3C671CF10EB"
+			rewards: [{
+				id: "5F01022132DF1C1D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50B3925C35F3ED18"
+				item: { count: 1, id: "antarchy:blood_crystal_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 47.25d
+		}
+		{
+			dependencies: ["324CF3C671CF10EB"]
+			id: "1A7A3FDA75EC9B11"
+			rewards: [{
+				id: "548CD51E26261B9C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D5206357DE7F1B8"
+				item: { count: 1, id: "antarchy:blood_crystal_katana" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 47.25d
+		}
+		{
+			dependencies: ["50D5CB272FF49B60"]
+			icon: {
+				id: "antarchy:emperor_scorpion_stinger"
+			}
+			id: "1442987B32F10224"
+			rewards: [
+				{
+					id: "5F0ACDCAE6A39858"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "52B5336448924D34"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:emperor_scorpion"
+				icon: {
+					id: "antarchy:emperor_scorpion_stinger"
+				}
+				id: "590827A9E35856DC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 44.75d
+		}
+		{
+			dependencies: ["50D5CB272FF49B60"]
+			icon: {
+				id: "antarchy:nightmare_scale"
+			}
+			id: "1C110B2535F0F66E"
+			rewards: [
+				{
+					id: "1C5BBCAAE549A9F2"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1AF980E326DF1EB6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:nightmare"
+				icon: {
+					id: "antarchy:nightmare_scale"
+				}
+				id: "7A7F700094E32658"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 36.75d
+		}
+		{
+			dep_line_visibility: {
+				17C961C65B09B419: 0b
+			}
+			dependencies: [
+				"1C110B2535F0F66E"
+				"17C961C65B09B419"
+			]
+			id: "1C2B4BBB8B86BB0E"
+			rewards: [{
+				id: "57A8710BAD9B2510"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7FE6F1A4C7572724"
+				item: { count: 1, id: "antarchy:portal_gun" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 36.75d
+		}
+		{
+			dependencies: [
+				"17C961C65B09B419"
+				"11CCAD9166399887"
+			]
+			hide_dependency_lines: true
+			id: "3F5393FD72DC463D"
+			rewards: [{
+				id: "5618AD3A67F7FB5B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EE4D9276D534109"
+				item: { count: 1, id: "antarchy:ultimate_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 54.5d
+		}
+		{
+			dependencies: ["3F5393FD72DC463D"]
+			icon: {
+				id: "antarchy:ultimate_chestplate"
+			}
+			id: "194105F9B442C0EB"
+			rewards: [
+				{
+					id: "36468FF8AD40D69D"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1A16C8198714E1E4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "antarchy:ultimate_armor"
+				criterion: ""
+				icon: {
+					id: "antarchy:ultimate_chestplate"
+				}
+				id: "1D7881CE3162D695"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 54.5d
+		}
+		{
+			dependencies: ["3F5393FD72DC463D"]
+			id: "33B536882780078F"
+			rewards: [{
+				id: "1BD42DFEA21CB9CC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DB943A2158E3ED9"
+				item: { count: 1, id: "antarchy:ultimate_bow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 56.5d
+		}
+		{
+			dependencies: ["17C961C65B09B419"]
+			hide_dependency_lines: true
+			id: "5E24E055724334C0"
+			rewards: [{
+				id: "3E3F9ADA98458922"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DFA469B112DC10F"
+				item: { count: 1, id: "antarchy:growth_ray" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 58.5d
+		}
+		{
+			dependencies: ["11CCAD9166399887"]
+			hide_dependency_lines: true
+			id: "3F191C9C9974DD24"
+			rewards: [{
+				id: "57F3B832B848DC99"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38072B413F415DBD"
+				item: { count: 1, id: "antarchy:shrink_ray" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 58.5d
+		}
+		{
+			dependencies: ["17C961C65B09B419"]
+			hide_dependency_lines: true
+			id: "36E707A1BC2530FE"
+			rewards: [{
+				id: "51F6EE103A78CE4A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "320A30B0B9082F1B"
+				item: { count: 1, id: "antarchy:squidzooka" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 58.5d
+		}
+		{
+			dependencies: ["3F5393FD72DC463D"]
+			id: "712834FA397BAA43"
+			rewards: [
+				{
+					id: "57C2843280E2475B"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "1D5EBDBC3669320D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "78EDAF091DA58781"
+				item: { count: 1, id: "antarchy:big_bertha" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["7B5E4460F6EF110C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "137A82680A7604F7"
+			rewards: [
+				{
+					id: "1D58D448B1228186"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "71366BF3E6978F93"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "antarchy:fallen_kingdom_castle"
+				criterion: ""
+				icon: {
+					id: "minecraft:stone_bricks"
+				}
+				id: "1DCAECB5E387DFA3"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 63.25d
+		}
+		{
+			dependencies: ["137A82680A7604F7"]
+			icon: {
+				id: "antarchy:king_scale"
+			}
+			id: "782D932D382F84AF"
+			rewards: [
+				{
+					id: "5CB07DDA197C02DE"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "315C35FCAB19790B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:king"
+				icon: {
+					id: "antarchy:king_scale"
+				}
+				id: "59AEA3AC82852A61"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 63.25d
+		}
+		{
+			dependencies: ["137A82680A7604F7"]
+			icon: {
+				id: "antarchy:queen_scale"
+			}
+			id: "1696467E64272494"
+			rewards: [
+				{
+					id: "392218D1F246F621"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "593681E3CC3ADF71"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				entity: "antarchy:queen"
+				icon: {
+					id: "antarchy:queen_scale"
+				}
+				id: "5CD31FE6F56C23D4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 67.25d
+		}
+		{
+			dependencies: ["782D932D382F84AF"]
+			id: "582953D1DFD1292F"
+			rewards: [{
+				id: "7E8A4FD1AD033C35"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "592892D46F01F886"
+				item: { count: 1, id: "antarchy:royal_guardian_sword" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 63.25d
+		}
+		{
+			dependencies: ["782D932D382F84AF"]
+			icon: {
+				id: "antarchy:prince_egg"
+			}
+			id: "16680FEAF9E36B2F"
+			optional: true
+			rewards: [
+				{
+					id: "373721BECBF43F0E"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "3A405EF2CBA8C4B0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "antarchy:long_live_the_prince"
+				criterion: ""
+				icon: {
+					id: "antarchy:prince_egg"
+				}
+				id: "547655211F76EED2"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 65.75d
+		}
+		{
+			dependencies: ["1696467E64272494"]
+			id: "324BAF3B66298666"
+			rewards: [{
+				id: "54B6000B9CABF621"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BCC85220CE60C80"
+				item: { count: 1, id: "antarchy:royal_assailant_battleaxe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 67.25d
+		}
+		{
+			dependencies: ["1696467E64272494"]
+			icon: {
+				id: "antarchy:princess_egg"
+			}
+			id: "74B57DA72B4DD5C7"
+			optional: true
+			rewards: [
+				{
+					id: "508F7AF188D137CC"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "7FD510E883208FAD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "antarchy:long_live_the_princess"
+				criterion: ""
+				icon: {
+					id: "antarchy:princess_egg"
+				}
+				id: "5EA4C97517D83283"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 69.75d
+		}
+	]
+}

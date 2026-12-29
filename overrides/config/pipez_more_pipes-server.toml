@@ -51,6 +51,14 @@
 	# Default: 40
 	# Range: 0 ~ 1200
 	pressureMaxSleep = 40
+	#Grace ticks before a pressure pipe explodes after overpressure is detected. During this time the pipe hisses/leaks and transfers nothing, giving time to install a stronger upgrade or wrench the side back.
+	# Default: 60
+	# Range: 1 ~ 1200
+	leakGraceTicks = 60
+	#Ticks between leak warning sounds/particles while a pressure pipe is overpressure.
+	# Default: 10
+	# Range: 1 ~ 200
+	leakWarningInterval = 10
 
 	[PressurePipe.Rates]
 		#Base transfer rate (mL/t, No Upgrade)

@@ -1,4 +1,10 @@
 {
+  "spawnInfo": {
+    "entities": [],
+    "whitelist": false
+  },
+  "showCharts": true,
+  "disableTooltipScrolling": false,
   "defaultBlockLootFunctions": [
     "minecraft:explosion_decay"
   ],
@@ -10,16 +16,59 @@
   ],
   "entityLootTables": {},
   "tooltipColors": {
+    "branch": "dark_gray",
+    "secondary": "gray",
+    "levels": [
+      "green",
+      "yellow",
+      "light_purple",
+      "blue",
+      "red",
+      "gold"
+    ],
     "text": "gold",
     "value": "aqua",
-    "error": "red",
-    "branch": "dark_gray"
+    "error": "red"
   },
-  "showInGameNames": true,
   "hideDefaultBlockLoot": true,
   "showUnboundedGlobalLootModifiers": false,
+  "showEntitiesWithoutLoot": false,
   "defaultBlockLootConditions": [
     "minecraft:survives_explosion"
+  ],
+  "tradeCategories": [
+    {
+      "pattern": [
+        ".*"
+      ],
+      "key": "ali:trade_loot",
+      "icon": "minecraft:emerald_block"
+    }
+  ],
+  "disabledEntities": [],
+  "logMoreStatistics": false,
+  "showInGameNames": true,
+  "configVersion": 2,
+  "blockCategories": [
+    {
+      "blocks": [
+        "#minecraft:crops"
+      ],
+      "key": "ali:plant_loot",
+      "icon": "minecraft:diamond_hoe"
+    },
+    {
+      "blocks": [],
+      "key": "ali:block_loot",
+      "icon": "minecraft:diamond_pickaxe"
+    }
+  ],
+  "entityCategories": [
+    {
+      "entityTypes": [],
+      "key": "ali:entity_loot",
+      "icon": "minecraft:skeleton_skull"
+    }
   ],
   "gameplayCategories": [
     {
@@ -158,39 +207,6 @@
       ],
       "key": "ali:gameplay_loot",
       "icon": "minecraft:compass"
-    }
-  ],
-  "tradeCategories": [
-    {
-      "pattern": [
-        ".*"
-      ],
-      "key": "ali:trade_loot",
-      "icon": "minecraft:emerald_block"
-    }
-  ],
-  "disabledEntities": [],
-  "logMoreStatistics": false,
-  "configVersion": 2,
-  "blockCategories": [
-    {
-      "blocks": [
-        "#minecraft:crops"
-      ],
-      "key": "ali:plant_loot",
-      "icon": "minecraft:diamond_hoe"
-    },
-    {
-      "blocks": [],
-      "key": "ali:block_loot",
-      "icon": "minecraft:diamond_pickaxe"
-    }
-  ],
-  "entityCategories": [
-    {
-      "entityTypes": [],
-      "key": "ali:entity_loot",
-      "icon": "minecraft:skeleton_skull"
     }
   ]
 }

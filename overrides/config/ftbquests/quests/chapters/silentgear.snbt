@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "silentgear"
-	group: "1A1ACC52CCF8F7E9"
+	group: "5088679F40EF8933"
 	icon: {
 		id: "silentgear:alloy_forge"
 	}
@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "67B7CCDC57F12A97"
 			image: "ninecraft:textures/quests/titles/silentgear.png"
 			rotation: 0.0d
 			width: 9.0d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:silentgear:alloy_forge"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 10.5d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:silentgear:tyrian_steel_ingot"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 17.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:silentgear:crimson_steel_ingot"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 6.5d
-			y: 24.5d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:silentgear:starlight_charger"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 17.0d
-			y: 20.0d
-		}
-		{
 			height: 1.0d
+			id: "0DCF82CC44D20F15"
 			image: "ninecraft:textures/quests/tiers/silentgear_0.png"
 			rotation: 0.0d
 			width: 7.0d
@@ -66,15 +28,65 @@
 		}
 		{
 			height: 1.0d
+			id: "580F7AF9C6271F92"
 			image: "ninecraft:textures/quests/tiers/silentgear_1.png"
 			rotation: 0.0d
 			width: 9.5d
 			x: 3.5d
-			y: 12.5d
+			y: 9.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3B694A9EF468C181"
+			image: "ninecraft:textures/quests/sigils/silentgear.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 8.5835d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "39D6E4D6D89E97DB"
+			image: "ninecraft:textures/quests/sigils/silentgear.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "70EDB3A4098F1AC1"
+			image: "ninecraft:textures/quests/sigils/silentgear.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 21.0d
+			y: 15.25d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "7F0AF2D0159A7B69"
+			image: "ninecraft:textures/quests/sigils/silentgear.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 8.0d
+			y: 8.125d
 		}
 	]
-	order_index: 3
-	quest_links: [ ]
+	order_index: 11
+	quest_links: [{
+		id: "12F80B7594FAD84A"
+		linked_quest: "1919FB1E2D0194CE"
+		x: 16.0d
+		y: -2.0d
+	}]
 	quests: [
 		{
 			id: "7928E8F4133A05DB"
@@ -105,254 +117,182 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "0B2E50071A0BDAD7"
-					item: {
-						count: 1
-						id: "silentgear:flax_string"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 0.0d
-			y: 5.5d
+			tasks: [{
+				count: 8L
+				id: "0B2E50071A0BDAD7"
+				item: { count: 1, id: "silentgear:flax_string" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7928E8F4133A05DB"]
 			id: "5A788FC5B2504748"
-			rewards: [
-				{
-					id: "3C73FB73D80ACD59"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4BD8E9433CCB8266"
-					item: {
-						count: 1
-						id: "silentgear:pickaxe_blueprint"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 2.0d
+			rewards: [{
+				id: "3C73FB73D80ACD59"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BD8E9433CCB8266"
+				item: { count: 1, id: "silentgear:pickaxe_blueprint" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["7928E8F4133A05DB"]
+			dependencies: ["188FF48D76AF221B"]
 			id: "15CE404D444D921A"
-			rewards: [
-				{
-					id: "0558FF1095D35553"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "10DBBB279F912935"
-					item: {
-						count: 1
-						id: "silentgear:material_grader"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 0.5d
+			rewards: [{
+				id: "0558FF1095D35553"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10DBBB279F912935"
+				item: { count: 1, id: "silentgear:material_grader" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 15.75d
 		}
 		{
-			dependencies: ["1A6F8332F9261FB7", "5BD392B78EB6FE41"]
+			dependencies: ["00645BCBB6646A00"]
 			id: "75052CF638FBC672"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1589D2A8530DEAD6"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2AF4650A0C3603F6"
-					item: {
-						count: 1
-						id: "silentgear:alloy_forge"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 17.5d
+			rewards: [{
+				id: "1589D2A8530DEAD6"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2AF4650A0C3603F6"
+				item: { count: 1, id: "silentgear:alloy_forge" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.25d
 		}
 		{
-			dependencies: ["75052CF638FBC672"]
+			dependencies: ["1D68FA8E5D527A4A"]
 			id: "00645BCBB6646A00"
-			rewards: [
-				{
-					id: "19D51FB57B573847"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "119F0DC4AAEA033A"
-					item: {
-						count: 1
-						id: "silentgear:crimson_steel_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 14.0d
+			rewards: [{
+				id: "19D51FB57B573847"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "119F0DC4AAEA033A"
+				item: { count: 1, id: "silentgear:crimson_steel_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["75052CF638FBC672"]
 			id: "12749D8D1F543072"
-			rewards: [
-				{
-					id: "19CCD7F620579348"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1D3F94B2F2D30309"
-					item: {
-						count: 1
-						id: "silentgear:azure_electrum_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 15.5d
+			rewards: [{
+				id: "19CCD7F620579348"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D3F94B2F2D30309"
+				item: { count: 1, id: "silentgear:azure_electrum_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.25d
 		}
 		{
-			dependencies: ["00645BCBB6646A00", "12749D8D1F543072"]
+			dependencies: ["12749D8D1F543072"]
 			id: "1ABCE788EE80ED18"
-			rewards: [
-				{
-					id: "3CB2F3E0B9E7E5B4"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3CB2F3E0B9E7E5B4"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "10E49F4D744F5C0A"
-					item: {
-						count: 1
-						id: "silentgear:tyrian_steel_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 15.5d
+			tasks: [{
+				id: "10E49F4D744F5C0A"
+				item: { count: 1, id: "silentgear:tyrian_steel_ingot" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 12.25d
 		}
 		{
 			dependencies: ["1ABCE788EE80ED18"]
 			id: "7AC12F104FD7BD4A"
-			rewards: [
-				{
-					id: "3C3AB039D2EB3131"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "10EA3CE3D338FAD3"
-					item: {
-						count: 1
-						id: "silentgear:starlight_charger"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 14.5d
+			rewards: [{
+				id: "3C3AB039D2EB3131"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10EA3CE3D338FAD3"
+				item: { count: 1, id: "silentgear:starlight_charger" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["7928E8F4133A05DB"]
 			id: "17D1FEEAA9BFD332"
-			rewards: [
-				{
-					id: "3F55659CD737BED4"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4FFAF0723987F4F0"
-					item: {
-						count: 1
-						id: "silentgear:crude_repair_kit"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.5d
+			rewards: [{
+				id: "3F55659CD737BED4"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FFAF0723987F4F0"
+				item: { count: 1, id: "silentgear:crude_repair_kit" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["7928E8F4133A05DB"]
+			dependencies: ["1A6F8332F9261FB7"]
 			id: "4571920CF236B069"
 			optional: true
-			rewards: [
-				{
-					id: "612C0010EC538763"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15DC9ED0EF13C38E"
-					item: {
-						count: 1
-						id: "silentgear:salvager"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 3.5d
+			rewards: [{
+				id: "612C0010EC538763"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15DC9ED0EF13C38E"
+				item: { count: 1, id: "silentgear:salvager" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["75052CF638FBC672"]
+			dependencies: [
+				"1A6F8332F9261FB7"
+				"5BD392B78EB6FE41"
+			]
+			hide_dependency_lines: true
 			id: "1D68FA8E5D527A4A"
 			optional: true
-			rewards: [
-				{
-					id: "28BFF9E7FC360156"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "16E47C6835E55C3A"
-					item: {
-						count: 1
-						id: "sgearmetalworks:pickaxe_cast"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 17.5d
+			rewards: [{
+				id: "28BFF9E7FC360156"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16E47C6835E55C3A"
+				item: { count: 1, id: "sgearmetalworks:pickaxe_cast" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["5A788FC5B2504748"]
@@ -363,181 +303,141 @@
 					table_id: 6126799873689625950L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "497D44A3F5980918"
-					item: {
-						count: 1
-						id: "silentgear:grip_blueprint"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["5A788FC5B2504748", "120E5C08CCBC09BB"]
-			id: "14471D77C80AF62F"
-			rewards: [
-				{
-					id: "138104220D1DB6CD"
-					table_id: 6126799873689625950L
+					id: "1C093B01F4EC0684"
+					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "48F584F1F49EFB71"
-					item: {
-						count: 1
-						id: "silentgear:binding_blueprint"
-					}
-					type: "item"
-				}
+			tasks: [{
+				id: "497D44A3F5980918"
+				item: { count: 1, id: "silentgear:grip_blueprint" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"5A788FC5B2504748"
+				"120E5C08CCBC09BB"
 			]
-			x: 5.0d
-			y: 5.5d
+			hide_dependency_lines: true
+			id: "14471D77C80AF62F"
+			rewards: [{
+				id: "138104220D1DB6CD"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "48F584F1F49EFB71"
+				item: { count: 1, id: "silentgear:binding_blueprint" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 7.5d
 		}
 		{
 			dependencies: ["5A788FC5B2504748"]
+			hide_dependency_lines: true
 			id: "1A1E22549CF76985"
-			rewards: [
-				{
-					id: "1D163D55F47C7D4A"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "162683DD7721D815"
-					item: {
-						count: 1
-						id: "silentgear:coating_blueprint"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 2.0d
+			rewards: [{
+				id: "1D163D55F47C7D4A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "162683DD7721D815"
+				item: { count: 1, id: "silentgear:coating_blueprint" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7928E8F4133A05DB"]
 			id: "120E5C08CCBC09BB"
-			rewards: [
-				{
-					id: "1D0A1276913471DF"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "05BA8338A3F14E9A"
-					item: {
-						count: 1
-						id: "silentgear:flax_seeds"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
+			rewards: [{
+				id: "1D0A1276913471DF"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "05BA8338A3F14E9A"
+				item: { count: 1, id: "silentgear:flax_seeds" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["12749D8D1F543072"]
+			id: "131C55588ECC7557"
+			rewards: [{
+				id: "676C725ECA9CBEBC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1A2056FCBE370DF2"
+				item: { count: 1, id: "silentgear:recrystallizer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.25d
+		}
+		{
+			dependencies: ["7928E8F4133A05DB"]
+			hide_dependency_lines: true
+			id: "5BD392B78EB6FE41"
+			rewards: [{
+				id: "1F8A4E7C26960B85"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "18B3BE421441EF65"
+				item: { count: 1, id: "silentgear:azure_silver_dust" }
+				type: "item"
+			}]
+			x: 1.75d
 			y: 5.5d
 		}
 		{
 			dependencies: ["75052CF638FBC672"]
-			id: "131C55588ECC7557"
-			rewards: [
-				{
-					id: "676C725ECA9CBEBC"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1A2056FCBE370DF2"
-					item: {
-						count: 1
-						id: "silentgear:recrystallizer"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 19.0d
-		}
-		{
-			dependencies: ["7928E8F4133A05DB"]
-			id: "5BD392B78EB6FE41"
-			rewards: [
-				{
-					id: "1F8A4E7C26960B85"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "18B3BE421441EF65"
-					item: {
-						count: 1
-						id: "silentgear:azure_silver_dust"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["75052CF638FBC672"]
 			id: "188FF48D76AF221B"
-			rewards: [
-				{
-					id: "1DC47992C269C243"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1746801E1525EAEB"
-					item: {
-						count: 1
-						id: "silentgear:blaze_gold_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 21.0d
+			rewards: [{
+				id: "1DC47992C269C243"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1746801E1525EAEB"
+				item: { count: 1, id: "silentgear:blaze_gold_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 15.75d
 		}
 		{
 			dependencies: ["7928E8F4133A05DB"]
 			id: "1A6F8332F9261FB7"
-			rewards: [
-				{
-					id: "40DD1D0A537CACB4"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3E944201779C93B3"
-					item: {
-						count: 1
-						id: "silentgear:crimson_iron_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 10.5d
+			rewards: [{
+				id: "40DD1D0A537CACB4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3E944201779C93B3"
+				item: { count: 1, id: "silentgear:crimson_iron_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7AC12F104FD7BD4A"]
@@ -548,181 +448,140 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "3B0AA998D160CA35"
-					item: {
-						count: 1
-						id: "silentgear:starmetal_dust"
-					}
-					type: "item"
+					id: "1E99427ABC951D98"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 10.0d
-			y: 15.0d
+			tasks: [{
+				id: "3B0AA998D160CA35"
+				item: { count: 1, id: "silentgear:starmetal_dust" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["17D1FEEAA9BFD332"]
 			id: "4354A90C9FC79E4E"
-			rewards: [
-				{
-					id: "17ABBD05863D1589"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "12C8EDFDD4A8BA8D"
-					item: {
-						count: 1
-						id: "silentgear:sturdy_repair_kit"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 7.5d
+			rewards: [{
+				id: "17ABBD05863D1589"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12C8EDFDD4A8BA8D"
+				item: { count: 1, id: "silentgear:sturdy_repair_kit" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1ABCE788EE80ED18"]
 			id: "3279A221ABF755C9"
 			optional: true
-			rewards: [
-				{
-					id: "168285D531CEBC35"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "50051D529B7BA804"
-					item: {
-						count: 1
-						id: "silentgear:elytra_blueprint"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 16.5d
+			rewards: [{
+				id: "168285D531CEBC35"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50051D529B7BA804"
+				item: { count: 1, id: "silentgear:elytra_blueprint" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 14.75d
 		}
 		{
 			dependencies: ["5A788FC5B2504748"]
+			hide_dependency_lines: true
 			id: "529E8B25CE2B3F0D"
 			optional: true
-			rewards: [
-				{
-					id: "2662D750D78EF975"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "031ABC219A2BBBAA"
-					item: {
-						count: 1
-						id: "silentgear:mace_blueprint"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "2662D750D78EF975"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "031ABC219A2BBBAA"
+				item: { count: 1, id: "silentgear:mace_blueprint" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 3.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1D68FA8E5D527A4A"]
 			id: "16B8EFF76D419F24"
 			optional: true
-			rewards: [
-				{
-					id: "13D00922788BC164"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DFCE79D47D2E71E"
-					item: {
-						count: 1
-						id: "sgearmetalworks:sword_cast"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 18.5d
+			rewards: [{
+				id: "13D00922788BC164"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DFCE79D47D2E71E"
+				item: { count: 1, id: "sgearmetalworks:sword_cast" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.25d
 		}
 		{
 			dependencies: ["16B8EFF76D419F24"]
 			id: "13C749CFE65E4E12"
 			optional: true
-			rewards: [
-				{
-					id: "6A29729854E1F7F4"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5D35F57179FAD569"
-					item: {
-						count: 1
-						id: "sgearmetalworks:uru_metal_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 18.5d
+			rewards: [{
+				id: "6A29729854E1F7F4"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D35F57179FAD569"
+				item: { count: 1, id: "sgearmetalworks:uru_metal_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.25d
 		}
 		{
-			dependencies: ["1084AC1BAD1EEE8B", "15CE404D444D921A", "14471D77C80AF62F"]
-			id: "6FF24E8CA08DA51E"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "28EDADA49686CDEB"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
+			dependencies: [
+				"1084AC1BAD1EEE8B"
+				"15CE404D444D921A"
+				"14471D77C80AF62F"
 			]
+			hide_dependency_lines: true
+			id: "6FF24E8CA08DA51E"
+			rewards: [{
+				id: "28EDADA49686CDEB"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
-					id: "52A16968AEDE64A4"
-					item: {
-						count: 1
-						id: "silentgear:tyrian_steel_ingot"
-					}
-					type: "item"
 					count: 8L
+					id: "52A16968AEDE64A4"
+					item: { count: 1, id: "silentgear:tyrian_steel_ingot" }
+					type: "item"
 				}
 				{
 					id: "1416F05720DCBFA7"
-					item: {
-						count: 1
-						id: "silentgear:starlight_charger"
-					}
+					item: { count: 1, id: "silentgear:starlight_charger" }
 					type: "item"
 				}
 				{
 					id: "13226CCA85478A59"
-					item: {
-						count: 1
-						id: "silentgear:material_grader"
-					}
+					item: { count: 1, id: "silentgear:material_grader" }
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: 10.5d
+			x: 15.5d
+			y: 13.75d
 		}
 		{
 			icon: {
@@ -734,12 +593,10 @@
 			id: "1C53DD17E311A05A"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "1848815DF04300EC"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "1848815DF04300EC"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

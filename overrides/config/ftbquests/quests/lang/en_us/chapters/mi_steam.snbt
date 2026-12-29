@@ -2,169 +2,175 @@
 	quest.1018D6813091B2B1.quest_desc: [
 		"Cuts rods and bolts."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Cutting Machine and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Cutting Machine. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1018D6813091B2B1.title: "Cutting Machine"
+	quest.1018D6813091B2B1.title: "§6Cutting Machine"
 	quest.1105EC500F1CB7C2.quest_desc: [
 		"Your steam multiblocks need input and output hatches."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Item Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Item Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1105EC500F1CB7C2.title: "Bronze Hatches"
+	quest.1105EC500F1CB7C2.title: "§6Bronze Hatches"
 	quest.1229EB557E29278F.quest_desc: [
 		"§eHow the boiler works:§r put fuel (coal, charcoal, coke) in the bottom slot and pipe water into it. It heats up slowly, then starts making steam. Pipe steam from the boiler into your steam machines with MI fluid pipes."
 		""
 		"Machines only take steam from their output-facing side, so use the wrench to set sides."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Boiler and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Boiler. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1229EB557E29278F.title: "Bronze Boiler"
+	quest.1229EB557E29278F.title: "§6Bronze Boiler"
 	quest.12514C86B339500A.quest_desc: [
 		"Holds fluids."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Tank and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Bronze Tank. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.12514C86B339500A.title: "Bronze Tank"
+	quest.12514C86B339500A.title: "§6Bronze Tank"
 	quest.12FA78C0D832CAEA.quest_desc: [
-		"MI fluid pipes carry steam and water. Right-click a pipe to set its connection mode."
+		"Right-click a pipe to set its connection mode."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Fluid Pipe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Fluid Pipe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12FA78C0D832CAEA.title: "Fluid Pipes"
+	quest.12FA78C0D832CAEA.quest_subtitle: "MI fluid pipes carry steam and water."
+	quest.12FA78C0D832CAEA.title: "§6Fluid Pipes"
 	quest.146E210D06E6F163.quest_desc: [
 		"Mixes dusts and fluids."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Mixer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Mixer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.146E210D06E6F163.title: "Mixer"
+	quest.146E210D06E6F163.title: "§6Mixer"
 	quest.14DF5CB4238209C7.quest_desc: [
 		"Multiblocks take hatches to accept items, fluids and energy."
 		""
-		"§e§lHow to complete:§r Craft or make Steel Item Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Steel Item Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14DF5CB4238209C7.title: "Hatches"
+	quest.14DF5CB4238209C7.title: "§6Hatches"
 	quest.14EF8221D6F1E2ED.quest_desc: [
-		"MI's guidebook explains every machine and multiblock. Keep it handy."
+		"Keep it handy."
 		""
-		"§e§lHow to complete:§r Craft or make MI Guidebook and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft MI Guidebook. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14EF8221D6F1E2ED.title: "The Guidebook"
+	quest.14EF8221D6F1E2ED.quest_subtitle: "MI's guidebook explains every machine and multiblock."
+	quest.14EF8221D6F1E2ED.title: "§6The Guidebook"
 	quest.154721AAF1DE139A.quest_desc: [
 		"Needed for the steam quarry."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Drill and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Drill. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.154721AAF1DE139A.title: "Bronze Drill Head"
+	quest.154721AAF1DE139A.title: "§6Bronze Drill Head"
 	quest.16CF0B5280160F7A.quest_desc: [
 		"A better fuel, and the key to steel."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Coke and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Coke. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16CF0B5280160F7A.title: "Coke"
+	quest.16CF0B5280160F7A.title: "§6Coke"
 	quest.1707BD103B2DD6EF.quest_desc: [
 		"Grinds ores into dust."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Macerator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Macerator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1707BD103B2DD6EF.title: "Macerator"
+	quest.1707BD103B2DD6EF.title: "§6Macerator"
 	quest.18249316CD3A0645.quest_desc: [
 		"The Coke Oven is a 3x3x3 of Fire Clay Bricks with a controller in the middle of one face and item hatches for input and output. MI shows a hologram of the shape if you right-click the controller with nothing in your hand."
 		""
-		"§e§lHow to complete:§r Craft or make Coke Oven and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Coke Oven. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.18249316CD3A0645.title: "Coke Oven"
+	quest.18249316CD3A0645.title: "§6Coke Oven"
 	quest.18DFD2BD1D5CF684.quest_desc: [
 		"Smelts with steam."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Furnace and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Furnace. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.18DFD2BD1D5CF684.title: "Steam Furnace"
+	quest.18DFD2BD1D5CF684.title: "§6Steam Furnace"
 	quest.1ADB7DEA8D41391A.quest_desc: [
 		"Once you have steel and motors, head to §5MI: Electric Age§r."
 		""
-		"§e§lHow to complete:§r Craft or make LV Steam Turbine and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r steel and motors are what the electric age is built on."
+		""
+		"§e§lHow to complete:§r Craft LV Steam Turbine. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1ADB7DEA8D41391A.title: "Onward to Electricity"
+	quest.1ADB7DEA8D41391A.title: "§6Onward to Electricity"
 	quest.1AE8A339747E337F.quest_desc: [
 		"A tougher hammer."
 		""
-		"§e§lHow to complete:§r Craft or make Steel Hammer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Steel Hammer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1AE8A339747E337F.title: "Steel Hammer"
+	quest.1AE8A339747E337F.title: "§6Steel Hammer"
 	quest.1CFD8E023A1175A1.quest_desc: [
 		"Hammers turn ingots into plates and rods in the crafting grid."
 		""
-		"§e§lHow to complete:§r Craft or make Iron Hammer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iron Hammer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1CFD8E023A1175A1.title: "Forge Hammer Tool"
+	quest.1CFD8E023A1175A1.title: "§6Forge Hammer Tool"
 	quest.23DE28C72B39C6AC.quest_desc: [
 		"Needed for the steam blast furnace."
 		""
-		"§e§lHow to complete:§r Craft or make 32 x Fire Clay Bricks and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 32 x Fire Clay Bricks. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.23DE28C72B39C6AC.title: "Fire Clay Bricks"
+	quest.23DE28C72B39C6AC.title: "§6Fire Clay Bricks"
 	quest.28596EB53A2AFCB5.quest_desc: [
 		"The base for steam machines."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Machine Casing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Machine Casing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.28596EB53A2AFCB5.title: "Bronze Casing"
+	quest.28596EB53A2AFCB5.title: "§6Bronze Casing"
 	quest.2C419830F6FF2D31.quest_desc: [
 		"The metal of the next age."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Steel Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Steel Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2C419830F6FF2D31.title: "Steel"
+	quest.2C419830F6FF2D31.title: "§6Steel"
 	quest.3028D0D343E0748D.quest_desc: [
 		"For the next age of multiblocks."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Steel Machine Casing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Steel Machine Casing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3028D0D343E0748D.title: "Steel Casing"
+	quest.3028D0D343E0748D.title: "§6Steel Casing"
 	quest.331D296C12CCBCF3.quest_desc: [
 		"Pulls ore out of the ground without mining."
 		""
-		"§e§lHow to complete:§r Craft or make Steam Quarry and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Steam Quarry. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.331D296C12CCBCF3.title: "Steam Quarry"
+	quest.331D296C12CCBCF3.title: "§6Steam Quarry"
 	quest.33E3C2FE68C05491.quest_desc: [
 		"A manual machine for early parts."
 		""
-		"§e§lHow to complete:§r Craft or make Forge Hammer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Forge Hammer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.33E3C2FE68C05491.title: "Forge Hammer"
+	quest.33E3C2FE68C05491.title: "§6Forge Hammer"
 	quest.3ED88C3368B4ED75.quest_desc: [
 		"For steam going in."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Fluid Input Hatch and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Fluid Input Hatch. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3ED88C3368B4ED75.title: "Bronze Fluid Hatch"
+	quest.3ED88C3368B4ED75.title: "§6Bronze Fluid Hatch"
 	quest.40FCD65183DA5881.quest_desc: [
 		"The first electric component."
 		""
-		"§e§lHow to complete:§r Craft or make Motor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Motor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.40FCD65183DA5881.title: "Motor"
+	quest.40FCD65183DA5881.title: "§6Motor"
 	quest.4312418F31B3C8A2.quest_desc: [
-		"Modern Industrialization is a long, structured tech mod. It has four ages: Steam, Electric, Digital and Endgame. Each age unlocks the next one, so do them in order."
+		"It has four ages: Steam, Electric, Digital and Endgame. Each age unlocks the next one, so do them in order."
 		""
 		"§eThis chapter is the Steam Age.§r You'll make bronze machines that run on steam, build your first multiblocks and end up with steel. Start by collecting some bricks for the Coke Oven."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Brick and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Brick. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4312418F31B3C8A2.title: "Steam First"
+	quest.4312418F31B3C8A2.quest_subtitle: "Modern Industrialization is a long, structured tech mod."
+	quest.4312418F31B3C8A2.title: "§6Steam First"
 	quest.519C81F093062D9D.quest_desc: [
 		"Makes plates and more."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Compressor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bronze Compressor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.519C81F093062D9D.title: "Compressor"
+	quest.519C81F093062D9D.title: "§6Compressor"
 	quest.5426143056C1577F.quest_desc: [
-		"Rotate machines and change their output side. Shift-right-click to pick them up."
+		"Shift-right-click to pick them up."
 		""
-		"§e§lHow to complete:§r Craft or make Wrench and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wrench. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5426143056C1577F.title: "MI Wrench"
+	quest.5426143056C1577F.quest_subtitle: "Rotate machines and change their output side."
+	quest.5426143056C1577F.title: "§6MI Wrench"
 	quest.562FB477AA4A7411.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -177,29 +183,31 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.562FB477AA4A7411.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.562FB477AA4A7411.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.562FB477AA4A7411.title: "§6Nine Craft§r - Quest Book Notice"
 	quest.57781849181831D0.quest_desc: [
-		"Copper and tin. Steam machines are made of it."
+		"Steam machines are made of it."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Bronze Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Bronze Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.57781849181831D0.title: "Bronze"
+	quest.57781849181831D0.quest_subtitle: "Copper and tin."
+	quest.57781849181831D0.title: "§6Bronze"
 	quest.6917FEF1DD3749BE.quest_desc: [
-		"The Steam Blast Furnace is a bigger multiblock made of fire clay bricks with hatches. It needs steam and coke, and it's the only early way to make steel."
+		"It needs steam and coke, and it's the only early way to make steel."
 		""
-		"§e§lHow to complete:§r Craft or make Steam Blast Furnace and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Steam Blast Furnace. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6917FEF1DD3749BE.title: "Steam Blast Furnace"
+	quest.6917FEF1DD3749BE.quest_subtitle: "The Steam Blast Furnace is a bigger multiblock made of fire clay bricks with hatches."
+	quest.6917FEF1DD3749BE.title: "§6Steam Blast Furnace"
 	quest.6D3DACBA318ED803.quest_desc: [
 		"A handheld drill that runs on fuel."
 		""
-		"§e§lHow to complete:§r Craft or make Steam Mining Drill and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Steam Mining Drill. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.6D3DACBA318ED803.title: "Steam Mining Drill"
+	quest.6D3DACBA318ED803.title: "§6Steam Mining Drill"
 	quest.6FBB598555A352AA.quest_desc: [
 		"Holds a lot of one item."
 		""
-		"§e§lHow to complete:§r Craft or make Bronze Barrel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Bronze Barrel. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.6FBB598555A352AA.title: "Bronze Barrel"
+	quest.6FBB598555A352AA.title: "§6Bronze Barrel"
 }

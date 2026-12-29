@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "6C42D9AE7F337D50"
 			image: "ninecraft:textures/quests/titles/grimstorage.png"
 			rotation: 0.0d
 			width: 18.75d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:grimstorage:network_controller"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 26.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:grimstorage:storage_cell_64m"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 17.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:grimstorage:soul_terminal"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 6.5d
-			y: 55.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:grimstorage:singularity_core"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 17.0d
-			y: 50.5d
-		}
-		{
 			height: 1.0d
+			id: "1B76BA0E42455E0A"
 			image: "ninecraft:textures/quests/tiers/grimstorage_0.png"
 			rotation: 0.0d
 			width: 6.5d
@@ -66,59 +28,150 @@
 		}
 		{
 			height: 1.0d
+			id: "4EAB1BE8A5639625"
 			image: "ninecraft:textures/quests/tiers/grimstorage_1.png"
 			rotation: 0.0d
 			width: 9.0d
 			x: 3.25d
-			y: 4.0d
+			y: 5.25d
 		}
 		{
 			height: 1.0d
+			id: "34DADE5B6CBB7C09"
 			image: "ninecraft:textures/quests/tiers/grimstorage_2.png"
 			rotation: 0.0d
 			width: 7.5d
 			x: 2.5d
-			y: 9.5d
+			y: 12.5d
 		}
 		{
 			height: 1.0d
+			id: "389F517899244B8E"
 			image: "ninecraft:textures/quests/tiers/grimstorage_3.png"
 			rotation: 0.0d
 			width: 9.5d
 			x: 3.5d
-			y: 16.5d
+			y: 20.75d
 		}
 		{
 			height: 1.0d
+			id: "3CF3B55CAA62FFD0"
 			image: "ninecraft:textures/quests/tiers/grimstorage_4.png"
 			rotation: 0.0d
 			width: 8.5d
 			x: 3.0d
-			y: 25.0d
+			y: 27.5d
 		}
 		{
 			height: 1.0d
+			id: "71A0BF8703BF5A42"
 			image: "ninecraft:textures/quests/tiers/grimstorage_5.png"
 			rotation: 0.0d
 			width: 9.5d
 			x: 3.5d
-			y: 30.5d
+			y: 34.25d
 		}
 		{
 			height: 1.0d
+			id: "28EC29A98FDCB80E"
 			image: "ninecraft:textures/quests/tiers/grimstorage_6.png"
 			rotation: 0.0d
 			width: 8.5d
 			x: 3.0d
-			y: 41.0d
+			y: 40.5d
 		}
 		{
 			height: 1.0d
+			id: "519E84FA43D4CE91"
 			image: "ninecraft:textures/quests/tiers/grimstorage_7.png"
 			rotation: 0.0d
 			width: 8.0d
 			x: 2.75d
-			y: 48.0d
+			y: 48.75d
+		}
+		{
+			height: 2.0d
+			id: "7575D0453E8FD1D5"
+			image: "ninecraft:textures/quests/tiers/grimstorage_8.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 3.75d
+			y: 55.0d
+		}
+		{
+			height: 2.0d
+			id: "7CF03AD5288F49B9"
+			image: "ninecraft:textures/quests/tiers/grimstorage_9.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: 67.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "718BFBC363C76A8E"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 37.3974d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "733371878CEA3DFA"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 17.0d
+			y: 2.7583d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "18E66D34BFE97F1F"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 17.0d
+			y: 71.75d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "3F2620D868C662A2"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 4.8d
+			y: 12.125d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "1F343DDC176DCFE2"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 7.2d
+			y: 36.375d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "531777CFE32326D3"
+			image: "ninecraft:textures/quests/sigils/grimstorage.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 4.8d
+			y: 60.625d
 		}
 	]
 	order_index: 3
@@ -144,18 +197,13 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "28703DED532B649F"
-					item: {
-						count: 1
-						id: "grimstorage:raw_soulite"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 0.0d
+			tasks: [{
+				count: 8L
+				id: "28703DED532B649F"
+				item: { count: 1, id: "grimstorage:raw_soulite" }
+				type: "item"
+			}]
+			x: 0.5d
 			y: 1.0d
 		}
 		{
@@ -186,18 +234,13 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "1F7A161070D395FC"
-					item: {
-						count: 1
-						id: "grimstorage:soulite_ingot"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
+			tasks: [{
+				count: 16L
+				id: "1F7A161070D395FC"
+				item: { count: 1, id: "grimstorage:soulite_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
 			y: 1.0d
 		}
 		{
@@ -209,139 +252,110 @@
 					table_id: 6126799873689625950L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1555923C3A1CFF7E"
-					item: {
-						count: 1
-						id: "grimstorage:guide_book"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["129EBD8B1FAA9004"]
-			id: "1C3350E7D009E705"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "11C6C4BE379414F7"
-					table_id: 6126799873689625950L
+					id: "00DE28AB7CEBD82F"
+					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "10C1A513C829B405"
-					item: {
-						count: 1
-						id: "grimstorage:network_controller"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1555923C3A1CFF7E"
+				item: { count: 1, id: "grimstorage:guide_book" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["129EBD8B1FAA9004"]
+			hide_dependency_lines: true
+			id: "1C3350E7D009E705"
+			rewards: [{
+				id: "11C6C4BE379414F7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10C1A513C829B405"
+				item: { count: 1, id: "grimstorage:network_controller" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 6.5d
+			y: 7.75d
 		}
 		{
 			dependencies: ["1C3350E7D009E705"]
 			id: "42A7EA42C49D3DB3"
-			rewards: [
-				{
-					id: "1BEAA676E75E7995"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1726867B70362B3B"
-					item: {
-						count: 1
-						id: "grimstorage:soul_drive"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 5.5d
+			rewards: [{
+				id: "1BEAA676E75E7995"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1726867B70362B3B"
+				item: { count: 1, id: "grimstorage:soul_drive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.75d
 		}
 		{
 			dependencies: ["42A7EA42C49D3DB3"]
 			id: "1EC340CDCFE8AB8A"
-			rewards: [
-				{
-					id: "279D4C3CA45572E3"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1890A6EE4C270491"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_4k"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 6.5d
+			rewards: [{
+				id: "279D4C3CA45572E3"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1890A6EE4C270491"
+				item: { count: 1, id: "grimstorage:storage_cell_4k" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.75d
 		}
 		{
 			dependencies: ["47503F847C66ADB2"]
 			id: "129EBD8B1FAA9004"
-			rewards: [
-				{
-					id: "3598EDF0FAE8068A"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "191941B705AFBDA3"
-					item: {
-						count: 1
-						id: "grimstorage:soulite_glass"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 5.0d
-			y: 2.0d
+			rewards: [{
+				id: "3598EDF0FAE8068A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "191941B705AFBDA3"
+				item: { count: 1, id: "grimstorage:soulite_glass" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1C3350E7D009E705"]
 			id: "141810D4A45FC679"
-			rewards: [
-				{
-					id: "111851D554F8FB2E"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5BF169B5295AAF39"
-					item: {
-						count: 1
-						id: "grimstorage:soul_terminal"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.5d
+			rewards: [{
+				id: "111851D554F8FB2E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BF169B5295AAF39"
+				item: { count: 1, id: "grimstorage:soul_terminal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.75d
 		}
 		{
-			dependencies: ["1EC340CDCFE8AB8A", "141810D4A45FC679"]
+			dep_line_visibility: {
+				141810D4A45FC679: 0b
+			}
+			dependencies: [
+				"1EC340CDCFE8AB8A"
+				"141810D4A45FC679"
+			]
 			id: "17B89B061CAC4E73"
 			rewards: [
 				{
@@ -364,39 +378,27 @@
 			tasks: [
 				{
 					id: "6C908CD208F3B18F"
-					item: {
-						count: 1
-						id: "grimstorage:network_controller"
-					}
+					item: { count: 1, id: "grimstorage:network_controller" }
 					type: "item"
 				}
 				{
 					id: "103487AFB267EF91"
-					item: {
-						count: 1
-						id: "grimstorage:soul_drive"
-					}
+					item: { count: 1, id: "grimstorage:soul_drive" }
 					type: "item"
 				}
 				{
 					id: "408C8FDC60AE2DB3"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_4k"
-					}
+					item: { count: 1, id: "grimstorage:storage_cell_4k" }
 					type: "item"
 				}
 				{
 					id: "101DFDEF6D1EB640"
-					item: {
-						count: 1
-						id: "grimstorage:soul_terminal"
-					}
+					item: { count: 1, id: "grimstorage:soul_terminal" }
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 6.5d
+			x: 6.5d
+			y: 7.75d
 		}
 		{
 			dependencies: ["17B89B061CAC4E73"]
@@ -423,136 +425,101 @@
 					}
 					type: "item"
 				}
-			]
-			tasks: [
 				{
-					id: "1D52631B0F72D68C"
-					item: {
-						count: 1
-						id: "grimstorage:soul_cable"
-					}
-					type: "item"
-					count: 16L
+					id: "13D83869434C3207"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 10.0d
-			y: 5.5d
+			tasks: [{
+				count: 16L
+				id: "1D52631B0F72D68C"
+				item: { count: 1, id: "grimstorage:soul_cable" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.75d
 		}
 		{
 			dependencies: ["17B89B061CAC4E73"]
 			id: "1140132B1767F4FC"
-			rewards: [
-				{
-					id: "10BC8C148709229F"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "781556F2E9FFC32F"
-					item: {
-						count: 1
-						id: "grimstorage:soul_wrench"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 7.5d
+			rewards: [{
+				id: "10BC8C148709229F"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "781556F2E9FFC32F"
+				item: { count: 1, id: "grimstorage:soul_wrench" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 10.25d
 		}
 		{
 			dependencies: ["10B4810153F78B38"]
-			id: "1D6CAFA5DED7DEBA"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1A19F21AF28F9868"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7F3B7529F18CF486"
-					item: {
-						count: 1
-						id: "grimstorage:import_bus"
-					}
-					type: "item"
-				}
-			]
+			id: "1D6CAFA5DED7DEBA"
+			rewards: [{
+				id: "1A19F21AF28F9868"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F3B7529F18CF486"
+				item: { count: 1, id: "grimstorage:import_bus" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 13.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["1D6CAFA5DED7DEBA"]
 			id: "1DD9C843051B3EE9"
-			rewards: [
-				{
-					id: "1690376ABDD9C553"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7538A062F0484EA0"
-					item: {
-						count: 1
-						id: "grimstorage:export_bus"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 11.0d
+			rewards: [{
+				id: "1690376ABDD9C553"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7538A062F0484EA0"
+				item: { count: 1, id: "grimstorage:export_bus" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["1D6CAFA5DED7DEBA"]
 			id: "194E8B67B25AD0E3"
-			rewards: [
-				{
-					id: "59F6B2612B9957C9"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5F300763313BB300"
-					item: {
-						count: 1
-						id: "grimstorage:network_interface"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 13.0d
+			rewards: [{
+				id: "59F6B2612B9957C9"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F300763313BB300"
+				item: { count: 1, id: "grimstorage:network_interface" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["1D6CAFA5DED7DEBA"]
 			id: "4E75EB055B149DA6"
-			rewards: [
-				{
-					id: "18CDF0F954FC3FA7"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1E3074CD0776C255"
-					item: {
-						count: 1
-						id: "grimstorage:chest_link"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 14.5d
+			rewards: [{
+				id: "18CDF0F954FC3FA7"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E3074CD0776C255"
+				item: { count: 1, id: "grimstorage:chest_link" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.5d
 		}
 		{
 			dependencies: ["1DD9C843051B3EE9"]
@@ -563,19 +530,19 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "6231B791B903D119"
-					item: {
-						count: 1
-						id: "grimstorage:redstone_emitter"
-					}
-					type: "item"
+					id: "6015F777B2447139"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 5.0d
-			y: 11.0d
+			tasks: [{
+				id: "6231B791B903D119"
+				item: { count: 1, id: "grimstorage:redstone_emitter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["1DD9C843051B3EE9"]
@@ -605,142 +572,115 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "138BDBC523EF5283"
-					item: {
-						count: 1
-						id: "grimstorage:soul_infuser"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 12.5d
+			tasks: [{
+				id: "138BDBC523EF5283"
+				item: { count: 1, id: "grimstorage:soul_infuser" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.5d
 		}
 		{
 			dependencies: ["17B89B061CAC4E73"]
-			id: "30CCEC5CFE21BF1C"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1054D877BF28E8E0"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0651F7630EA133B1"
-					item: {
-						count: 1
-						id: "grimstorage:fluid_cell_copper"
-					}
-					type: "item"
-				}
-			]
+			id: "30CCEC5CFE21BF1C"
+			rewards: [{
+				id: "1054D877BF28E8E0"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0651F7630EA133B1"
+				item: { count: 1, id: "grimstorage:fluid_cell_copper" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 20.5d
+			y: 23.25d
 		}
 		{
 			dependencies: ["30CCEC5CFE21BF1C"]
 			id: "4F47629AC1FA3AFB"
-			rewards: [
-				{
-					id: "25A990579E5498EB"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "426BEC47B1845975"
-					item: {
-						count: 1
-						id: "grimstorage:energy_cell_copper"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 18.0d
+			rewards: [{
+				id: "25A990579E5498EB"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "426BEC47B1845975"
+				item: { count: 1, id: "grimstorage:energy_cell_copper" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 25.25d
 		}
 		{
 			dependencies: ["30CCEC5CFE21BF1C"]
 			id: "19B20AD4CF6BED75"
-			rewards: [
-				{
-					id: "5D1EF8DE07636ABC"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6729A00342E73CEE"
-					item: {
-						count: 1
-						id: "grimstorage:experience_cell_copper"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 19.5d
+			rewards: [{
+				id: "5D1EF8DE07636ABC"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6729A00342E73CEE"
+				item: { count: 1, id: "grimstorage:experience_cell_copper" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 23.25d
 		}
 		{
 			dependencies: ["30CCEC5CFE21BF1C"]
+			hide_dependency_lines: true
 			id: "18477F4A60BF6FEC"
-			rewards: [
-				{
-					id: "4C8ECB69B3031CC9"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "46273F107DE8637C"
-					item: {
-						count: 1
-						id: "grimstorage:chemical_cell_copper"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 21.5d
+			rewards: [{
+				id: "4C8ECB69B3031CC9"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46273F107DE8637C"
+				item: { count: 1, id: "grimstorage:chemical_cell_copper" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 25.25d
 		}
 		{
 			dependencies: ["30CCEC5CFE21BF1C"]
+			hide_dependency_lines: true
 			id: "1E92BD87E7A1C737"
-			rewards: [
-				{
-					id: "126C27AFD95D5BC4"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15C020BA024DB27F"
-					item: {
-						count: 1
-						id: "grimstorage:source_cell_copper"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "126C27AFD95D5BC4"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15C020BA024DB27F"
+				item: { count: 1, id: "grimstorage:source_cell_copper" }
+				type: "item"
+			}]
 			x: 2.5d
-			y: 23.0d
+			y: 25.25d
 		}
 		{
-			dependencies: ["4F47629AC1FA3AFB", "19B20AD4CF6BED75"]
+			dep_line_visibility: {
+				4F47629AC1FA3AFB: 0b
+			}
+			dependencies: [
+				"4F47629AC1FA3AFB"
+				"19B20AD4CF6BED75"
+			]
 			id: "407DB1B4A47159B8"
 			rewards: [
 				{
 					id: "17BC136CA6DCFA80"
 					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "119D2C75D18FDE62"
+					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
@@ -749,36 +689,27 @@
 			tasks: [
 				{
 					id: "2C28BB4E36825FCD"
-					item: {
-						count: 1
-						id: "grimstorage:fluid_cell_copper"
-					}
+					item: { count: 1, id: "grimstorage:fluid_cell_copper" }
 					type: "item"
 				}
 				{
 					id: "00A81456B373D80B"
-					item: {
-						count: 1
-						id: "grimstorage:energy_cell_copper"
-					}
+					item: { count: 1, id: "grimstorage:energy_cell_copper" }
 					type: "item"
 				}
 				{
 					id: "7AE4032667CA9522"
-					item: {
-						count: 1
-						id: "grimstorage:experience_cell_copper"
-					}
+					item: { count: 1, id: "grimstorage:experience_cell_copper" }
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 19.5d
+			x: 4.5d
+			y: 23.25d
 		}
 		{
 			dependencies: ["17B89B061CAC4E73"]
-			id: "66A00EDEAF895161"
 			hide_dependency_lines: true
+			id: "66A00EDEAF895161"
 			rewards: [
 				{
 					id: "4459504F98F0E8E8"
@@ -804,89 +735,63 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "7BA9E3D1F55AFD95"
-					item: {
-						count: 1
-						id: "grimstorage:soulite_block"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "7BA9E3D1F55AFD95"
+				item: { count: 1, id: "grimstorage:soulite_block" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 27.5d
+			y: 30.0d
 		}
 		{
 			dependencies: ["66A00EDEAF895161"]
 			id: "1B7A66DFDD8E73E4"
-			rewards: [
-				{
-					id: "3A027301B01ED7F6"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5710B1A4AD6A43F1"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_64k"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 26.5d
+			rewards: [{
+				id: "3A027301B01ED7F6"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5710B1A4AD6A43F1"
+				item: { count: 1, id: "grimstorage:storage_cell_64k" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 32.0d
 		}
 		{
 			dependencies: ["66A00EDEAF895161"]
 			id: "41DBBF38885EA7F0"
-			rewards: [
-				{
-					id: "27BCDA99FE15E201"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11AD03F2E26538D2"
-					item: {
-						count: 1
-						id: "grimstorage:recipe_card"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 28.5d
+			rewards: [{
+				id: "27BCDA99FE15E201"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "11AD03F2E26538D2"
+				item: { count: 1, id: "grimstorage:recipe_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 30.0d
 		}
 		{
 			dependencies: ["41DBBF38885EA7F0"]
 			id: "31F5373F4303098D"
-			rewards: [
-				{
-					id: "1590D707E6D3BA5C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5684D3FCFFFE195C"
-					item: {
-						count: 1
-						id: "grimstorage:soul_assembler"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 28.5d
+			rewards: [{
+				id: "1590D707E6D3BA5C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5684D3FCFFFE195C"
+				item: { count: 1, id: "grimstorage:soul_assembler" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 30.0d
 		}
 		{
 			dependencies: ["31F5373F4303098D"]
@@ -897,58 +802,53 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
+				{
+					id: "13BAF865BC5692B8"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
 			]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "1A1AD8BE7E0E2385"
-					item: {
-						count: 1
-						id: "grimstorage:soul_assembler"
-					}
+					item: { count: 1, id: "grimstorage:soul_assembler" }
 					type: "item"
 				}
 				{
-					id: "79707EC22C5AA842"
-					item: {
-						count: 1
-						id: "grimstorage:recipe_card"
-					}
-					type: "item"
 					count: 9L
+					id: "79707EC22C5AA842"
+					item: { count: 1, id: "grimstorage:recipe_card" }
+					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 28.5d
+			x: 6.5d
+			y: 30.0d
 		}
 		{
 			dependencies: ["1B7A66DFDD8E73E4"]
 			id: "16DFFB18CE0B4ADA"
-			rewards: [
-				{
-					id: "2501E5B0CC1CA042"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0A4504816C67D544"
-					item: {
-						count: 1
-						id: "grimstorage:void_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 26.5d
+			rewards: [{
+				id: "2501E5B0CC1CA042"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0A4504816C67D544"
+				item: { count: 1, id: "grimstorage:void_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 32.0d
 		}
 		{
-			dependencies: ["109F767C86553A48", "19233C7FE9B6913C"]
-			id: "6B4105C245127947"
+			dependencies: [
+				"109F767C86553A48"
+				"19233C7FE9B6913C"
+			]
 			hide_dependency_lines: true
+			id: "6B4105C245127947"
 			rewards: [
 				{
 					id: "17632F5CB5429B08"
@@ -974,42 +874,30 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "167CB0AAEAE77DA3"
-					item: {
-						count: 1
-						id: "grimstorage:infused_soulite"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "167CB0AAEAE77DA3"
+				item: { count: 1, id: "grimstorage:infused_soulite" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 35.5d
+			y: 36.25d
 		}
 		{
 			dependencies: ["6B4105C245127947"]
 			id: "2E45A7864257B87B"
-			rewards: [
-				{
-					id: "1A9DB040FBB31E1C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2C21434E57B6E30C"
-					item: {
-						count: 1
-						id: "grimstorage:processing_card"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 32.0d
+			rewards: [{
+				id: "1A9DB040FBB31E1C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2C21434E57B6E30C"
+				item: { count: 1, id: "grimstorage:processing_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 36.25d
 		}
 		{
 			dependencies: ["2E45A7864257B87B"]
@@ -1020,117 +908,95 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1A816773AEDDD13D"
-					item: {
-						count: 1
-						id: "grimstorage:machine_bus"
-					}
-					type: "item"
+					id: "11043EA49AB0B3B3"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 5.0d
-			y: 33.0d
+			tasks: [{
+				id: "1A816773AEDDD13D"
+				item: { count: 1, id: "grimstorage:machine_bus" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 36.25d
 		}
 		{
 			dependencies: ["6B4105C245127947"]
 			id: "1DED1171552394E3"
-			rewards: [
-				{
-					id: "3CB5CBE4A82F2547"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "16838EBA4DE9B6AA"
-					item: {
-						count: 1
-						id: "grimstorage:speed_upgrade"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 34.0d
+			rewards: [{
+				id: "3CB5CBE4A82F2547"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "16838EBA4DE9B6AA"
+				item: { count: 1, id: "grimstorage:speed_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 38.25d
 		}
 		{
 			dependencies: ["6B4105C245127947"]
-			id: "11FEE3C5D1BF8255"
-			rewards: [
-				{
-					id: "1C17067847EF2ACC"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3E6995FA2C11200B"
-					item: {
-						count: 1
-						id: "grimstorage:stock_keeper"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 35.5d
-		}
-		{
-			dependencies: ["6B4105C245127947"]
-			id: "1D8BFE2445D01902"
-			rewards: [
-				{
-					id: "077CA0B77044446C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BE47B173C983E64"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_1m"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 37.5d
-		}
-		{
-			dependencies: ["6B4105C245127947"]
-			id: "1A9D4F34BDD2F4E7"
-			rewards: [
-				{
-					id: "15277FFB7FC97D4F"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11C104BAA9DBCA82"
-					item: {
-						count: 1
-						id: "grimstorage:wireless_terminal"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 39.0d
-		}
-		{
-			dependencies: ["1D8BFE2445D01902", "44219D24EF3B514E"]
-			id: "28D210A57753C0CD"
 			hide_dependency_lines: true
+			id: "11FEE3C5D1BF8255"
+			rewards: [{
+				id: "1C17067847EF2ACC"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E6995FA2C11200B"
+				item: { count: 1, id: "grimstorage:stock_keeper" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 38.25d
+		}
+		{
+			dependencies: ["6B4105C245127947"]
+			hide_dependency_lines: true
+			id: "1D8BFE2445D01902"
+			rewards: [{
+				id: "077CA0B77044446C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BE47B173C983E64"
+				item: { count: 1, id: "grimstorage:storage_cell_1m" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 38.25d
+		}
+		{
+			dependencies: ["6B4105C245127947"]
+			hide_dependency_lines: true
+			id: "1A9D4F34BDD2F4E7"
+			rewards: [{
+				id: "15277FFB7FC97D4F"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11C104BAA9DBCA82"
+				item: { count: 1, id: "grimstorage:wireless_terminal" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 38.25d
+		}
+		{
+			dependencies: [
+				"1D8BFE2445D01902"
+				"44219D24EF3B514E"
+			]
+			hide_dependency_lines: true
+			id: "28D210A57753C0CD"
 			rewards: [
 				{
 					id: "150D575F096385EE"
@@ -1147,113 +1013,81 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "168DBD187AB03B6A"
-					item: {
-						count: 1
-						id: "grimstorage:echo_soulite_shard"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
+			shape: "diamond"
+			tasks: [{
+				count: 4L
+				id: "168DBD187AB03B6A"
+				item: { count: 1, id: "grimstorage:echo_soulite_shard" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 44.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["28D210A57753C0CD"]
 			id: "1221CF0A0423F847"
-			rewards: [
-				{
-					id: "1C834EA8CD458D52"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "17F42BFB85DA9696"
-					item: {
-						count: 1
-						id: "grimstorage:echo_soulite_alloy"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 44.0d
+			rewards: [{
+				id: "1C834EA8CD458D52"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "17F42BFB85DA9696"
+				item: { count: 1, id: "grimstorage:echo_soulite_alloy" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["1221CF0A0423F847"]
 			id: "1051A2969101A3FD"
-			rewards: [
-				{
-					id: "1D9B3A4F3C5C8049"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "62CBB1AF53EC7592"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_64m"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
+			rewards: [{
+				id: "1D9B3A4F3C5C8049"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62CBB1AF53EC7592"
+				item: { count: 1, id: "grimstorage:storage_cell_64m" }
+				type: "item"
+			}]
+			x: 2.0d
 			y: 42.5d
 		}
 		{
 			dependencies: ["1221CF0A0423F847"]
 			id: "19731CA54ACF9590"
-			rewards: [
-				{
-					id: "18927248B941787F"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0FCE823D3933C95F"
-					item: {
-						count: 1
-						id: "grimstorage:processing_interface"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 44.0d
+			rewards: [{
+				id: "18927248B941787F"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0FCE823D3933C95F"
+				item: { count: 1, id: "grimstorage:processing_interface" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 46.5d
 		}
 		{
 			dependencies: ["1221CF0A0423F847"]
 			id: "5F4D69928C7CED99"
-			rewards: [
-				{
-					id: "1330FAF8B3710697"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4B8A585416C592D1"
-					item: {
-						count: 1
-						id: "grimstorage:quantum_link"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 5.0d
-			y: 46.0d
+			rewards: [{
+				id: "1330FAF8B3710697"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "4B8A585416C592D1"
+				item: { count: 1, id: "grimstorage:quantum_link" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["5F4D69928C7CED99"]
@@ -1264,66 +1098,56 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "15DA7F731F5C7CEC"
-					item: {
-						count: 1
-						id: "grimstorage:soul_tether"
-					}
-					type: "item"
+					id: "3DEDFDCE00A8F0F9"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 7.5d
-			y: 45.0d
+			tasks: [{
+				id: "15DA7F731F5C7CEC"
+				item: { count: 1, id: "grimstorage:soul_tether" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 44.5d
 		}
 		{
-			dependencies: ["1051A2969101A3FD", "1A9D4F34BDD2F4E7"]
-			id: "06D4EDE39CCE86F0"
+			dependencies: [
+				"1051A2969101A3FD"
+				"1A9D4F34BDD2F4E7"
+			]
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "2EA3A876A74E1D89"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-			]
-			tasks: [
-				{
-					id: "1A6EC77C2A2B6AF9"
-					item: {
-						count: 1
-						id: "minecraft:nether_star"
-					}
-					type: "item"
-				}
-			]
+			id: "06D4EDE39CCE86F0"
+			rewards: [{
+				id: "2EA3A876A74E1D89"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1A6EC77C2A2B6AF9"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 50.5d
+			y: 50.75d
 		}
 		{
 			dependencies: ["06D4EDE39CCE86F0"]
 			id: "240119797419B9B2"
-			rewards: [
-				{
-					id: "1DABD786736F076B"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18040DEFA933D846"
-					item: {
-						count: 1
-						id: "grimstorage:singularity_core"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 50.5d
+			rewards: [{
+				id: "1DABD786736F076B"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18040DEFA933D846"
+				item: { count: 1, id: "grimstorage:singularity_core" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 50.75d
 		}
 		{
 			dependencies: ["240119797419B9B2"]
@@ -1334,42 +1158,35 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "545775E00BDAEA7C"
-					item: {
-						count: 1
-						id: "grimstorage:singularity_cell"
-					}
-					type: "item"
+					id: "11A8B800D1FECFE2"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 5.0d
-			y: 49.5d
+			tasks: [{
+				id: "545775E00BDAEA7C"
+				item: { count: 1, id: "grimstorage:singularity_cell" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 50.75d
 		}
 		{
 			dependencies: ["240119797419B9B2"]
 			id: "1F7C0A062899352F"
-			rewards: [
-				{
-					id: "54F09640A9F337F1"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "17A63FAFA65B8207"
-					item: {
-						count: 1
-						id: "grimstorage:singularity_terminal"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 51.5d
+			rewards: [{
+				id: "54F09640A9F337F1"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "17A63FAFA65B8207"
+				item: { count: 1, id: "grimstorage:singularity_terminal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 52.75d
 		}
 		{
 			dependencies: [
@@ -1381,53 +1198,39 @@
 				"16DFFB18CE0B4ADA"
 				"407DB1B4A47159B8"
 			]
-			id: "342FE142DEBCFB38"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "2286FCB4DA4EB922"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			id: "342FE142DEBCFB38"
+			rewards: [{
+				id: "2286FCB4DA4EB922"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "14D256AE3375E77A"
-					item: {
-						count: 1
-						id: "grimstorage:singularity_cell"
-					}
+					item: { count: 1, id: "grimstorage:singularity_cell" }
 					type: "item"
 				}
 				{
 					id: "54F18D954968BD2D"
-					item: {
-						count: 1
-						id: "grimstorage:singularity_terminal"
-					}
+					item: { count: 1, id: "grimstorage:singularity_terminal" }
 					type: "item"
 				}
 				{
 					id: "1972FA1E0A57654F"
-					item: {
-						count: 1
-						id: "grimstorage:storage_cell_64m"
-					}
+					item: { count: 1, id: "grimstorage:storage_cell_64m" }
 					type: "item"
 				}
 				{
 					id: "5834A5C7FCB842F4"
-					item: {
-						count: 1
-						id: "grimstorage:quantum_link"
-					}
+					item: { count: 1, id: "grimstorage:quantum_link" }
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: 26.0d
+			x: 6.5d
+			y: 51.75d
 		}
 		{
 			icon: {
@@ -1439,14 +1242,435 @@
 			id: "1CA7994B01E6A6C1"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "104AB89D77F889B2"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "104AB89D77F889B2"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["30CCEC5CFE21BF1C"]
+			hide_dependency_lines: true
+			id: "78F326D73C1904DB"
+			rewards: [{
+				id: "77A8F40026DDC999"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54B103E50C8954C9"
+				item: { count: 1, id: "grimstorage:fluid_cell_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["78F326D73C1904DB"]
+			id: "14AED971E7C8CEFF"
+			rewards: [{
+				id: "10C6664266B48375"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "536A4AED2A3A574B"
+				item: { count: 1, id: "grimstorage:fluid_cell_diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["14AED971E7C8CEFF"]
+			id: "50199D89CD8780E5"
+			rewards: [{
+				id: "14ED9501C1A2B3E7"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "506515E31E666716"
+				item: { count: 1, id: "grimstorage:fluid_cell_netherite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["4F47629AC1FA3AFB"]
+			hide_dependency_lines: true
+			id: "39642FF880F68DD3"
+			rewards: [{
+				id: "7700ACAD25DD85E9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10D28F0C2FA2EDFC"
+				item: { count: 1, id: "grimstorage:energy_cell_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 59.0d
+		}
+		{
+			dependencies: ["39642FF880F68DD3"]
+			id: "7A2E2924C2AFC466"
+			rewards: [{
+				id: "3D20BF86719379FD"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73102C68C3BB239C"
+				item: { count: 1, id: "grimstorage:energy_cell_diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 59.0d
+		}
+		{
+			dependencies: ["7A2E2924C2AFC466"]
+			id: "73AA1F047419EC0D"
+			rewards: [{
+				id: "11DFBD1988427B8B"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D803248EB14E2F7"
+				item: { count: 1, id: "grimstorage:energy_cell_netherite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 59.0d
+		}
+		{
+			dependencies: ["19B20AD4CF6BED75"]
+			hide_dependency_lines: true
+			id: "535C21AE16ABA01D"
+			rewards: [{
+				id: "179F2409747A6476"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C1F13001B4B3939"
+				item: { count: 1, id: "grimstorage:experience_cell_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 61.0d
+		}
+		{
+			dependencies: ["535C21AE16ABA01D"]
+			id: "36160E1B32CF8B47"
+			rewards: [{
+				id: "5DCE53DB4F8D0383"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E96C55B669B0768"
+				item: { count: 1, id: "grimstorage:experience_cell_diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 61.0d
+		}
+		{
+			dependencies: ["36160E1B32CF8B47"]
+			id: "30D3369E822B670E"
+			rewards: [{
+				id: "56B123F4E625745D"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "388CC10C3EDE66C1"
+				item: { count: 1, id: "grimstorage:experience_cell_netherite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 61.0d
+		}
+		{
+			dependencies: ["18477F4A60BF6FEC"]
+			hide_dependency_lines: true
+			id: "5E950AA4825D157F"
+			rewards: [{
+				id: "700E4EA65CBFDDEA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5DA657CAAF5726F8"
+				item: { count: 1, id: "grimstorage:chemical_cell_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 63.0d
+		}
+		{
+			dependencies: ["5E950AA4825D157F"]
+			id: "3F9200259793B98D"
+			rewards: [{
+				id: "14A6CC711622B6F8"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1321F6B9B4015F23"
+				item: { count: 1, id: "grimstorage:chemical_cell_diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 63.0d
+		}
+		{
+			dependencies: ["3F9200259793B98D"]
+			id: "53280D0C29337281"
+			rewards: [{
+				id: "198F0C68146388BB"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CBC93764B535F10"
+				item: { count: 1, id: "grimstorage:chemical_cell_netherite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 63.0d
+		}
+		{
+			dependencies: ["1E92BD87E7A1C737"]
+			hide_dependency_lines: true
+			id: "5108E5A27BFC6BCC"
+			rewards: [{
+				id: "5E886B8EADEC6316"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CD684BDA757CEC5"
+				item: { count: 1, id: "grimstorage:source_cell_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 65.0d
+		}
+		{
+			dependencies: ["5108E5A27BFC6BCC"]
+			id: "14C8CCF9D81CC168"
+			rewards: [{
+				id: "7A677B9E4E9FFB43"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "39484CA9351EA96C"
+				item: { count: 1, id: "grimstorage:source_cell_diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 65.0d
+		}
+		{
+			dependencies: ["14C8CCF9D81CC168"]
+			id: "59C4C5F17A5EDC39"
+			rewards: [{
+				id: "165A7577ED099C2A"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73666A6588613568"
+				item: { count: 1, id: "grimstorage:source_cell_netherite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 65.0d
+		}
+		{
+			dependencies: [
+				"6B4105C245127947"
+				"1140132B1767F4FC"
+			]
+			hide_dependency_lines: true
+			id: "14C33807F3941B94"
+			rewards: [
+				{
+					id: "3730FD816D3D5976"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "17AC98368E2853F5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3AA4B351F9D3DEFE"
+				item: { count: 1, id: "grimstorage:network_wrench" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 69.75d
+		}
+		{
+			dependencies: ["14C33807F3941B94"]
+			id: "1646D0CCA4A5639C"
+			rewards: [{
+				id: "11D387F2D52DBC93"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FF0CD15DAF7149B"
+				item: { count: 1, id: "grimstorage:wireless_range_low" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 69.75d
+		}
+		{
+			dependencies: ["1646D0CCA4A5639C"]
+			id: "7643C3687171B71D"
+			rewards: [{
+				id: "7B3C0C78E629EE23"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "365F1ABF6BE5B31B"
+				item: { count: 1, id: "grimstorage:wireless_range_medium" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 69.75d
+		}
+		{
+			dependencies: ["7643C3687171B71D"]
+			id: "1009ABFF3FF90AA4"
+			rewards: [{
+				id: "718D29A9B2F5BE0F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "342C7ABA75375DA5"
+				item: { count: 1, id: "grimstorage:wireless_range_high" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 69.75d
+		}
+		{
+			dependencies: ["1009ABFF3FF90AA4"]
+			id: "51D91B5C4726C363"
+			rewards: [{
+				id: "573C0104DB802734"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32C46DC2EFAF11B0"
+				item: { count: 1, id: "grimstorage:netherite_infused_diamond" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 69.75d
+		}
+		{
+			dependencies: ["51D91B5C4726C363"]
+			id: "1A539046425B1540"
+			rewards: [
+				{
+					id: "358BF7D62F870D2A"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "7F16C0FF4C7437EF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1B88CAFDB2469677"
+				item: { count: 1, id: "grimstorage:wireless_range_infinite" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 69.75d
+		}
+		{
+			dep_line_visibility: {
+				28D210A57753C0CD: 0b
+			}
+			dependencies: [
+				"14C33807F3941B94"
+				"28D210A57753C0CD"
+			]
+			id: "5849378AD7C8E10C"
+			rewards: [{
+				id: "3BEF51B117B41F13"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D1FAB51CA516E88"
+				item: { count: 1, id: "grimstorage:wireless_import_bus" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5849378AD7C8E10C"]
+			id: "5ABC5AB7040F97E2"
+			rewards: [{
+				id: "787F15678B728746"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F92EBFAFC5751C9"
+				item: { count: 1, id: "grimstorage:wireless_export_bus" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 72.25d
+		}
+		{
+			dep_line_visibility: {
+				44219D24EF3B514E: 0b
+			}
+			dependencies: [
+				"5ABC5AB7040F97E2"
+				"44219D24EF3B514E"
+			]
+			id: "7D302A02980FCAD4"
+			rewards: [{
+				id: "3D12F3557EF5DC22"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "31E6949604CA7C02"
+				item: { count: 1, id: "grimstorage:wireless_machine_bus" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 72.25d
 		}
 	]
 }

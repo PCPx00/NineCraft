@@ -12,6 +12,6 @@
   "max": {
     "//": "The highest possible value for the attribute.",
     "//default": 0.9,
-    "value": 1.0
+    "value": 0.9
   }
 }

@@ -2,187 +2,193 @@
 	quest.07F4512FBAB4242B.quest_desc: [
 		"Nine Craft's own storage mod grows from a few cells to unlimited storage with autocrafting, all on one ore. See the §5Grim Storage Industries§r chapter."
 		""
-		"§e§lHow to complete:§r Craft or make Network Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Network Controller. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.07F4512FBAB4242B.title: "Grim Storage"
+	quest.07F4512FBAB4242B.title: "§fGrim Storage"
 	quest.07F6B64C4671720E.quest_desc: [
-		"A maxed backpack and a drawer wall. Ready for AE2 or Refined Storage."
+		"Ready for AE2 or Refined Storage."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Backpack, Stack Upgrade Tier 4 and Storage Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a big drawer wall is the storage you will rely on until the AE2 and Refined chapters."
+		""
+		"§e§lHow to complete:§r Craft Netherite Backpack, Stack Upgrade Tier 4 and Storage Controller. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.07F6B64C4671720E.title: "Storage Sorted"
+	quest.07F6B64C4671720E.quest_subtitle: "A maxed backpack and a drawer wall."
+	quest.07F6B64C4671720E.title: "§fStorage Sorted"
 	quest.095B396E4D18CFB7.quest_desc: [
 		"Massive stacks in every slot."
 		""
-		"§e§lHow to complete:§r Craft or make Stack Upgrade Tier 4 and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Stack Upgrade Tier 4. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.095B396E4D18CFB7.title: "Stack Upgrade IV"
+	quest.095B396E4D18CFB7.title: "§fStack Upgrade IV"
 	quest.0A753369CDE4AE50.quest_desc: [
-		"A full storage network is a mid-game project. Until then, these blocks keep your base tidy and your inventory light."
+		"Until then, these blocks keep your base tidy and your inventory light."
 		""
 		"This chapter covers Sophisticated Storage chests, Functional Storage drawers, Tom's Simple Storage terminals and Sophisticated Backpacks. Grab a few chests to start."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0A753369CDE4AE50.title: "Stop Losing Things"
+	quest.0A753369CDE4AE50.quest_subtitle: "A full storage network is a mid-game project."
+	quest.0A753369CDE4AE50.title: "§fStop Losing Things"
 	quest.1154781E8F03ADAE.quest_desc: [
 		"Four items in one block."
 		""
-		"§e§lHow to complete:§r Craft or make Oak Drawer (2x2) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Oak Drawer (2x2). Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1154781E8F03ADAE.title: "Four-way Drawer"
+	quest.1154781E8F03ADAE.title: "§fFour-way Drawer"
 	quest.12C6E3778135E327.quest_desc: [
 		"Links chests to controllers and configures them."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Tool and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Storage Tool. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12C6E3778135E327.title: "Storage Tool"
+	quest.12C6E3778135E327.title: "§fStorage Tool"
 	quest.12E5277BB05E9276.quest_desc: [
 		"Craft straight from your stored items."
 		""
-		"§e§lHow to complete:§r Craft or make Crafting Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Crafting Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12E5277BB05E9276.title: "Crafting Terminal"
+	quest.12E5277BB05E9276.title: "§fCrafting Terminal"
 	quest.13155F86D905E0C5.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Gold Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Gold Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.13155F86D905E0C5.title: "Gold Chest"
+	quest.13155F86D905E0C5.title: "§fGold Chest"
 	quest.14580D6C3E53FB58.quest_desc: [
 		"Linked drawers that share contents anywhere."
 		""
-		"§e§lHow to complete:§r Craft or make Ender Drawer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Ender Drawer. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.14580D6C3E53FB58.title: "Ender Drawer"
+	quest.14580D6C3E53FB58.title: "§fEnder Drawer"
 	quest.145C0FAB9B6D7FFE.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Netherite Barrel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Netherite Barrel. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.145C0FAB9B6D7FFE.title: "Netherite Barrel"
+	quest.145C0FAB9B6D7FFE.title: "§fNetherite Barrel"
 	quest.148266F772D62329.quest_desc: [
-		"When a drawer is full, extra items are deleted. Handy for cobblestone."
+		"Handy for cobblestone."
 		""
-		"§e§lHow to complete:§r Craft or make Void Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Void Upgrade. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.148266F772D62329.title: "Void Upgrade"
+	quest.148266F772D62329.quest_subtitle: "When a drawer is full, extra items are deleted."
+	quest.148266F772D62329.title: "§fVoid Upgrade"
 	quest.15F03D0B1ED89685.quest_desc: [
 		"Pulls items toward your backpack."
 		""
-		"§e§lHow to complete:§r Craft or make Magnet Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Magnet Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15F03D0B1ED89685.title: "Magnet Upgrade"
+	quest.15F03D0B1ED89685.title: "§fMagnet Upgrade"
 	quest.16513AD8105B9C30.quest_desc: [
 		"Put in nuggets, get ingots and blocks out automatically."
 		""
-		"§e§lHow to complete:§r Craft or make Compacting Drawer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Compacting Drawer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16513AD8105B9C30.title: "Compacting Drawer"
+	quest.16513AD8105B9C30.title: "§fCompacting Drawer"
 	quest.1661DA724C06DA8F.quest_desc: [
 		"Upgrade chests one tier at a time."
 		""
-		"§e§lHow to complete:§r Craft or make Iron to Gold Tier Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iron to Gold Tier Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1661DA724C06DA8F.title: "Iron to Gold"
+	quest.1661DA724C06DA8F.title: "§fIron to Gold"
 	quest.16877085BBF98425.quest_desc: [
 		"Access the controller from further away."
 		""
-		"§e§lHow to complete:§r Craft or make Controller Access Point and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Controller Access Point. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16877085BBF98425.title: "Controller Extension"
+	quest.16877085BBF98425.title: "§fController Extension"
 	quest.16C3AF9F7CA7D5D8.quest_desc: [
 		"Link drawers to a controller."
 		""
-		"§e§lHow to complete:§r Craft or make Linking Tool and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Linking Tool. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16C3AF9F7CA7D5D8.title: "Linking Tool"
+	quest.16C3AF9F7CA7D5D8.title: "§fLinking Tool"
 	quest.17280C97B04E1B92.quest_desc: [
-		"Drawers hold a big stack of one item and show it on the front. Right-click to put items in, left-click to take them out (shift for a full stack)."
+		"Right-click to put items in, left-click to take them out (shift for a full stack)."
 		""
-		"§e§lHow to complete:§r Craft or make Oak Drawer (1x1) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Oak Drawer (1x1). Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17280C97B04E1B92.title: "Drawers"
+	quest.17280C97B04E1B92.quest_subtitle: "Drawers hold a big stack of one item and show it on the front."
+	quest.17280C97B04E1B92.title: "§fDrawers"
 	quest.17407C8BEA5C3850.quest_desc: [
 		"Upgrade your backpack tier for more slots."
 		""
-		"§e§lHow to complete:§r Craft or make Iron Backpack and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iron Backpack. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.17407C8BEA5C3850.title: "Better Backpack"
+	quest.17407C8BEA5C3850.title: "§fBetter Backpack"
 	quest.1869D6202321980E.quest_desc: [
 		"Stores a big tank of one fluid."
 		""
-		"§e§lHow to complete:§r Craft or make Fluid Drawer (1x1) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Fluid Drawer (1x1). Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1869D6202321980E.title: "Fluid Drawer"
+	quest.1869D6202321980E.title: "§fFluid Drawer"
 	quest.198C2F6BAC049406.quest_desc: [
 		"Eats food for you when you're hungry."
 		""
-		"§e§lHow to complete:§r Craft or make Feeding Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Feeding Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.198C2F6BAC049406.title: "Feeding Upgrade"
+	quest.198C2F6BAC049406.title: "§fFeeding Upgrade"
 	quest.19D8F681514E3278.quest_desc: [
 		"Links a wall of chests to the terminal."
 		""
-		"§e§lHow to complete:§r Craft or make Inventory Connector and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Inventory Connector. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.19D8F681514E3278.title: "Inventory Connector"
+	quest.19D8F681514E3278.title: "§fInventory Connector"
 	quest.19FF956E26BC4CCC.quest_desc: [
 		"Backpacks inside backpacks share upgrades."
 		""
-		"§e§lHow to complete:§r Craft or make Inception Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Inception Upgrade. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.19FF956E26BC4CCC.title: "Inception Upgrade"
+	quest.19FF956E26BC4CCC.title: "§fInception Upgrade"
 	quest.1A024BB33ED27006.quest_desc: [
 		"Pick up a full chest and keep its contents."
 		""
-		"§e§lHow to complete:§r Craft or make Packing Tape and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Packing Tape. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A024BB33ED27006.title: "Packing Tape"
+	quest.1A024BB33ED27006.title: "§fPacking Tape"
 	quest.1A9BF5DC9BC709C8.quest_desc: [
 		"Items you walk over go straight into the backpack."
 		""
-		"§e§lHow to complete:§r Craft or make Pickup Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Pickup Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A9BF5DC9BC709C8.title: "Pickup Upgrade"
+	quest.1A9BF5DC9BC709C8.title: "§fPickup Upgrade"
 	quest.1BAB15961B04D0B5.quest_desc: [
 		"Sophisticated Storage barrels and chests hold more and take upgrades."
 		""
-		"§e§lHow to complete:§r Craft or make Iron Barrel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iron Barrel. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1BAB15961B04D0B5.title: "Better Barrels"
+	quest.1BAB15961B04D0B5.title: "§fBetter Barrels"
 	quest.1BB72694F45F7FE6.quest_desc: [
 		"The biggest drawer upgrade."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Netherite Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1BB72694F45F7FE6.title: "Netherite Upgrade"
+	quest.1BB72694F45F7FE6.title: "§fNetherite Upgrade"
 	quest.1D0A673195A05B78.quest_desc: [
 		"Link Sophisticated containers to a Storage Controller, and it acts like one big chest you can pipe into."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Storage Controller. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D0A673195A05B78.title: "Storage Controller"
+	quest.1D0A673195A05B78.title: "§fStorage Controller"
 	quest.1D550EC178E61722.quest_desc: [
 		"Extends the controller's reach."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Link and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Storage Link. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1D550EC178E61722.title: "Storage Link"
+	quest.1D550EC178E61722.title: "§fStorage Link"
 	quest.1DA503A349E2D5AA.quest_desc: [
 		"Access your Tom's storage from anywhere nearby."
 		""
-		"§e§lHow to complete:§r Craft or make Wireless Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wireless Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DA503A349E2D5AA.title: "Wireless Terminal"
+	quest.1DA503A349E2D5AA.title: "§fWireless Terminal"
 	quest.1DAF8321B1569292.quest_desc: [
 		"Smelts ores as you pick them up."
 		""
-		"§e§lHow to complete:§r Craft or make Auto-smelting Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Auto-smelting Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DAF8321B1569292.title: "Auto-Smelting Upgrade"
+	quest.1DAF8321B1569292.title: "§fAuto-Smelting Upgrade"
 	quest.1DB99114D70B884A.quest_desc: [
 		"Drawer pulls in items from above."
 		""
-		"§e§lHow to complete:§r Craft or make Collector Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Collector Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DB99114D70B884A.title: "Collector Upgrade"
+	quest.1DB99114D70B884A.title: "§fCollector Upgrade"
 	quest.213EEF5107109CFD.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -195,101 +201,104 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.213EEF5107109CFD.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.213EEF5107109CFD.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.213EEF5107109CFD.title: "§fNine Craft§r - Quest Book Notice"
 	quest.22918254F824064D.quest_desc: [
 		"Insert into one block and it sorts into every drawer nearby."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Storage Controller. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.22918254F824064D.title: "Drawer Controller"
+	quest.22918254F824064D.title: "§fDrawer Controller"
 	quest.24CEC195B5B4BE36.quest_desc: [
 		"Multiplies a drawer's capacity."
 		""
-		"§e§lHow to complete:§r Craft or make Diamond Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Diamond Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.24CEC195B5B4BE36.title: "Drawer Upgrade"
+	quest.24CEC195B5B4BE36.title: "§fDrawer Upgrade"
 	quest.275DBD4748263085.quest_desc: [
 		"Keeps your hotbar stocked."
 		""
-		"§e§lHow to complete:§r Craft or make Refill Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Refill Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.275DBD4748263085.title: "Refill Upgrade"
+	quest.275DBD4748263085.title: "§fRefill Upgrade"
 	quest.2778FA76764200A2.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Oak Drawer (1x2) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Oak Drawer (1x2). Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2778FA76764200A2.title: "Two-way Drawer"
+	quest.2778FA76764200A2.title: "§fTwo-way Drawer"
 	quest.2B3D922C856BA45A.quest_desc: [
-		"A terminal that shows every chest it touches in one searchable screen. No power needed."
+		"No power needed."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Storage Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2B3D922C856BA45A.title: "Tom's Simple Storage"
+	quest.2B3D922C856BA45A.quest_subtitle: "A terminal that shows every chest it touches in one searchable screen."
+	quest.2B3D922C856BA45A.title: "§fTom's Simple Storage"
 	quest.32048EC791FBA992.quest_desc: [
 		"A crafting grid inside your backpack."
 		""
-		"§e§lHow to complete:§r Craft or make Crafting Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Crafting Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.32048EC791FBA992.title: "Crafting Upgrade"
+	quest.32048EC791FBA992.title: "§fCrafting Upgrade"
 	quest.33C96C39A7B6260B.quest_desc: [
 		"Drawer pushes items out."
 		""
-		"§e§lHow to complete:§r Craft or make Pusher Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Pusher Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.33C96C39A7B6260B.title: "Pusher Upgrade"
+	quest.33C96C39A7B6260B.title: "§fPusher Upgrade"
 	quest.3D0C6B9F6E447EC0.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Gold Backpack and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Gold Backpack. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3D0C6B9F6E447EC0.title: "Gold Backpack"
+	quest.3D0C6B9F6E447EC0.title: "§fGold Backpack"
 	quest.40E0371A42810E8C.quest_desc: [
 		"Huge and fireproof."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Backpack and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a netherite backpack keeps your gear safe from lava and fire."
+		""
+		"§e§lHow to complete:§r Craft Netherite Backpack. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.40E0371A42810E8C.title: "Netherite Backpack"
+	quest.40E0371A42810E8C.title: "§fNetherite Backpack"
 	quest.446AAAF26B280C15.quest_desc: [
 		"Upgrade a chest's tier without emptying it."
 		""
-		"§e§lHow to complete:§r Craft or make Basic to Iron Tier Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Basic to Iron Tier Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.446AAAF26B280C15.title: "Upgrade in Place"
+	quest.446AAAF26B280C15.title: "§fUpgrade in Place"
 	quest.4C5B4A0A04F40B1B.quest_desc: [
 		"Even more room, plus more upgrade slots."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Netherite Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4C5B4A0A04F40B1B.title: "Netherite Chest"
+	quest.4C5B4A0A04F40B1B.title: "§fNetherite Chest"
 	quest.5077DC81D86C614B.quest_desc: [
 		"Connect far-away chests to the terminal."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Inventory Cable and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Inventory Cable. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5077DC81D86C614B.title: "Inventory Cable"
+	quest.5077DC81D86C614B.title: "§fInventory Cable"
 	quest.6373C7BA3C5D7322.quest_desc: [
 		"Same deal, in chest form."
 		""
-		"§e§lHow to complete:§r Craft or make Iron Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iron Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6373C7BA3C5D7322.title: "Better Chests"
+	quest.6373C7BA3C5D7322.title: "§fBetter Chests"
 	quest.6C559374C6A46059.quest_desc: [
 		"Deletes junk items you pick up."
 		""
-		"§e§lHow to complete:§r Craft or make Void Upgrade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Void Upgrade. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6C559374C6A46059.title: "Void Upgrade"
+	quest.6C559374C6A46059.title: "§fVoid Upgrade"
 	quest.74F03FEA31CD4FB6.quest_desc: [
 		"Lots of room."
 		""
-		"§e§lHow to complete:§r Craft or make Diamond Chest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Diamond Chest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.74F03FEA31CD4FB6.title: "Diamond Chest"
+	quest.74F03FEA31CD4FB6.title: "§fDiamond Chest"
 	quest.76D98A2BA1EB99E7.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Diamond Backpack and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Diamond Backpack. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.76D98A2BA1EB99E7.title: "Diamond Backpack"
+	quest.76D98A2BA1EB99E7.title: "§fDiamond Backpack"
 	quest.7CCB1415D35B4FAB.quest_desc: [
 		"Every slot holds more items."
 		""
-		"§e§lHow to complete:§r Craft or make Stack Upgrade Tier 1 and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Stack Upgrade Tier 1. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7CCB1415D35B4FAB.title: "Stack Upgrade"
+	quest.7CCB1415D35B4FAB.title: "§fStack Upgrade"
 }

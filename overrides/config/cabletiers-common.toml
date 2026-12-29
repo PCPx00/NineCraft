@@ -147,6 +147,15 @@
 	# Default: 100
 	# Range: > 1
 	creativeSpeed = 100
+	# Default: 54
+	# Range: 54 ~ 32728
+	ultraPatternSlotCount = 54
+	# Default: 108
+	# Range: 54 ~ 32728
+	megaPatternSlotCount = 108
+	# Default: 216
+	# Range: 54 ~ 32728
+	creativePatternSlotCount = 216
 
 [tieredInterfaces]
 	# Default: 5

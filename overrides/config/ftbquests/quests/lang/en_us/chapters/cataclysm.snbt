@@ -2,43 +2,43 @@
 	quest.0B9E0AC7E4FDDF14.quest_desc: [
 		"A machine boss in an ancient factory."
 		""
-		"§e§lHow to complete:§r Kill The Harbinger. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill The Harbinger."
 	]
-	quest.0B9E0AC7E4FDDF14.title: "The Harbinger"
+	quest.0B9E0AC7E4FDDF14.title: "§cThe Harbinger"
 	quest.0C7C64D127013864.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Ignitium Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ignitium Chestplate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0C7C64D127013864.title: "Ignitium Armor"
+	quest.0C7C64D127013864.title: "§cIgnitium Armor"
 	quest.107E3E04C1ECF3BE.quest_desc: [
 		"Leads you to the Frosted Prison."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Curse and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Curse. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.107E3E04C1ECF3BE.title: "Cursed Eye"
+	quest.107E3E04C1ECF3BE.title: "§cCursed Eye"
 	quest.12FBA8072EE37C9D.quest_desc: [
 		"A grappling claw from the Leviathan."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Tidal Claws and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Tidal Claws."
 	]
-	quest.12FBA8072EE37C9D.title: "Tidal Claws"
+	quest.12FBA8072EE37C9D.title: "§cTidal Claws"
 	quest.14450CD1A06E8818.quest_desc: [
 		"Dropped by the Ender Guardian."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Void Core and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Void Core."
 	]
-	quest.14450CD1A06E8818.title: "Void Core"
+	quest.14450CD1A06E8818.title: "§cVoid Core"
 	quest.146BA51461FD5D8E.quest_desc: [
 		"Leads you to Scylla's domain."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Storm and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Storm. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.146BA51461FD5D8E.title: "Storm Eye"
+	quest.146BA51461FD5D8E.title: "§cStorm Eye"
 	quest.153CC3CDDADB3290.quest_desc: [
 		"A heavy punching gauntlet from the Guardian."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Gauntlet of Guard and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Gauntlet of Guard."
 	]
-	quest.153CC3CDDADB3290.title: "Gauntlet of Guard"
+	quest.153CC3CDDADB3290.title: "§cGauntlet of Guard"
 	quest.178A391C93A6369B.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -51,179 +51,191 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.178A391C93A6369B.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.178A391C93A6369B.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.178A391C93A6369B.title: "§cNine Craft§r - Quest Book Notice"
 	quest.1921257AD822AA1D.quest_desc: [
 		"Leads you to the Netherite Monstrosity."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Monstrous and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Monstrous. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1921257AD822AA1D.title: "Monstrous Eye"
+	quest.1921257AD822AA1D.title: "§cMonstrous Eye"
 	quest.193B9B9A252994F8.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Wrath of the Desert and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wrath of the Desert. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.193B9B9A252994F8.title: "Wrath of the Desert"
+	quest.193B9B9A252994F8.title: "§cWrath of the Desert"
 	quest.196A452746E7877A.quest_desc: [
 		"Leads you to the Cursed Pyramid."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Desert and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Desert. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.196A452746E7877A.title: "Desert Eye"
+	quest.196A452746E7877A.title: "§cDesert Eye"
 	quest.1A92C4ED4A039DB2.quest_desc: [
-		"The Leviathan lives in the Sunken City, deep in the ocean. You'll need water breathing and a way to fight underwater. She's invincible outside of water."
+		"You'll need water breathing and a way to fight underwater. She's invincible outside of water."
 		""
-		"§e§lHow to complete:§r Kill The Leviathan. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill The Leviathan."
 	]
-	quest.1A92C4ED4A039DB2.title: "The Leviathan"
+	quest.1A92C4ED4A039DB2.quest_subtitle: "The Leviathan lives in the Sunken City, deep in the ocean."
+	quest.1A92C4ED4A039DB2.title: "§cThe Leviathan"
 	quest.1BEF0AACD61ED747.quest_desc: [
-		"Ignis fights in the Burning Arena in the Nether. He has three phases and gets faster each time. Fire resistance is a must!"
+		"He has three phases and gets faster each time. Fire resistance is a must!"
 		""
-		"§e§lHow to complete:§r Kill Ignis. The quest completes on its own as soon as you do it."
+		"§cBoss tip:§r bring food, healing and fire resistance. He speeds up each phase, so save your strongest attacks for the last one."
+		""
+		"§e§lHow to complete:§r Kill Ignis."
 	]
-	quest.1BEF0AACD61ED747.title: "Ignis"
+	quest.1BEF0AACD61ED747.quest_subtitle: "Ignis fights in the Burning Arena in the Nether."
+	quest.1BEF0AACD61ED747.title: "§cIgnis"
 	quest.1C10E815D61F9632.quest_desc: [
 		"A material from the Harbinger."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Witherite Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Witherite Ingot."
 	]
-	quest.1C10E815D61F9632.title: "Witherite"
+	quest.1C10E815D61F9632.title: "§cWitherite"
 	quest.1C5E08C91B644BD5.quest_desc: [
 		"You've beaten every Cataclysm boss and wear their best gear."
 		""
-		"§e§lHow to complete:§r Craft or make Ignitium Elytra Chestplate, Cursium Chestplate, Astrape and The Annihilator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a full boss set shows you have beaten the whole Cataclysm line."
+		""
+		"§e§lHow to complete:§r Craft Ignitium Elytra Chestplate, Cursium Chestplate, Astrape and The Annihilator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1C5E08C91B644BD5.title: "Cataclysm Conqueror"
+	quest.1C5E08C91B644BD5.title: "§cCataclysm Conqueror"
 	quest.1C7C2734FAB60DB8.quest_desc: [
 		"A fiery shield."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Bulwark of the Flame and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Bulwark of the Flame."
 	]
-	quest.1C7C2734FAB60DB8.title: "Bulwark of the Flame"
+	quest.1C7C2734FAB60DB8.title: "§cBulwark of the Flame"
 	quest.1CC178E34D71C008.quest_desc: [
 		"Combine boss materials into weapons."
 		""
-		"§e§lHow to complete:§r Craft or make Mechanical Fusion Anvil and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Mechanical Fusion Anvil. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1CC178E34D71C008.title: "Fusion Anvil"
+	quest.1CC178E34D71C008.title: "§cFusion Anvil"
 	quest.1D0C3DA501480218.quest_desc: [
 		"Leads you to the Ancient Factory."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Mech and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Mech. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D0C3DA501480218.title: "Mech Eye"
+	quest.1D0C3DA501480218.title: "§cMech Eye"
 	quest.1DBE1D8CF6B0D78E.quest_desc: [
 		"Leads you to the Ruined Citadel in the End."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Void and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Void. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DBE1D8CF6B0D78E.title: "Void Eye"
+	quest.1DBE1D8CF6B0D78E.title: "§cVoid Eye"
 	quest.1DF38903D762E334.quest_desc: [
 		"A giant hammer from the Monstrosity."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Infernal Forge and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Infernal Forge. §7(Optional)§r"
 	]
-	quest.1DF38903D762E334.title: "Infernal Forge"
+	quest.1DF38903D762E334.title: "§cInfernal Forge"
 	quest.1F0639BC8ADB17CA.quest_desc: [
 		"Leads you to the Burning Arena."
 		""
-		"§e§lHow to complete:§r Craft or make Eye of Flame and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Eye of Flame. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1F0639BC8ADB17CA.title: "Flame Eye"
+	quest.1F0639BC8ADB17CA.title: "§cFlame Eye"
 	quest.20029023401530E7.quest_desc: [
 		"Armor and wings in one piece."
 		""
-		"§e§lHow to complete:§r Craft or make Ignitium Elytra Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ignitium Elytra Chestplate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.20029023401530E7.title: "Ignitium Elytra"
+	quest.20029023401530E7.title: "§cIgnitium Elytra"
 	quest.21F5054F452C9265.quest_desc: [
-		"The Abyss Eye leads you to the Sunken City, home of the Leviathan. Other bosses have their own eyes; each one is its own quest here."
+		"Other bosses have their own eyes; each one is its own quest here."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Eye of Abyss and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Eye of Abyss."
 	]
-	quest.21F5054F452C9265.title: "Boss Eyes"
+	quest.21F5054F452C9265.quest_subtitle: "The Abyss Eye leads you to the Sunken City, home of the Leviathan."
+	quest.21F5054F452C9265.title: "§cBoss Eyes"
 	quest.26823B0D9FFDE5E4.quest_desc: [
 		"A giant skeletal beast in a desert tomb."
 		""
-		"§e§lHow to complete:§r Kill Ancient Remnant. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Ancient Remnant."
 	]
-	quest.26823B0D9FFDE5E4.title: "Ancient Remnant"
+	quest.26823B0D9FFDE5E4.title: "§cAncient Remnant"
 	quest.26B200A4ADC9E002.quest_desc: [
 		"A void-powered weapon."
 		""
-		"§e§lHow to complete:§r Craft or make Void Forge and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Void Forge. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.26B200A4ADC9E002.title: "Void Forge"
+	quest.26B200A4ADC9E002.title: "§cVoid Forge"
 	quest.2B3FD44BEAAC0BF3.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Cursium Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Cursium Chestplate. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2B3FD44BEAAC0BF3.title: "Cursium Armor"
+	quest.2B3FD44BEAAC0BF3.title: "§cCursium Armor"
 	quest.334F8B924FD94DFA.quest_desc: [
 		"Dropped by Scylla."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Lacrima and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Lacrima."
 	]
-	quest.334F8B924FD94DFA.title: "Lacrima"
+	quest.334F8B924FD94DFA.title: "§cLacrima"
 	quest.414B59DDBA232C30.quest_desc: [
 		"A lava-filled giant deep in the Nether."
 		""
-		"§e§lHow to complete:§r Kill Netherite Monstrosity. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Netherite Monstrosity."
 	]
-	quest.414B59DDBA232C30.title: "Netherite Monstrosity"
+	quest.414B59DDBA232C30.title: "§cNetherite Monstrosity"
 	quest.42FB4C38C004DE77.quest_desc: [
 		"Scylla's lightning spear."
 		""
-		"§e§lHow to complete:§r Craft or make Astrape and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Astrape. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.42FB4C38C004DE77.title: "Astrape"
+	quest.42FB4C38C004DE77.title: "§cAstrape"
 	quest.4679C399982CBC88.quest_desc: [
 		"The storm-bringer."
 		""
-		"§e§lHow to complete:§r Kill Scylla. The quest completes on its own as soon as you do it."
+		"§eWhy it matters:§r beating Scylla is part of the full Cataclysm boss set."
+		""
+		"§cBoss tip:§r bring full armor, healing and a shield. Dodge the storm attacks before you counterattack."
+		""
+		"§e§lHow to complete:§r Kill Scylla."
 	]
-	quest.4679C399982CBC88.title: "Scylla"
+	quest.4679C399982CBC88.title: "§cScylla"
 	quest.5368EBD4C102BFCC.quest_desc: [
 		"Forge fireproof armor from it."
 		""
-		"§e§lHow to complete:§r Craft or make Ignitium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ignitium Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5368EBD4C102BFCC.title: "Ignitium"
+	quest.5368EBD4C102BFCC.title: "§cIgnitium"
 	quest.53FCF00304DD4E80.quest_desc: [
 		"Armor that grants a second chance."
 		""
-		"§e§lHow to complete:§r Craft or make Cursium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Cursium Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.53FCF00304DD4E80.title: "Cursium"
+	quest.53FCF00304DD4E80.title: "§cCursium"
 	quest.6B11EEA760E8AF93.quest_desc: [
 		"Dropped by the Ancient Remnant."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Remnant's Skull and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Remnant's Skull."
 	]
-	quest.6B11EEA760E8AF93.title: "Remnant Skull"
+	quest.6B11EEA760E8AF93.title: "§cRemnant Skull"
 	quest.71FA70E99E6E0E76.quest_desc: [
 		"A big Harbinger weapon."
 		""
-		"§e§lHow to complete:§r Craft or make The Annihilator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft The Annihilator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.71FA70E99E6E0E76.title: "The Annihilator"
+	quest.71FA70E99E6E0E76.title: "§cThe Annihilator"
 	quest.73C92D3D010CA831.quest_desc: [
-		"L_Ender's Cataclysm adds huge bosses with their own dungeons. Every boss drops materials for great gear, and later bosses are tougher."
+		"Every boss drops materials for great gear, and later bosses are tougher."
 		""
 		"§eHow it works:§r most bosses are found with special eyes. Throw the eye and it flies toward the boss's structure. Some structures, like the Sunken City, you have to explore to find. Suit up with a diamond sword at least."
 		""
 		"§eSuggested order:§r Ender Guardian, Netherite Monstrosity, Ignis, Ancient Remnant, the Harbinger, Maledictus, the Leviathan, then Scylla."
 		""
-		"§e§lHow to complete:§r Craft or make Diamond Sword and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Diamond Sword. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.73C92D3D010CA831.title: "Big Bosses"
+	quest.73C92D3D010CA831.quest_subtitle: "L_Ender's Cataclysm adds huge bosses with their own dungeons."
+	quest.73C92D3D010CA831.title: "§cBig Bosses"
 	quest.769668110B504A7A.quest_desc: [
 		"A cursed warlord in a frozen prison."
 		""
-		"§e§lHow to complete:§r Kill Maledictus. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Maledictus."
 	]
-	quest.769668110B504A7A.title: "Maledictus"
+	quest.769668110B504A7A.title: "§cMaledictus"
 	quest.7828628FA81FEB2F.quest_desc: [
 		"A heavy golem guarding a ruined End castle."
 		""
-		"§e§lHow to complete:§r Kill Ender Guardian. The quest completes on its own as soon as you do it."
+		"§e§lHow to complete:§r Kill Ender Guardian."
 	]
-	quest.7828628FA81FEB2F.title: "Ender Guardian"
+	quest.7828628FA81FEB2F.title: "§cEnder Guardian"
 }

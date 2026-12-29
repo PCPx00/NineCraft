@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = connect_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1792102036478
+  last_edited_time = 1792099268073
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:05e7c2de-8982-49f7-82da-be0448827027-1792101985973] = [groups:][instances:]
+  [loading_requirement_container_meta:ce03b15f-fc36-4516-bb3d-8d02cc0518fd-1792099262103] = [groups:][instances:]
 }
 
 menu_background {
@@ -325,7 +325,7 @@ decoration_overlay {
 
 customization {
   action = backgroundoptions
-  keepaspectratio = false
+  keepaspectratio = true
 }
 
 scroll_list_customization {
@@ -340,144 +340,6 @@ scroll_list_customization {
 }
 
 layout_action_executable_blocks {
-}
-
-element {
-  element_type = image
-  instance_identifier = 08571acd-ea5f-4684-8a78-c528d8f15acf-1792100555128
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1010
-  auto_sizing_base_gui_scale = 2
-  auto_sizing_base_gui_width = 960
-  auto_sizing_base_gui_height = 505
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = -192
-  y = -66
-  width = 387
-  height = 151
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = ab3d2a7f-d5c5-4643-b250-e0a129984ee6-1792100555128
-  [loading_requirement_container_meta:ab3d2a7f-d5c5-4643-b250-e0a129984ee6-1792100555128] = [groups:][instances:]
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  advanced_rotation_mode = false
-  advanced_vertical_tilt_mode = false
-  advanced_horizontal_tilt_mode = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
-  stretch_x = false
-  stretch_y = false
-  appearance_delay_seconds = 1.0
-  disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  parallax_intensity_x = 0.5
-  parallax_intensity_y = 0.5
-  rotation_degrees = 0.0
-  advanced_rotation_degrees = 0.0
-  vertical_tilt_degrees = 0.0
-  advanced_vertical_tilt_degrees = 0.0
-  horizontal_tilt_degrees = 0.0
-  advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/drippy-logo.png
-  repeat_texture = false
-  nine_slice_texture = false
-  nine_slice_texture_border_x = 5
-  nine_slice_texture_border_y = 5
-  restart_animated_on_menu_load = false
-  image_tint = #FFFFFF
-  rounding_radius_top_left = 0.0
-  rounding_radius_top_right = 0.0
-  rounding_radius_bottom_right = 0.0
-  rounding_radius_bottom_left = 0.0
-}
-
-element {
-  bar_texture = [source:local]/config/fancymenu/assets/drippy-progress-fill.png
-  bar_nine_slice = false
-  background_texture = [source:local]/config/fancymenu/assets/drippy-progress-bar.png
-  background_nine_slice = false
-  direction = right
-  progress_for_element_anchor = false
-  value_mode = percentage
-  smooth_filling_animation = true
-  element_type = progress_bar
-  instance_identifier = d44eaf80-8db5-4b7a-b5fa-7109168065d3-1792100755610
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1010
-  auto_sizing_base_gui_scale = 2
-  auto_sizing_base_gui_width = 960
-  auto_sizing_base_gui_height = 505
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = -109
-  y = 140
-  width = 219
-  height = 16
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = f2be70df-befa-4a24-ac9c-7197595aa95c-1792100755610
-  [loading_requirement_container_meta:f2be70df-befa-4a24-ac9c-7197595aa95c-1792100755610] = [groups:][instances:]
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  advanced_rotation_mode = false
-  advanced_vertical_tilt_mode = false
-  advanced_horizontal_tilt_mode = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
-  stretch_x = false
-  stretch_y = false
-  appearance_delay_seconds = 1.0
-  disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  parallax_intensity_x = 0.5
-  parallax_intensity_y = 0.5
-  rotation_degrees = 0.0
-  advanced_rotation_degrees = 0.0
-  vertical_tilt_degrees = 0.0
-  advanced_vertical_tilt_degrees = 0.0
-  horizontal_tilt_degrees = 0.0
-  advanced_horizontal_tilt_degrees = 0.0
-  bar_nine_slice_border_top = 5
-  bar_nine_slice_border_right = 5
-  bar_nine_slice_border_bottom = 5
-  bar_nine_slice_border_left = 5
-  background_nine_slice_border_top = 5
-  background_nine_slice_border_right = 5
-  background_nine_slice_border_bottom = 5
-  background_nine_slice_border_left = 5
-  progress_source = 50.0
-  bar_color = #5295FFFF
-  background_color = #ABC8F7FF
 }
 
 vanilla_button {
@@ -507,17 +369,17 @@ vanilla_button {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1010
-  auto_sizing_base_gui_scale = 2
-  auto_sizing_base_gui_width = 960
-  auto_sizing_base_gui_height = 505
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  auto_sizing_base_gui_scale = 0
+  auto_sizing_base_gui_width = 0
+  auto_sizing_base_gui_height = 0
   sticky_anchor = false
-  anchor_point = bottom-centered
-  x = -100
-  y = -142
+  anchor_point = vanilla
+  x = 156
+  y = 142
   width = 200
-  height = 14
+  height = 9
   stay_on_screen = true
   element_loading_requirement_container_identifier = 256c57fa-6c7b-4588-afd3-5cc822951073-1792099262103
   [loading_requirement_container_meta:256c57fa-6c7b-4588-afd3-5cc822951073-1792099262103] = [groups:][instances:]
@@ -588,17 +450,17 @@ vanilla_button {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1010
-  auto_sizing_base_gui_scale = 2
-  auto_sizing_base_gui_width = 960
-  auto_sizing_base_gui_height = 505
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  auto_sizing_base_gui_scale = 0
+  auto_sizing_base_gui_width = 0
+  auto_sizing_base_gui_height = 0
   sticky_anchor = false
-  anchor_point = bottom-centered
-  x = -110
-  y = -85
-  width = 216
-  height = 22
+  anchor_point = vanilla
+  x = 156
+  y = 228
+  width = 200
+  height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 607701b6-a2f5-438a-b375-0bbbed59c58e-1792099262103
   [loading_requirement_container_meta:607701b6-a2f5-438a-b375-0bbbed59c58e-1792099262103] = [groups:][instances:]
@@ -642,3 +504,67 @@ vanilla_button {
   is_hidden = false
 }
 
+element {
+  element_type = image
+  instance_identifier = 08571acd-ea5f-4684-8a78-c528d8f15acf-1792100555128
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1010
+  auto_sizing_base_gui_scale = 2
+  auto_sizing_base_gui_width = 960
+  auto_sizing_base_gui_height = 505
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -120
+  y = -165
+  width = 240
+  height = 142
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = ab3d2a7f-d5c5-4643-b250-e0a129984ee6-1792100555128
+  [loading_requirement_container_meta:ab3d2a7f-d5c5-4643-b250-e0a129984ee6-1792100555128] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  advanced_rotation_mode = false
+  advanced_vertical_tilt_mode = false
+  advanced_horizontal_tilt_mode = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  advanced_posx = -2147483648
+  advanced_posy = -2147483648
+  advanced_width = -2147483648
+  advanced_height = -2147483648
+  stretch_x = false
+  stretch_y = false
+  appearance_delay_seconds = 1.0
+  disappearance_delay_seconds = 1.0
+  fade_in_speed = 1.0
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  rotation_degrees = 0.0
+  advanced_rotation_degrees = 0.0
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_degrees = 0.0
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_degrees = 0.0
+  source = [source:local]/config/fancymenu/assets/drippy-logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+  rounding_radius_top_left = 0.0
+  rounding_radius_top_right = 0.0
+  rounding_radius_bottom_right = 0.0
+  rounding_radius_bottom_left = 0.0
+}

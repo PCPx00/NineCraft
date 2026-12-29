@@ -26,6 +26,36 @@
 	# Range: 3 ~ 32
 	sizeZ = 9
 
+		[reactor.structure.reactorcasing]
+			#Installed items required to operate at baseline.
+			# Default: 8
+			# Range: 1 ~ 256
+			minimum = 8
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 3.125
+			# Range: 0.001 ~ 100.0
+			growthPercent = 3.125
+
+		[reactor.structure.reactorfuelrod]
+			#Installed items required to operate at baseline.
+			# Default: 4
+			# Range: 1 ~ 256
+			minimum = 4
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 6.25
+			# Range: 0.001 ~ 100.0
+			growthPercent = 6.25
+
+		[reactor.structure.reactorcontrolrod]
+			#Installed items required to operate at baseline.
+			# Default: 1
+			# Range: 1 ~ 256
+			minimum = 1
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 25.0
+			# Range: 0.001 ~ 100.0
+			growthPercent = 25.0
+
 [turbine]
 	#模拟的感应线圈半径（影响发电效率）
 	# Default: 3
@@ -43,3 +73,95 @@
 	# Default: 9
 	# Range: 3 ~ 32
 	sizeZ = 9
+
+		[turbine.structure.turbinecasing]
+			#Installed items required to operate at baseline.
+			# Default: 8
+			# Range: 1 ~ 256
+			minimum = 8
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 3.125
+			# Range: 0.001 ~ 100.0
+			growthPercent = 3.125
+
+		[turbine.structure.turbinerotorshaft]
+			#Installed items required to operate at baseline.
+			# Default: 2
+			# Range: 1 ~ 256
+			minimum = 2
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 12.5
+			# Range: 0.001 ~ 100.0
+			growthPercent = 12.5
+
+		[turbine.structure.turbinerotorblade]
+			#Installed items required to operate at baseline.
+			# Default: 8
+			# Range: 1 ~ 256
+			minimum = 8
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 3.125
+			# Range: 0.001 ~ 100.0
+			growthPercent = 3.125
+
+		[turbine.structure.gold_block]
+			#Installed items required to operate at baseline.
+			# Default: 4
+			# Range: 1 ~ 256
+			minimum = 4
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 6.25
+			# Range: 0.001 ~ 100.0
+			growthPercent = 6.25
+
+[fluidizer]
+	#模拟的流化器内部尺寸 X（影响输出罐容量）
+	# Default: 9
+	# Range: 3 ~ 32
+	sizeX = 9
+	#模拟的流化器内部尺寸 Y
+	# Default: 9
+	# Range: 3 ~ 32
+	sizeY = 9
+	#模拟的流化器内部尺寸 Z
+	# Default: 9
+	# Range: 3 ~ 32
+	sizeZ = 9
+	#Baseline FE buffer capacity.
+	# Default: 50000
+	# Range: 1000 ~ 1000000
+	energyCapacity = 50000
+	#Baseline FE input per tick; scales with installed structure.
+	# Default: 1000
+	# Range: 1 ~ 1000000
+	energyTransfer = 1000
+
+		[fluidizer.structure.fluidizercasing]
+			#Installed items required to operate at baseline.
+			# Default: 8
+			# Range: 1 ~ 256
+			minimum = 8
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 3.125
+			# Range: 0.001 ~ 100.0
+			growthPercent = 3.125
+
+		[fluidizer.structure.fluidizersolidinjector]
+			#Installed items required to operate at baseline.
+			# Default: 2
+			# Range: 1 ~ 256
+			minimum = 2
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 12.5
+			# Range: 0.001 ~ 100.0
+			growthPercent = 12.5
+
+		[fluidizer.structure.fluidizerfluidinjector]
+			#Installed items required to operate at baseline.
+			# Default: 2
+			# Range: 1 ~ 256
+			minimum = 2
+			#Additional supported scale percent per item above minimum; weakest component limits scale. Maximum scale 1600%.
+			# Default: 12.5
+			# Range: 0.001 ~ 100.0
+			growthPercent = 12.5

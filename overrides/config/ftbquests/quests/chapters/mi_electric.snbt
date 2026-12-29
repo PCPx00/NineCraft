@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mi_electric"
-	group: "16FFBFD2EC76F717"
+	group: "19D37693AA763190"
 	icon: {
 		id: "modern_industrialization:electric_blast_furnace"
 	}
@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "255D85C78460F8D4"
 			image: "ninecraft:textures/quests/titles/mi_electric.png"
 			rotation: 0.0d
 			width: 9.75d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:modern_industrialization:electric_blast_furnace"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 25.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:modern_industrialization:lv_steam_turbine"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 22.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:modern_industrialization:electronic_circuit"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 9.0d
-			y: 53.5d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:modern_industrialization:cupronickel_coil"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 22.0d
-			y: 49.0d
-		}
-		{
 			height: 1.0d
+			id: "6C0BB2615EB0828E"
 			image: "ninecraft:textures/quests/tiers/mi_electric_0.png"
 			rotation: 0.0d
 			width: 9.0d
@@ -66,49 +28,117 @@
 		}
 		{
 			height: 1.0d
+			id: "5AE8F06F47E0CCF6"
 			image: "ninecraft:textures/quests/tiers/mi_electric_1.png"
 			rotation: 0.0d
 			width: 8.0d
 			x: 2.75d
-			y: 5.5d
+			y: 7.25d
 		}
 		{
 			height: 1.0d
+			id: "50C3C3BF4B1B2900"
 			image: "ninecraft:textures/quests/tiers/mi_electric_2.png"
 			rotation: 0.0d
 			width: 6.5d
 			x: 2.0d
-			y: 15.0d
+			y: 15.5d
 		}
 		{
 			height: 1.0d
+			id: "691EBA4D4CDBF60B"
 			image: "ninecraft:textures/quests/tiers/mi_electric_3.png"
 			rotation: 0.0d
 			width: 7.0d
 			x: 2.25d
-			y: 27.5d
+			y: 25.75d
 		}
 		{
 			height: 1.0d
+			id: "2A1F3B7341D456EE"
 			image: "ninecraft:textures/quests/tiers/mi_electric_4.png"
 			rotation: 0.0d
 			width: 9.0d
 			x: 3.25d
-			y: 34.5d
+			y: 32.0d
 		}
 		{
 			height: 1.0d
+			id: "6AAA133E79274662"
 			image: "ninecraft:textures/quests/tiers/mi_electric_5.png"
 			rotation: 0.0d
 			width: 12.5d
 			x: 5.0d
-			y: 45.0d
+			y: 44.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3E886B08C4EFF159"
+			image: "ninecraft:textures/quests/sigils/mi_electric.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 26.4044d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "136169DFE6F34667"
+			image: "ninecraft:textures/quests/sigils/mi_electric.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "370CE5588C2D3BE1"
+			image: "ninecraft:textures/quests/sigils/mi_electric.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 21.0d
+			y: 50.75d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "59E50CBF9FD6A257"
+			image: "ninecraft:textures/quests/sigils/mi_electric.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 6.8d
+			y: 12.9375d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "5F2663571694A677"
+			image: "ninecraft:textures/quests/sigils/mi_electric.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 9.2d
+			y: 38.8125d
 		}
 	]
-	order_index: 1
-	quest_links: [ ]
+	order_index: 14
+	quest_links: [{
+		id: "3025CB77CA7FB78F"
+		linked_quest: "03D94E95B8F7EEC7"
+		x: 21.0d
+		y: -2.0d
+	}]
 	quests: [
 		{
+			icon: {
+				id: "modern_industrialization:motor"
+			}
 			id: "1C2AF6CF3F65EF2C"
 			rewards: [
 				{
@@ -128,45 +158,39 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "19988D81E02C13D7"
-					item: {
-						count: 1
-						id: "modern_industrialization:motor"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 0.0d
-			y: 1.5d
+			tasks: [{
+				count: 4L
+				id: "19988D81E02C13D7"
+				item: { count: 1, id: "modern_industrialization:copper_wire" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["1C2AF6CF3F65EF2C"]
+			dependencies: ["1889CF8782A028A2"]
 			id: "46E41F79811DA65A"
-			rewards: [
-				{
-					id: "790F29813E3E3838"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1F154D00FC1DF1D3"
-					item: {
-						count: 1
-						id: "modern_industrialization:lv_steam_turbine"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 0.0d
+			rewards: [{
+				id: "790F29813E3E3838"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F154D00FC1DF1D3"
+				item: { count: 1, id: "modern_industrialization:lv_steam_turbine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.25d
 		}
 		{
-			dependencies: ["46E41F79811DA65A"]
+			dep_line_visibility: {
+				4F3B54170AE853C6: 0b
+			}
+			dependencies: [
+				"46E41F79811DA65A"
+				"4F3B54170AE853C6"
+			]
 			id: "11C084F309FC5277"
 			rewards: [
 				{
@@ -174,94 +198,73 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "79475DD46509269D"
-					item: {
-						count: 1
-						id: "modern_industrialization:lv_diesel_generator"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["46E41F79811DA65A"]
-			id: "3C5BAA0166BDA016"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "68EB14EC0B3A97A8"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "13B6DF12772A2F0B"
-					item: {
-						count: 1
-						id: "modern_industrialization:tin_cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 0.0d
-			y: 10.5d
-		}
-		{
-			dependencies: ["3C5BAA0166BDA016"]
-			id: "708959274E9CC38D"
-			rewards: [
-				{
-					id: "0DF7CEA9D89BB522"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "54F9756E00E62DB8"
-					item: {
-						count: 1
-						id: "modern_industrialization:copper_cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["708959274E9CC38D"]
-			id: "0D783E3B3D5CD85B"
-			rewards: [
-				{
-					id: "39A5FD00C0B11283"
+					id: "14C222FA50901CDD"
 					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "16435B957A436C20"
-					item: {
-						count: 1
-						id: "modern_industrialization:lv_mv_transformer"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 7.5d
+			tasks: [{
+				id: "79475DD46509269D"
+				item: { count: 1, id: "modern_industrialization:lv_diesel_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.25d
 		}
 		{
-			dependencies: ["3C5BAA0166BDA016"]
+			dependencies: ["10D06875668DAECA"]
+			id: "3C5BAA0166BDA016"
+			rewards: [{
+				id: "68EB14EC0B3A97A8"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "13B6DF12772A2F0B"
+				item: { count: 1, id: "modern_industrialization:tin_cable" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1889CF8782A028A2"]
+			id: "708959274E9CC38D"
+			rewards: [{
+				id: "0DF7CEA9D89BB522"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "54F9756E00E62DB8"
+				item: { count: 1, id: "modern_industrialization:copper_cable" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["708959274E9CC38D"]
+			id: "0D783E3B3D5CD85B"
+			rewards: [{
+				id: "39A5FD00C0B11283"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16435B957A436C20"
+				item: { count: 1, id: "modern_industrialization:lv_mv_transformer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["78D558DCB4040B7F"]
+			hide_dependency_lines: true
 			id: "1889CF8782A028A2"
 			rewards: [
 				{
@@ -274,49 +277,38 @@
 					id: "64FB59207B8EA784"
 					item: {
 						count: 1
-						id: "alltheores:steel_ingot"
+						id: "modern_industrialization:steel_ingot"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "66288A6002D77525"
-					item: {
-						count: 1
-						id: "modern_industrialization:basic_machine_hull"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 12.0d
+			tasks: [{
+				id: "66288A6002D77525"
+				item: { count: 1, id: "modern_industrialization:basic_machine_hull" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.25d
 		}
 		{
 			dependencies: ["479B9DDB8348F413"]
 			id: "78D558DCB4040B7F"
-			rewards: [
-				{
-					id: "1DDD88DCEF9F1349"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3070A0754C7C95EF"
-					item: {
-						count: 1
-						id: "modern_industrialization:analog_circuit"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 21.0d
+			rewards: [{
+				id: "1DDD88DCEF9F1349"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3070A0754C7C95EF"
+				item: { count: 1, id: "modern_industrialization:analog_circuit" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["78D558DCB4040B7F"]
+			hide_dependency_lines: true
 			id: "1AFE086E0EA937C4"
 			rewards: [
 				{
@@ -324,253 +316,190 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "162E818551A8C502"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_furnace"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 16.5d
-		}
-		{
-			dependencies: ["78D558DCB4040B7F"]
-			id: "10CA5A04FC37DDA9"
-			rewards: [
-				{
-					id: "1FD15B5981AFCD78"
+					id: "18853A1A308807F5"
 					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "4871073A7987E3ED"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_compressor"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 18.5d
-		}
-		{
-			dependencies: ["78D558DCB4040B7F"]
-			id: "11E335791C5C758A"
-			rewards: [
-				{
-					id: "17480DFBA6454AAD"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "46244DF090BBD039"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_mixer"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 20.0d
-		}
-		{
-			dependencies: ["78D558DCB4040B7F"]
-			id: "12C752F96635128B"
-			rewards: [
-				{
-					id: "1A43EE33E1602416"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "161EB9C37269598C"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_cutting_machine"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 22.0d
-		}
-		{
-			dependencies: ["78D558DCB4040B7F"]
-			id: "7BE0EA7CD669A774"
-			optional: true
-			rewards: [
-				{
-					id: "0081F25439E72B7C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5CA8D15B1FEAEC1A"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_packer"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
+			tasks: [{
+				id: "162E818551A8C502"
+				item: { count: 1, id: "modern_industrialization:electric_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
 			y: 23.5d
 		}
 		{
 			dependencies: ["78D558DCB4040B7F"]
-			id: "1851B10A7D03F74C"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1CCA94CD20F2A82D"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1345C61E5F6478D3"
-					item: {
-						count: 1
-						id: "modern_industrialization:electrolyzer"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 31.0d
+			id: "10CA5A04FC37DDA9"
+			rewards: [{
+				id: "1FD15B5981AFCD78"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4871073A7987E3ED"
+				item: { count: 1, id: "modern_industrialization:electric_compressor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 23.5d
 		}
 		{
 			dependencies: ["78D558DCB4040B7F"]
+			hide_dependency_lines: true
+			id: "11E335791C5C758A"
+			rewards: [{
+				id: "17480DFBA6454AAD"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46244DF090BBD039"
+				item: { count: 1, id: "modern_industrialization:electric_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["78D558DCB4040B7F"]
+			hide_dependency_lines: true
+			id: "12C752F96635128B"
+			rewards: [{
+				id: "1A43EE33E1602416"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "161EB9C37269598C"
+				item: { count: 1, id: "modern_industrialization:electric_cutting_machine" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["16ABFA702DF2853F"]
+			id: "7BE0EA7CD669A774"
+			optional: true
+			rewards: [{
+				id: "0081F25439E72B7C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CA8D15B1FEAEC1A"
+				item: { count: 1, id: "modern_industrialization:electric_packer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["17C0677D9A99B663"]
+			hide_dependency_lines: true
+			id: "1851B10A7D03F74C"
+			rewards: [{
+				id: "1CCA94CD20F2A82D"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1345C61E5F6478D3"
+				item: { count: 1, id: "modern_industrialization:electrolyzer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["17C0677D9A99B663"]
 			id: "1CBE51F0091983B5"
-			rewards: [
-				{
-					id: "18E56D3DC9DC52BC"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1FD0FCA53C4C4A84"
-					item: {
-						count: 1
-						id: "modern_industrialization:centrifuge"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 25.5d
+			rewards: [{
+				id: "18E56D3DC9DC52BC"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FD0FCA53C4C4A84"
+				item: { count: 1, id: "modern_industrialization:centrifuge" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 17.5d
 		}
 		{
 			dependencies: ["1851B10A7D03F74C"]
 			id: "1B8F291389906535"
-			rewards: [
-				{
-					id: "1105F2F61584A618"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1F24EB5FFFCA7A5D"
-					item: {
-						count: 1
-						id: "modern_industrialization:chemical_reactor"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 31.0d
+			rewards: [{
+				id: "1105F2F61584A618"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F24EB5FFFCA7A5D"
+				item: { count: 1, id: "modern_industrialization:chemical_reactor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 27.75d
 		}
 		{
-			dependencies: ["1B8F291389906535"]
+			dependencies: ["1C2AF6CF3F65EF2C"]
 			id: "10D06875668DAECA"
-			rewards: [
-				{
-					id: "100201866806A323"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18BE32CFD450ECF0"
-					item: {
-						count: 1
-						id: "modern_industrialization:rubber_sheet"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 5.0d
-			y: 29.0d
+			rewards: [{
+				id: "100201866806A323"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "18BE32CFD450ECF0"
+				item: { count: 1, id: "modern_industrialization:rubber_sheet" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["10D06875668DAECA"]
-			id: "36723BE0652CE395"
-			rewards: [
-				{
-					id: "2AABE5A33FF24AF7"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11C7138B19FEFC77"
-					item: {
-						count: 1
-						id: "modern_industrialization:electronic_circuit"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 30.0d
-		}
-		{
-			dependencies: ["1F940D1F15CA8F8A", "149576F83A508E8A"]
-			id: "1BBB597EA7016482"
+			dependencies: ["1889CF8782A028A2"]
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "25C0F5E73F4DB002"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6F493F64752EE460"
-					item: {
-						count: 1
-						id: "modern_industrialization:advanced_machine_hull"
-					}
-					type: "item"
-				}
-			]
+			id: "36723BE0652CE395"
+			rewards: [{
+				id: "2AABE5A33FF24AF7"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11C7138B19FEFC77"
+				item: { count: 1, id: "modern_industrialization:electronic_circuit" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 38.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1F940D1F15CA8F8A"
+				"149576F83A508E8A"
+			]
+			hide_dependency_lines: true
+			id: "1BBB597EA7016482"
+			rewards: [{
+				id: "25C0F5E73F4DB002"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F493F64752EE460"
+				item: { count: 1, id: "modern_industrialization:advanced_machine_hull" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 36.0d
 		}
 		{
 			dependencies: ["1BBB597EA7016482"]
@@ -591,89 +520,63 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "614567326BBAF461"
-					item: {
-						count: 1
-						id: "modern_industrialization:cupronickel_coil"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 36.0d
+			tasks: [{
+				id: "614567326BBAF461"
+				item: { count: 1, id: "modern_industrialization:cupronickel_coil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 38.0d
 		}
 		{
 			dependencies: ["1DA0BBD7E9501177"]
 			id: "151F3F18F0D37071"
-			rewards: [
-				{
-					id: "16EEC8C0AE322464"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "16EEC8C0AE322464"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1C7B83E44FFC4D62"
-					item: {
-						count: 1
-						id: "modern_industrialization:electric_blast_furnace"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1C7B83E44FFC4D62"
+				item: { count: 1, id: "modern_industrialization:electric_blast_furnace" }
+				type: "item"
+			}]
 			x: 2.5d
-			y: 48.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["12AAA3B3AF633CF7"]
 			id: "0FA5E5F32FB35626"
-			rewards: [
-				{
-					id: "1F15FA9127070540"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BF018138A342A9B"
-					item: {
-						count: 1
-						id: "modern_industrialization:vacuum_freezer"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 49.0d
+			rewards: [{
+				id: "1F15FA9127070540"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BF018138A342A9B"
+				item: { count: 1, id: "modern_industrialization:vacuum_freezer" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["0FA5E5F32FB35626"]
 			id: "14852EBD8842BA45"
-			rewards: [
-				{
-					id: "1A37BE42E233ABD4"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "353458C2F855333C"
-					item: {
-						count: 1
-						id: "modern_industrialization:stainless_steel_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 48.5d
+			rewards: [{
+				id: "1A37BE42E233ABD4"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "353458C2F855333C"
+				item: { count: 1, id: "modern_industrialization:stainless_steel_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["1A1C1016FA242ECC"]
@@ -684,42 +587,35 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "3265C934C1C850B9"
-					item: {
-						count: 1
-						id: "modern_industrialization:kanthal_coil"
-					}
-					type: "item"
+					id: "12C2F7F1E7B5D265"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 15.0d
-			y: 48.0d
+			tasks: [{
+				id: "3265C934C1C850B9"
+				item: { count: 1, id: "modern_industrialization:kanthal_coil" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["1BBB597EA7016482"]
 			id: "111DB378D58DD9C2"
-			rewards: [
-				{
-					id: "1BE60817C51D64F7"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1131E6B4E94C3471"
-					item: {
-						count: 1
-						id: "modern_industrialization:oil_drilling_rig"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 38.0d
+			rewards: [{
+				id: "1BE60817C51D64F7"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1131E6B4E94C3471"
+				item: { count: 1, id: "modern_industrialization:oil_drilling_rig" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 40.0d
 		}
 		{
 			dependencies: ["111DB378D58DD9C2"]
@@ -730,22 +626,30 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "42F2BE0C27ED4BFC"
-					item: {
-						count: 1
-						id: "modern_industrialization:distillation_tower"
-					}
-					type: "item"
+					id: "131B21D69964E779"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 5.0d
-			y: 36.0d
+			tasks: [{
+				id: "42F2BE0C27ED4BFC"
+				item: { count: 1, id: "modern_industrialization:distillation_tower" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 40.0d
 		}
 		{
-			dependencies: ["36723BE0652CE395"]
+			dep_line_visibility: {
+				16ABFA702DF2853F: 0b
+				1B3B53E3F2944AB8: 0b
+			}
+			dependencies: [
+				"16ABFA702DF2853F"
+				"36723BE0652CE395"
+				"1B3B53E3F2944AB8"
+			]
 			id: "1F940D1F15CA8F8A"
 			rewards: [
 				{
@@ -753,354 +657,273 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "6B5F9AEE98E1A822"
-					item: {
-						count: 1
-						id: "modern_industrialization:assembler"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 30.0d
-		}
-		{
-			dependencies: ["368AB6E32F351F6D"]
-			id: "16ABFA702DF2853F"
-			rewards: [
-				{
-					id: "13967668180338FF"
-					table_id: 1597714221544942633L
+					id: "1AA8ACA2FC59258A"
+					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "10CB8A105099A4BB"
-					item: {
-						count: 1
-						id: "modern_industrialization:robot_arm"
-					}
-					type: "item"
-				}
+			tasks: [{
+				id: "6B5F9AEE98E1A822"
+				item: { count: 1, id: "modern_industrialization:assembler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"78D558DCB4040B7F"
+				"05B9FE525236FAA9"
 			]
-			x: 5.0d
-			y: 39.5d
+			hide_dependency_lines: true
+			id: "16ABFA702DF2853F"
+			rewards: [{
+				id: "13967668180338FF"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10CB8A105099A4BB"
+				item: { count: 1, id: "modern_industrialization:robot_arm" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["151F3F18F0D37071"]
 			id: "18E4640518E92BA7"
 			optional: true
-			rewards: [
-				{
-					id: "7DABA5F68A85319C"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "44698D81E7937610"
-					item: {
-						count: 1
-						id: "modern_industrialization:basic_upgrade"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 46.5d
+			rewards: [{
+				id: "7DABA5F68A85319C"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "44698D81E7937610"
+				item: { count: 1, id: "modern_industrialization:basic_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 46.25d
 		}
 		{
-			dependencies: ["5587C96A3F55758A", "16ABFA702DF2853F", "408D2A87B296B52A"]
-			id: "1BF5366738257229"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "15721BA421F1C7D0"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
+			dependencies: [
+				"5587C96A3F55758A"
+				"16ABFA702DF2853F"
+				"408D2A87B296B52A"
 			]
+			hide_dependency_lines: true
+			id: "1BF5366738257229"
+			rewards: [{
+				id: "15721BA421F1C7D0"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1DF44E61C12929F1"
-					item: {
-						count: 1
-						id: "modern_industrialization:electronic_circuit"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 18.0d
-			y: 25.0d
+			tasks: [{
+				count: 4L
+				id: "1DF44E61C12929F1"
+				item: { count: 1, id: "modern_industrialization:electronic_circuit" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 48.75d
 		}
 		{
 			dependencies: ["13DD9A7B3E8E6FF5"]
 			id: "12ACDEB0C9535D16"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1A9897D5CB5A22B5"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "146BD93ECCDD4058"
-					item: {
-						count: 1
-						id: "modern_industrialization:resistor"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 0.0d
-			y: 21.0d
+			rewards: [{
+				id: "1A9897D5CB5A22B5"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "146BD93ECCDD4058"
+				item: { count: 1, id: "modern_industrialization:resistor" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["12ACDEB0C9535D16"]
 			id: "479B9DDB8348F413"
-			rewards: [
-				{
-					id: "18A363E51E4D311C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18E9F1DE6B21BE06"
-					item: {
-						count: 1
-						id: "modern_industrialization:capacitor"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 21.0d
+			rewards: [{
+				id: "18A363E51E4D311C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "18E9F1DE6B21BE06"
+				item: { count: 1, id: "modern_industrialization:capacitor" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["1889CF8782A028A2"]
+			dependencies: ["3C5BAA0166BDA016"]
 			id: "13DD9A7B3E8E6FF5"
-			rewards: [
-				{
-					id: "12BA22EC121846CC"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4FAB81EBA6DA512C"
-					item: {
-						count: 1
-						id: "modern_industrialization:analog_circuit_board"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 11.0d
+			rewards: [{
+				id: "12BA22EC121846CC"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FAB81EBA6DA512C"
+				item: { count: 1, id: "modern_industrialization:analog_circuit_board" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["05B9FE525236FAA9"]
 			id: "4F3B54170AE853C6"
-			rewards: [
-				{
-					id: "5EBA3134BAD54EAE"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BA06B706765568E"
-					item: {
-						count: 1
-						id: "modern_industrialization:pump"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 1.5d
+			rewards: [{
+				id: "5EBA3134BAD54EAE"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BA06B706765568E"
+				item: { count: 1, id: "modern_industrialization:pump" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["1C2AF6CF3F65EF2C"]
+			dependencies: ["3C5BAA0166BDA016"]
 			id: "05B9FE525236FAA9"
-			rewards: [
-				{
-					id: "1E8F650D6BB533AC"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7BE360EA92B10E6A"
-					item: {
-						count: 1
-						id: "modern_industrialization:piston"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 2.5d
-			y: 2.5d
+			rewards: [{
+				id: "1E8F650D6BB533AC"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "7BE360EA92B10E6A"
+				item: { count: 1, id: "modern_industrialization:piston" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["05B9FE525236FAA9"]
 			id: "1B3B53E3F2944AB8"
-			rewards: [
-				{
-					id: "11FD7C57F8598DD0"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "768100AFA4E9EDD9"
-					item: {
-						count: 1
-						id: "modern_industrialization:conveyor"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
+			rewards: [{
+				id: "11FD7C57F8598DD0"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "768100AFA4E9EDD9"
+				item: { count: 1, id: "modern_industrialization:conveyor" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 3.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1B8F291389906535"]
 			id: "16EEA527483FF8AC"
-			rewards: [
-				{
-					id: "11870DF74ADF7A56"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1F0DE71EB136C328"
-					item: {
-						count: 1
-						id: "modern_industrialization:hydrochloric_acid_bucket"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 31.0d
+			rewards: [{
+				id: "11870DF74ADF7A56"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F0DE71EB136C328"
+				item: { count: 1, id: "modern_industrialization:hydrochloric_acid_bucket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 29.75d
 		}
 		{
 			dependencies: ["1B8F291389906535"]
 			id: "76D5F2DAC27BABF3"
-			rewards: [
-				{
-					id: "141EAC10178E452F"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "108F6141E04FAEEB"
-					item: {
-						count: 1
-						id: "modern_industrialization:sulfuric_acid_bucket"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 32.5d
+			rewards: [{
+				id: "141EAC10178E452F"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "108F6141E04FAEEB"
+				item: { count: 1, id: "modern_industrialization:sulfuric_acid_bucket" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 27.75d
 		}
 		{
 			dependencies: ["111DB378D58DD9C2"]
 			id: "13F802D2F762AE99"
-			rewards: [
-				{
-					id: "11574E6A7DFA3DE0"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-			]
-			tasks: [
-				{
-					id: "1340B8622485663F"
-					item: {
-						count: 1
-						id: "modern_industrialization:crude_oil_bucket"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 38.0d
+			rewards: [{
+				id: "11574E6A7DFA3DE0"
+				type: "xp_levels"
+				xp_levels: 7
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1340B8622485663F"
+				item: { count: 1, id: "modern_industrialization:crude_oil_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 42.0d
 		}
 		{
 			dependencies: ["0D783E3B3D5CD85B"]
 			id: "61F411C87933D8B4"
-			rewards: [
-				{
-					id: "51F134999005DD3A"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "57F90F48EA9B227B"
-					item: {
-						count: 1
-						id: "modern_industrialization:mv_lv_transformer"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 7.0d
+			rewards: [{
+				id: "51F134999005DD3A"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57F90F48EA9B227B"
+				item: { count: 1, id: "modern_industrialization:mv_lv_transformer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 11.25d
 		}
 		{
-			dependencies: ["0D783E3B3D5CD85B"]
+			dep_line_visibility: {
+				0D783E3B3D5CD85B: 0b
+			}
+			dependencies: [
+				"0D783E3B3D5CD85B"
+				"1BBB597EA7016482"
+			]
 			id: "146EE384706C09C9"
-			rewards: [
-				{
-					id: "18580A1EF56D484B"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11A23C4816621556"
-					item: {
-						count: 1
-						id: "modern_industrialization:mv_energy_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 8.5d
+			rewards: [{
+				id: "18580A1EF56D484B"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11A23C4816621556"
+				item: { count: 1, id: "modern_industrialization:mv_energy_input_hatch" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 36.0d
 		}
 		{
-			dependencies: ["146EE384706C09C9"]
+			dependencies: [
+				"146EE384706C09C9"
+				"54BF34F3FE07B46C"
+			]
 			id: "1BF6D106EA14F64B"
 			rewards: [
 				{
@@ -1108,327 +931,237 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "05363B9F9A41F84F"
-					item: {
-						count: 1
-						id: "modern_industrialization:hv_energy_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 8.5d
-		}
-		{
-			dependencies: ["708959274E9CC38D"]
-			id: "0F6FF963A0EC05AB"
-			rewards: [
-				{
-					id: "197DBC9C29707962"
+					id: "515D6E081384CF4D"
 					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "18EF92BBE9453D3F"
-					item: {
-						count: 1
-						id: "modern_industrialization:cupronickel_cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 5.0d
-			y: 9.5d
+			tasks: [{
+				id: "05363B9F9A41F84F"
+				item: { count: 1, id: "modern_industrialization:hv_energy_input_hatch" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["708959274E9CC38D"]
+			id: "0F6FF963A0EC05AB"
+			rewards: [{
+				id: "197DBC9C29707962"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "18EF92BBE9453D3F"
+				item: { count: 1, id: "modern_industrialization:cupronickel_cable" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["0F6FF963A0EC05AB"]
 			id: "18F85CA75C662505"
 			optional: true
-			rewards: [
-				{
-					id: "6D210F294ABC91FA"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18E706D19BFE3D2A"
-					item: {
-						count: 1
-						id: "modern_industrialization:silver_cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 7.5d
-			y: 10.5d
+			rewards: [{
+				id: "6D210F294ABC91FA"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "18E706D19BFE3D2A"
+				item: { count: 1, id: "modern_industrialization:silver_cable" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["1889CF8782A028A2"]
 			id: "149576F83A508E8A"
-			rewards: [
-				{
-					id: "14B8C9CC701F9DA4"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7117FE3205A6A7DF"
-					item: {
-						count: 1
-						id: "modern_industrialization:steel_item_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 13.0d
+			rewards: [{
+				id: "14B8C9CC701F9DA4"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7117FE3205A6A7DF"
+				item: { count: 1, id: "modern_industrialization:steel_item_input_hatch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["1BBB597EA7016482"]
+			hide_dependency_lines: true
 			id: "1173A8C24EFB4068"
-			rewards: [
-				{
-					id: "0A2BD8A361372B69"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0B324911AF1835C1"
-					item: {
-						count: 1
-						id: "modern_industrialization:advanced_item_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 39.5d
+			rewards: [{
+				id: "0A2BD8A361372B69"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B324911AF1835C1"
+				item: { count: 1, id: "modern_industrialization:advanced_item_input_hatch" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 38.0d
 		}
 		{
 			dependencies: ["0AB1A5E8837D681B"]
-			id: "1DA0BBD7E9501177"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1A52C03492A5F4F5"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "57E591AB53B14353"
-					item: {
-						count: 1
-						id: "modern_industrialization:heatproof_machine_casing"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
+			id: "1DA0BBD7E9501177"
+			rewards: [{
+				id: "1A52C03492A5F4F5"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "57E591AB53B14353"
+				item: { count: 1, id: "modern_industrialization:heatproof_machine_casing" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 48.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["151F3F18F0D37071"]
 			id: "12AAA3B3AF633CF7"
-			rewards: [
-				{
-					id: "7D166591AA27FDED"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11E71FBA631D71AD"
-					item: {
-						count: 1
-						id: "modern_industrialization:frostproof_machine_casing"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
+			rewards: [{
+				id: "7D166591AA27FDED"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "11E71FBA631D71AD"
+				item: { count: 1, id: "modern_industrialization:frostproof_machine_casing" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 48.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["151F3F18F0D37071"]
 			id: "177FF2D135DD6329"
-			rewards: [
-				{
-					id: "18512E3102B2AD5A"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1120EB3FED1EB7FF"
-					item: {
-						count: 1
-						id: "modern_industrialization:stainless_steel_hot_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 50.0d
+			rewards: [{
+				id: "18512E3102B2AD5A"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1120EB3FED1EB7FF"
+				item: { count: 1, id: "modern_industrialization:stainless_steel_hot_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 51.25d
 		}
 		{
 			dependencies: ["14852EBD8842BA45"]
 			id: "1A1C1016FA242ECC"
-			rewards: [
-				{
-					id: "1B0679CBF4BE512C"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "161DD75149D4A763"
-					item: {
-						count: 1
-						id: "modern_industrialization:kanthal_ingot"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 12.5d
-			y: 47.5d
+			rewards: [{
+				id: "1B0679CBF4BE512C"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "161DD75149D4A763"
+				item: { count: 1, id: "modern_industrialization:kanthal_ingot" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 48.75d
 		}
 		{
 			dependencies: ["14852EBD8842BA45"]
 			id: "3A9E2F25FDC978B1"
-			rewards: [
-				{
-					id: "1243315514FA6BAF"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "62A3E33BF6A8C6C2"
-					item: {
-						count: 1
-						id: "modern_industrialization:clean_stainless_steel_machine_casing"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 12.5d
-			y: 49.5d
+			rewards: [{
+				id: "1243315514FA6BAF"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "62A3E33BF6A8C6C2"
+				item: { count: 1, id: "modern_industrialization:clean_stainless_steel_machine_casing" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 50.75d
 		}
 		{
 			dependencies: ["1BBB597EA7016482"]
 			id: "368AB6E32F351F6D"
-			rewards: [
-				{
-					id: "610A1E52671E466C"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "104BF3651F90F11A"
-					item: {
-						count: 1
-						id: "modern_industrialization:advanced_motor"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 2.5d
-			y: 41.5d
+			rewards: [{
+				id: "610A1E52671E466C"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "104BF3651F90F11A"
+				item: { count: 1, id: "modern_industrialization:advanced_motor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 34.0d
 		}
 		{
 			dependencies: ["368AB6E32F351F6D"]
 			id: "511E02B9E31A1BD8"
-			rewards: [
-				{
-					id: "4FEC3F03F3E9F979"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4A9A9FBF7E9ADD73"
-					item: {
-						count: 1
-						id: "modern_industrialization:advanced_pump"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 41.5d
+			rewards: [{
+				id: "4FEC3F03F3E9F979"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A9A9FBF7E9ADD73"
+				item: { count: 1, id: "modern_industrialization:advanced_pump" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 34.0d
 		}
 		{
-			dependencies: ["368AB6E32F351F6D"]
+			dependencies: ["36723BE0652CE395"]
 			id: "17C0677D9A99B663"
-			rewards: [
-				{
-					id: "5D59CF2B4E899128"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BD884455D02988D"
-					item: {
-						count: 1
-						id: "modern_industrialization:large_motor"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 43.0d
+			rewards: [{
+				id: "5D59CF2B4E899128"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BD884455D02988D"
+				item: { count: 1, id: "modern_industrialization:large_motor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.5d
 		}
 		{
 			dependencies: ["18E4640518E92BA7"]
 			id: "578A2B06CA1EC886"
-			rewards: [
-				{
-					id: "112467D700FF8120"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4CA6AE9A4B583DF6"
-					item: {
-						count: 1
-						id: "modern_industrialization:steel_upgrade"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 47.0d
+			rewards: [{
+				id: "112467D700FF8120"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4CA6AE9A4B583DF6"
+				item: { count: 1, id: "modern_industrialization:steel_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 46.25d
 		}
 		{
 			icon: {
@@ -1440,12 +1173,10 @@
 			id: "156B4C21198396F8"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "0B263441F9AC62F4"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "0B263441F9AC62F4"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

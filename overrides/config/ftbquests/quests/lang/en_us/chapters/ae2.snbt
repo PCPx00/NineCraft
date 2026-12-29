@@ -2,79 +2,82 @@
 	quest.04969923B53980AA.quest_desc: [
 		"Charged certus, redstone and quartz dropped in water."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Fluix Crystal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Fluix Crystal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.04969923B53980AA.title: "Fluix Crystal"
+	quest.04969923B53980AA.title: "§2Fluix Crystal"
 	quest.0A7151068ECFEBB1.quest_desc: [
 		"Queue huge crafting jobs."
 		""
-		"§e§lHow to complete:§r Craft or make 64k Crafting Storage and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 64k Crafting Storage. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0A7151068ECFEBB1.title: "64k Crafting Storage"
+	quest.0A7151068ECFEBB1.title: "§264k Crafting Storage"
 	quest.0E76435DAF878D0C.quest_desc: [
-		"The center of a real network. Channels start here."
+		"Channels start here."
 		""
-		"§e§lHow to complete:§r Craft or make ME Controller and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r every AE2 network starts at the controller."
+		""
+		"§e§lHow to complete:§r Craft ME Controller. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0E76435DAF878D0C.title: "ME Controller"
+	quest.0E76435DAF878D0C.quest_subtitle: "The center of a real network."
+	quest.0E76435DAF878D0C.title: "§2ME Controller"
 	quest.105B9567FF39D409.quest_desc: [
 		"Every wireless terminal in one item."
 		""
-		"§e§lHow to complete:§r Craft or make Wireless Universal Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Wireless Universal Terminal. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.105B9567FF39D409.title: "Universal Terminal"
+	quest.105B9567FF39D409.title: "§2Universal Terminal"
 	quest.111E9BE9AB6DC6BB.quest_desc: [
 		"Set filters and upgrades on cells."
 		""
-		"§e§lHow to complete:§r Craft or make Cell Workbench and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Cell Workbench. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.111E9BE9AB6DC6BB.title: "Cell Workbench"
+	quest.111E9BE9AB6DC6BB.title: "§2Cell Workbench"
 	quest.12766819DBE6785F.quest_desc: [
 		"Carries 32 channels."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Fluix ME Dense Covered Cable and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Fluix ME Dense Covered Cable. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12766819DBE6785F.title: "Dense Cable"
+	quest.12766819DBE6785F.title: "§2Dense Cable"
 	quest.12DCFDB9AB62B329.quest_desc: [
 		"Holds storage cells."
 		""
-		"§e§lHow to complete:§r Craft or make ME Drive and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Drive. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12DCFDB9AB62B329.title: "ME Drive"
+	quest.12DCFDB9AB62B329.title: "§2ME Drive"
 	quest.137333A41FB9A1BE.quest_desc: [
 		"Pulls items into the network."
 		""
-		"§e§lHow to complete:§r Craft or make ME Import Bus and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Import Bus. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.137333A41FB9A1BE.title: "Import Bus"
+	quest.137333A41FB9A1BE.title: "§2Import Bus"
 	quest.1397C127C525CE4E.quest_desc: [
 		"Copy settings between devices."
 		""
-		"§e§lHow to complete:§r Craft or make Memory Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Memory Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1397C127C525CE4E.title: "Memory Card"
+	quest.1397C127C525CE4E.title: "§2Memory Card"
 	quest.13A5180ED0939292.quest_desc: [
 		"Speed up your crafting CPU."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Crafting Co-Processing Unit and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Crafting Co-Processing Unit. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.13A5180ED0939292.title: "Co-Processors"
+	quest.13A5180ED0939292.title: "§2Co-Processors"
 	quest.14FB7E365B50CD62.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Wireless Crafting Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wireless Crafting Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14FB7E365B50CD62.title: "Wireless Crafting Terminal"
+	quest.14FB7E365B50CD62.title: "§2Wireless Crafting Terminal"
 	quest.155EC9C11DDDF306.quest_desc: [
 		"Watch your CPU work."
 		""
-		"§e§lHow to complete:§r Craft or make Crafting Monitor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Crafting Monitor. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.155EC9C11DDDF306.title: "Crafting Monitor"
+	quest.155EC9C11DDDF306.title: "§2Crafting Monitor"
 	quest.15645775DA8DD198.quest_desc: [
 		"Craft straight from storage."
 		""
-		"§e§lHow to complete:§r Craft or make ME Crafting Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Crafting Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15645775DA8DD198.title: "Crafting Terminal"
+	quest.15645775DA8DD198.title: "§2Crafting Terminal"
 	quest.163E7BF6D65FB016.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -87,331 +90,339 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.163E7BF6D65FB016.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.163E7BF6D65FB016.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.163E7BF6D65FB016.title: "§2Nine Craft§r - Quest Book Notice"
 	quest.16726200700D6ECB.quest_desc: [
 		"Link networks across dimensions."
 		""
-		"§e§lHow to complete:§r Craft or make ME Quantum Ring and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft ME Quantum Ring. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.16726200700D6ECB.title: "Quantum Bridge"
+	quest.16726200700D6ECB.title: "§2Quantum Bridge"
 	quest.16B58045373D541D.quest_desc: [
 		"Turns junk items into singularities."
 		""
-		"§e§lHow to complete:§r Craft or make Matter Condenser and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Matter Condenser. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.16B58045373D541D.title: "Matter Condenser"
+	quest.16B58045373D541D.title: "§2Matter Condenser"
 	quest.16D3639C14F6C9AB.quest_desc: [
 		"A full controller setup, a big CPU, top-tier cells and wireless crafting."
 		""
-		"§e§lHow to complete:§r Craft or make ME Controller, 64k Crafting Storage, 256k ME Item Storage Cell and Wireless Crafting Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a full AE2 setup lets you craft and access items from anywhere."
+		""
+		"§e§lHow to complete:§r Craft ME Controller, 64k Crafting Storage, 256k ME Item Storage Cell and Wireless Crafting Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.16D3639C14F6C9AB.title: "ME Master"
+	quest.16D3639C14F6C9AB.title: "§2ME Master"
 	quest.171A6F5477D5FEBD.quest_desc: [
 		"Pick up whole areas and store them in a cell."
 		""
-		"§e§lHow to complete:§r Craft or make Spatial IO Port and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Spatial IO Port. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.171A6F5477D5FEBD.title: "Spatial IO"
+	quest.171A6F5477D5FEBD.title: "§2Spatial IO"
 	quest.17661B183611F298.quest_desc: [
 		"Send channels, items, fluids or power across your base."
 		""
-		"§e§lHow to complete:§r Craft or make ME P2P Tunnel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft ME P2P Tunnel. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.17661B183611F298.title: "P2P Tunnels"
+	quest.17661B183611F298.title: "§2P2P Tunnels"
 	quest.18FB660089BCD1A5.quest_desc: [
 		"Stores power for the network."
 		""
-		"§e§lHow to complete:§r Craft or make Energy Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Energy Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.18FB660089BCD1A5.title: "Energy Cell"
+	quest.18FB660089BCD1A5.title: "§2Energy Cell"
 	quest.199E4DBFD9D82733.quest_desc: [
 		"Speeds up quartz buds next to it."
 		""
-		"§e§lHow to complete:§r Craft or make Growth Accelerator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Growth Accelerator. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.199E4DBFD9D82733.title: "Growth Accelerator"
+	quest.199E4DBFD9D82733.title: "§2Growth Accelerator"
 	quest.19D00E462BB9B6AD.quest_desc: [
 		"Places or drops items from the network into the world."
 		""
-		"§e§lHow to complete:§r Craft or make ME Formation Plane and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft ME Formation Plane. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.19D00E462BB9B6AD.title: "Formation Plane"
+	quest.19D00E462BB9B6AD.title: "§2Formation Plane"
 	quest.1A857B253402708E.quest_desc: [
-		"A Crafting CPU is a multiblock of Crafting Storage blocks (and optional Co-Processing Units). Bigger storage lets you queue bigger crafts. Build it touching your network."
+		"Bigger storage lets you queue bigger crafts. Build it touching your network."
 		""
-		"§e§lHow to complete:§r Craft or make 1k Crafting Storage and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 1k Crafting Storage. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A857B253402708E.title: "Crafting CPU"
+	quest.1A857B253402708E.quest_subtitle: "A Crafting CPU is a multiblock of Crafting Storage blocks (and optional Co-Processing Units)."
+	quest.1A857B253402708E.title: "§2Crafting CPU"
 	quest.1AB9EAB6CB9AA075.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Logic Processor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Logic Processor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1AB9EAB6CB9AA075.title: "Logic Processor"
+	quest.1AB9EAB6CB9AA075.title: "§2Logic Processor"
 	quest.1B81A017B730ACF7.quest_desc: [
 		"Pushes items out."
 		""
-		"§e§lHow to complete:§r Craft or make ME Export Bus and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Export Bus. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1B81A017B730ACF7.title: "Export Bus"
+	quest.1B81A017B730ACF7.title: "§2Export Bus"
 	quest.1BC14FC2E6D3EA0D.quest_desc: [
 		"The core of a quantum bridge."
 		""
-		"§e§lHow to complete:§r Craft or make ME Quantum Link Chamber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft ME Quantum Link Chamber. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1BC14FC2E6D3EA0D.title: "Quantum Link"
+	quest.1BC14FC2E6D3EA0D.title: "§2Quantum Link"
 	quest.1C1FF086C31C7018.quest_desc: [
 		"More filter slots."
 		""
-		"§e§lHow to complete:§r Craft or make Capacity Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Capacity Card. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1C1FF086C31C7018.title: "Capacity Card"
+	quest.1C1FF086C31C7018.title: "§2Capacity Card"
 	quest.1CB34F0E32705186.quest_desc: [
 		"Now we're talking."
 		""
-		"§e§lHow to complete:§r Craft or make 64k ME Item Storage Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 64k ME Item Storage Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1CB34F0E32705186.title: "64k Storage Cell"
+	quest.1CB34F0E32705186.title: "§264k Storage Cell"
 	quest.1D168A2B8C2641C3.quest_desc: [
 		"Use terminals away from the network."
 		""
-		"§e§lHow to complete:§r Craft or make ME Wireless Access Point and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Wireless Access Point. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D168A2B8C2641C3.title: "Wireless Access Point"
+	quest.1D168A2B8C2641C3.title: "§2Wireless Access Point"
 	quest.1D68696201E8A3EE.quest_desc: [
 		"Emits redstone when an item count is above or below a number."
 		""
-		"§e§lHow to complete:§r Craft or make ME Level Emitter and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Level Emitter. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D68696201E8A3EE.title: "Level Emitter"
+	quest.1D68696201E8A3EE.title: "§2Level Emitter"
 	quest.1DE3F4859F76F517.quest_desc: [
 		"Let the network see into a chest or drawer wall."
 		""
-		"§e§lHow to complete:§r Craft or make ME Storage Bus and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Storage Bus. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DE3F4859F76F517.title: "Storage Bus"
+	quest.1DE3F4859F76F517.title: "§2Storage Bus"
 	quest.1E12AFC32D010EE4.quest_desc: [
 		"Store energy in your ME network like items."
 		""
-		"§e§lHow to complete:§r Craft or make Charged Redstone Crystal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Charged Redstone Crystal. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1E12AFC32D010EE4.title: "Applied Flux"
+	quest.1E12AFC32D010EE4.title: "§2Applied Flux"
 	quest.1E88B22DC556CDC0.quest_desc: [
 		"Transfers power without channels."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Quartz Fiber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Quartz Fiber. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1E88B22DC556CDC0.title: "Quartz Fiber"
+	quest.1E88B22DC556CDC0.title: "§2Quartz Fiber"
 	quest.1EA5589EA91E951F.quest_desc: [
 		"Your first storage cell."
 		""
-		"§e§lHow to complete:§r Craft or make 1k ME Item Storage Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 1k ME Item Storage Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EA5589EA91E951F.title: "1k Storage Cell"
+	quest.1EA5589EA91E951F.title: "§21k Storage Cell"
 	quest.1EB926360EDFD775.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Engineering Processor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Engineering Processor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EB926360EDFD775.title: "Engineering Processor"
+	quest.1EB926360EDFD775.title: "§2Engineering Processor"
 	quest.1F11A984246BA50A.quest_desc: [
 		"A two-way doorway for machines."
 		""
-		"§e§lHow to complete:§r Craft or make ME Interface and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Interface. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1F11A984246BA50A.title: "Interface"
+	quest.1F11A984246BA50A.title: "§2Interface"
 	quest.1F1FC684B1ECD7DA.quest_desc: [
 		"Charge certus in a charger."
 		""
-		"§e§lHow to complete:§r Craft or make Charged Certus Quartz Crystal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Charged Certus Quartz Crystal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1F1FC684B1ECD7DA.title: "Charged Certus"
+	quest.1F1FC684B1ECD7DA.title: "§2Charged Certus"
 	quest.1F6C3847B38F5EBD.quest_desc: [
 		"Edit all your patterns from one place."
 		""
-		"§e§lHow to complete:§r Craft or make ME Pattern Access Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Pattern Access Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1F6C3847B38F5EBD.title: "Pattern Access Terminal"
+	quest.1F6C3847B38F5EBD.title: "§2Pattern Access Terminal"
 	quest.20C7912F9093EDB3.quest_desc: [
 		"§eChannels:§r every device (terminal, bus, interface) needs one channel. A normal cable carries 8 channels, a dense cable carries 32. Without a controller, a network gets 8 channels total."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Fluix ME Glass Cable and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Fluix ME Glass Cable. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.20C7912F9093EDB3.title: "Fluix Cable"
+	quest.20C7912F9093EDB3.title: "§2Fluix Cable"
 	quest.223BB077BAB52743.quest_desc: [
-		"Certus quartz grows from Budding Certus blocks found in meteorites. Place the budding block, wait for clusters to grow on its sides and break them when they're fully grown."
+		"Place the budding block, wait for clusters to grow on its sides and break them when they're fully grown."
 		""
 		"§eTip:§r a Growth Accelerator next to the budding block speeds this up a lot."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Certus Quartz Crystal and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Certus Quartz Crystal."
 	]
-	quest.223BB077BAB52743.title: "Certus Quartz"
+	quest.223BB077BAB52743.quest_subtitle: "Certus quartz grows from Budding Certus blocks found in meteorites."
+	quest.223BB077BAB52743.title: "§2Certus Quartz"
 	quest.2AEF6BAC8E159321.quest_desc: [
 		"Write patterns here."
 		""
-		"§e§lHow to complete:§r Craft or make ME Pattern Encoding Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Pattern Encoding Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2AEF6BAC8E159321.title: "Pattern Encoding Terminal"
+	quest.2AEF6BAC8E159321.title: "§2Pattern Encoding Terminal"
 	quest.2B7C634A96BD1982.quest_desc: [
-		"Budding quartz that never decays. Found in meteorites, and the key to endless certus."
+		"Found in meteorites, and the key to endless certus."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Flawless Budding Certus Quartz and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Flawless Budding Certus Quartz."
 	]
-	quest.2B7C634A96BD1982.title: "Flawless Budding Quartz"
+	quest.2B7C634A96BD1982.quest_subtitle: "Budding quartz that never decays."
+	quest.2B7C634A96BD1982.title: "§2Flawless Budding Quartz"
 	quest.2EA1CFA6324F9F25.quest_desc: [
 		"Store fluids in AE2 too."
 		""
-		"§e§lHow to complete:§r Craft or make 1k ME Fluid Storage Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 1k ME Fluid Storage Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2EA1CFA6324F9F25.title: "Fluid Cell"
+	quest.2EA1CFA6324F9F25.title: "§2Fluid Cell"
 	quest.2F6A62F1705C49B5.quest_desc: [
 		"Shows how many channels are in use."
 		""
-		"§e§lHow to complete:§r Craft or make 8 x Fluix ME Smart Cable and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 8 x Fluix ME Smart Cable. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2F6A62F1705C49B5.title: "Smart Cable"
+	quest.2F6A62F1705C49B5.title: "§2Smart Cable"
 	quest.324451733F90CCB3.quest_desc: [
 		"Four times bigger."
 		""
-		"§e§lHow to complete:§r Craft or make 4k ME Item Storage Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4k ME Item Storage Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.324451733F90CCB3.title: "4k Storage Cell"
+	quest.324451733F90CCB3.title: "§24k Storage Cell"
 	quest.37C41ADA6A7F0E0D.quest_desc: [
 		"Huge MEGA cells for the late game."
 		""
-		"§e§lHow to complete:§r Craft or make 16M MEGA Storage Component and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft 16M MEGA Storage Component. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.37C41ADA6A7F0E0D.title: "16M Component"
+	quest.37C41ADA6A7F0E0D.title: "§216M Component"
 	quest.3A9E19AA57275B7A.quest_desc: [
-		"Craft the Meteorite Compass and follow it. Meteorites are craters of sky stone with a buried chest in the middle containing all four inscriber presses."
+		"Meteorites are craters of sky stone with a buried chest in the middle containing all four inscriber presses."
 		""
-		"§e§lHow to complete:§r Craft or make Meteorite Compass and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Meteorite Compass. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3A9E19AA57275B7A.title: "Meteorite Compass"
+	quest.3A9E19AA57275B7A.quest_subtitle: "Craft the Meteorite Compass and follow it."
+	quest.3A9E19AA57275B7A.title: "§2Meteorite Compass"
 	quest.3AB4372D64BA95D0.quest_desc: [
 		"Prints circuits with the presses."
 		""
-		"§e§lHow to complete:§r Craft or make Inscriber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Inscriber. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3AB4372D64BA95D0.title: "Inscriber"
+	quest.3AB4372D64BA95D0.title: "§2Inscriber"
 	quest.3D7D9C0FBD305C08.quest_desc: [
 		"Crafts patterns automatically."
 		""
-		"§e§lHow to complete:§r Craft or make Molecular Assembler and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Molecular Assembler. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3D7D9C0FBD305C08.title: "Molecular Assembler"
+	quest.3D7D9C0FBD305C08.title: "§2Molecular Assembler"
 	quest.4303F4A206826597.quest_desc: [
 		"Recipes for autocrafting are written on patterns."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Blank Pattern and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Blank Pattern. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4303F4A206826597.title: "Patterns"
+	quest.4303F4A206826597.title: "§2Patterns"
 	quest.44111A7B6CA8DB4E.quest_desc: [
 		"Sends ingredients to machines for processing recipes."
 		""
-		"§e§lHow to complete:§r Craft or make ME Pattern Provider and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Pattern Provider. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.44111A7B6CA8DB4E.title: "Pattern Provider"
+	quest.44111A7B6CA8DB4E.title: "§2Pattern Provider"
 	quest.4466FD8440301CCB.quest_desc: [
 		"MEGA adds cells into the millions and bulk cells for single items."
 		""
-		"§e§lHow to complete:§r Craft or make 1M MEGA Storage Component and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft 1M MEGA Storage Component. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.4466FD8440301CCB.title: "MEGA Cells"
+	quest.4466FD8440301CCB.title: "§2MEGA Cells"
 	quest.44DABA11DB303C84.quest_desc: [
 		"Needed for the quantum bridge."
 		""
-		"§e§lHow to complete:§r Craft or make Singularity and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Singularity. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.44DABA11DB303C84.title: "Singularity"
+	quest.44DABA11DB303C84.title: "§2Singularity"
 	quest.450EDFE36F0008BF.quest_desc: [
 		"Breaks blocks and picks up items into the network."
 		""
-		"§e§lHow to complete:§r Craft or make ME Annihilation Plane and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft ME Annihilation Plane. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.450EDFE36F0008BF.title: "Annihilation Plane"
+	quest.450EDFE36F0008BF.title: "§2Annihilation Plane"
 	quest.4A394A117E12E083.quest_desc: [
 		"Charges certus and tools."
 		""
-		"§e§lHow to complete:§r Craft or make Charger and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Charger. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4A394A117E12E083.title: "Charger"
+	quest.4A394A117E12E083.title: "§2Charger"
 	quest.4B3A433ABAA59EF7.quest_desc: [
-		"Applied Energistics 2 turns items into data stored on drives. Once it's running you'll never sort a chest again, and it can autocraft almost anything."
+		"Once it's running you'll never sort a chest again, and it can autocraft almost anything."
 		""
 		"§eThe path:§r find a meteorite, grow certus quartz, print processors, then build a controller, drive and terminal. Later you'll learn channels, autocrafting and wireless access. Some nether quartz gets you started."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Nether Quartz and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Nether Quartz."
 	]
-	quest.4B3A433ABAA59EF7.title: "Matter as Energy"
+	quest.4B3A433ABAA59EF7.quest_subtitle: "Applied Energistics 2 turns items into data stored on drives."
+	quest.4B3A433ABAA59EF7.title: "§2Matter as Energy"
 	quest.4BC1F9E660D84E34.quest_desc: [
 		"Takes FE from any generator into AE2."
 		""
-		"§e§lHow to complete:§r Craft or make Energy Acceptor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Energy Acceptor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4BC1F9E660D84E34.title: "Energy Acceptor"
+	quest.4BC1F9E660D84E34.title: "§2Energy Acceptor"
 	quest.4C3AC8BA55BC0929.quest_desc: [
 		"Makes buses and assemblers faster."
 		""
-		"§e§lHow to complete:§r Craft or make 2 x Acceleration Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 2 x Acceleration Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4C3AC8BA55BC0929.title: "Speed Card"
+	quest.4C3AC8BA55BC0929.title: "§2Speed Card"
 	quest.5134BFFD696051C5.quest_desc: [
 		"See channel usage and wrench parts."
 		""
-		"§e§lHow to complete:§r Craft or make Network Tool and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Network Tool. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5134BFFD696051C5.title: "Network Tool"
+	quest.5134BFFD696051C5.title: "§2Network Tool"
 	quest.5937C180B7D8D48D.quest_desc: [
 		"Every storage cell is a component in a housing."
 		""
-		"§e§lHow to complete:§r Craft or make ME Item Cell Housing and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Item Cell Housing. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5937C180B7D8D48D.title: "Cell Housing"
+	quest.5937C180B7D8D48D.title: "§2Cell Housing"
 	quest.5C44415A8768F0F6.quest_desc: [
 		"Extends access point range."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Wireless Booster and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Wireless Booster. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.5C44415A8768F0F6.title: "Wireless Booster"
+	quest.5C44415A8768F0F6.title: "§2Wireless Booster"
 	quest.63E18A5622FBD36B.quest_desc: [
 		"Lets export buses request crafts."
 		""
-		"§e§lHow to complete:§r Craft or make Crafting Card and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Crafting Card. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.63E18A5622FBD36B.title: "Crafting Card"
+	quest.63E18A5622FBD36B.title: "§2Crafting Card"
 	quest.66CD628B8383CA39.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Calculation Processor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Calculation Processor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.66CD628B8383CA39.title: "Calculation Processor"
+	quest.66CD628B8383CA39.title: "§2Calculation Processor"
 	quest.6B713C10A945E442.quest_desc: [
-		"§e§lHow to complete:§r Craft or make 1k ME Storage Component and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 1k ME Storage Component. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6B713C10A945E442.title: "1k Component"
+	quest.6B713C10A945E442.title: "§21k Component"
 	quest.6D76517FED36D882.quest_desc: [
 		"Your network in your pocket."
 		""
-		"§e§lHow to complete:§r Craft or make Wireless Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wireless Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6D76517FED36D882.title: "Wireless Terminal"
+	quest.6D76517FED36D882.title: "§2Wireless Terminal"
 	quest.6E924B3D6E5C9462.quest_desc: [
 		"See everything on the network."
 		""
-		"§e§lHow to complete:§r Craft or make ME Terminal and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft ME Terminal. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6E924B3D6E5C9462.title: "ME Terminal"
+	quest.6E924B3D6E5C9462.title: "§2ME Terminal"
 	quest.7402F96EADADC721.quest_desc: [
 		"The biggest AE2 cell."
 		""
-		"§e§lHow to complete:§r Craft or make 256k ME Item Storage Cell and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 256k ME Item Storage Cell. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7402F96EADADC721.title: "256k Storage Cell"
+	quest.7402F96EADADC721.title: "§2256k Storage Cell"
 	quest.7F2B005048340439.quest_desc: [
-		"Meteorites are made of sky stone. Loot the chest inside for presses."
+		"Loot the chest inside for presses."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Sky Stone and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Sky Stone."
 	]
-	quest.7F2B005048340439.title: "Sky Stone"
+	quest.7F2B005048340439.quest_subtitle: "Meteorites are made of sky stone."
+	quest.7F2B005048340439.title: "§2Sky Stone"
 	quest.7FAE3135F89868A4.quest_desc: [
 		"The base of every processor."
 		""
-		"§e§lHow to complete:§r Craft or make Printed Silicon and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Printed Silicon. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7FAE3135F89868A4.title: "Printed Silicon"
+	quest.7FAE3135F89868A4.title: "§2Printed Silicon"
 }

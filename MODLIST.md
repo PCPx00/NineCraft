@@ -1,4 +1,4 @@
-# Nine Craft 2.7.1 mod list
+# Nine Craft 2.7.5 mod list
 
 Every mod belongs to its author. Nine Craft only references them, and CurseForge downloads each one from its official project page.
 

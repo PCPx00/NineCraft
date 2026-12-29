@@ -2,119 +2,123 @@
 	quest.058BD94EA5D3C033.quest_desc: [
 		"See otherworld blocks without eating fruit."
 		""
-		"§e§lHow to complete:§r Craft or make Otherworld Goggles and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Otherworld Goggles. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.058BD94EA5D3C033.title: "Otherworld Goggles"
+	quest.058BD94EA5D3C033.title: "§5Otherworld Goggles"
 	quest.101D54AEF4332742.quest_desc: [
 		"Stronger rituals need colored chalk: yellow, purple, red."
 		""
-		"§e§lHow to complete:§r Craft or make Impure Yellow Chalk and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Impure Yellow Chalk. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.101D54AEF4332742.title: "Colored Chalk"
+	quest.101D54AEF4332742.title: "§5Colored Chalk"
 	quest.116D19F3642B62A1.quest_desc: [
 		"Draw pentacles with chalk."
 		""
-		"§e§lHow to complete:§r Craft or make White Chalk and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft White Chalk. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.116D19F3642B62A1.title: "White Chalk"
+	quest.116D19F3642B62A1.title: "§5White Chalk"
 	quest.1211C7240C9EA462.quest_desc: [
 		"Hold ingredients around the circle."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Sacrificial Bowl and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Sacrificial Bowl. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1211C7240C9EA462.title: "Sacrificial Bowls"
+	quest.1211C7240C9EA462.title: "§5Sacrificial Bowls"
 	quest.12DE96F311E28278.quest_desc: [
 		"Mines otherworld ores."
 		""
-		"§e§lHow to complete:§r Craft or make Infused Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Infused Pickaxe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12DE96F311E28278.title: "Infused Pickaxe"
+	quest.12DE96F311E28278.title: "§5Infused Pickaxe"
 	quest.14779D78189E949B.quest_desc: [
 		"An otherworld stone you can only see and mine with the effect or goggles."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Otherstone and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Otherstone."
 	]
-	quest.14779D78189E949B.title: "Otherstone"
+	quest.14779D78189E949B.title: "§5Otherstone"
 	quest.14EC5FE943FC9C13.quest_desc: [
 		"A strange fruit that lets you see the otherworld for a moment."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Demon's Dream and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Demon's Dream."
 	]
-	quest.14EC5FE943FC9C13.title: "Demon's Dream"
+	quest.14EC5FE943FC9C13.title: "§5Demon's Dream"
 	quest.15C6DE17EA7AC0E4.quest_desc: [
 		"A spirit mines ores from another dimension for you."
 		""
-		"§e§lHow to complete:§r Craft or make Dimensional Mineshaft and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a spirit that mines for you saves a lot of time underground."
+		""
+		"§e§lHow to complete:§r Craft Dimensional Mineshaft. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15C6DE17EA7AC0E4.title: "Dimensional Mineshaft"
+	quest.15C6DE17EA7AC0E4.title: "§5Dimensional Mineshaft"
 	quest.15F427259B51C9CE.quest_desc: [
 		"A dimensional storage system run by spirits."
 		""
-		"§e§lHow to complete:§r Craft or make Dimensional Storage Actuator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Dimensional Storage Actuator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15F427259B51C9CE.title: "Magical Storage"
+	quest.15F427259B51C9CE.title: "§5Magical Storage"
 	quest.16842AFF416FE64E.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Eldritch Chalice and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Eldritch Chalice. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.16842AFF416FE64E.title: "Eldritch Chalice"
+	quest.16842AFF416FE64E.title: "§5Eldritch Chalice"
 	quest.17DB9909EE1AFF96.quest_desc: [
 		"Traps a mob's soul for transport."
 		""
-		"§e§lHow to complete:§r Craft or make Soul Gem and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Soul Gem. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.17DB9909EE1AFF96.title: "Soul Gem"
+	quest.17DB9909EE1AFF96.title: "§5Soul Gem"
 	quest.188E5C737A69C11E.quest_desc: [
 		"Extends the storage network."
 		""
-		"§e§lHow to complete:§r Craft or make Stable Wormhole and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Stable Wormhole. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.188E5C737A69C11E.title: "Stable Wormhole"
+	quest.188E5C737A69C11E.title: "§5Stable Wormhole"
 	quest.18B95BEE8CCF6DB0.quest_desc: [
-		"Write the spirit's name into a Book of Binding to summon it. Higher spirits need higher tier books."
+		"Higher spirits need higher tier books."
 		""
-		"§e§lHow to complete:§r Craft or make Book of Binding: Foliot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Book of Binding: Foliot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.18B95BEE8CCF6DB0.title: "Books of Binding"
+	quest.18B95BEE8CCF6DB0.quest_subtitle: "Write the spirit's name into a Book of Binding to summon it."
+	quest.18B95BEE8CCF6DB0.title: "§5Books of Binding"
 	quest.195D18C888FBC3F7.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Tier 3 Dimensional Storage Stabilizer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Tier 3 Dimensional Storage Stabilizer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.195D18C888FBC3F7.title: "Better Stabilizer"
+	quest.195D18C888FBC3F7.title: "§5Better Stabilizer"
 	quest.1D7EB1D3E43D21A2.quest_desc: [
-		"Summon a crusher spirit to double your ores. See the dictionary for the ritual."
+		"See the dictionary for the ritual."
 		""
-		"§e§lHow to complete:§r Craft or make 16 x Iron Dust and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 16 x Iron Dust. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1D7EB1D3E43D21A2.title: "Crushing Spirits"
+	quest.1D7EB1D3E43D21A2.quest_subtitle: "Summon a crusher spirit to double your ores."
+	quest.1D7EB1D3E43D21A2.title: "§5Crushing Spirits"
 	quest.1E006F1DD02736E9.quest_desc: [
 		"Access magic storage anywhere."
 		""
-		"§e§lHow to complete:§r Craft or make Storage Accessor and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Storage Accessor. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1E006F1DD02736E9.title: "Storage Remote"
+	quest.1E006F1DD02736E9.title: "§5Storage Remote"
 	quest.1E338CE1D6AFA2B6.quest_desc: [
 		"An anvil that never breaks."
 		""
-		"§e§lHow to complete:§r Craft or make Iesnium Anvil and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Iesnium Anvil. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1E338CE1D6AFA2B6.title: "Iesnium Anvil"
+	quest.1E338CE1D6AFA2B6.title: "§5Iesnium Anvil"
 	quest.25F6BB0AFFAEF2C3.quest_desc: [
 		"Draw whole pentacles instantly."
 		""
-		"§e§lHow to complete:§r Craft or make Apprentice Ritual Satchel and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Apprentice Ritual Satchel. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.25F6BB0AFFAEF2C3.title: "Ritual Satchel"
+	quest.25F6BB0AFFAEF2C3.title: "§5Ritual Satchel"
 	quest.27091852D65587B2.quest_desc: [
 		"The guide. Every ritual is explained here."
 		""
-		"§e§lHow to complete:§r Craft or make Dictionary Of Spirits and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Dictionary Of Spirits. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.27091852D65587B2.title: "Dictionary of Spirits"
+	quest.27091852D65587B2.title: "§5Dictionary of Spirits"
 	quest.274970693404F46C.quest_desc: [
 		"Enormous storage."
 		""
-		"§e§lHow to complete:§r Craft or make Tier 5 Dimensional Storage Stabilizer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Tier 5 Dimensional Storage Stabilizer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.274970693404F46C.title: "Top Stabilizer"
+	quest.274970693404F46C.title: "§5Top Stabilizer"
 	quest.2E194972CFE30BAF.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -131,73 +135,76 @@
 	quest.414C383D76EF7621.quest_desc: [
 		"Part of the storage core."
 		""
-		"§e§lHow to complete:§r Craft or make Dimensional Crystal Matrix and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Dimensional Crystal Matrix. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.414C383D76EF7621.title: "Dimensional Matrix"
+	quest.414C383D76EF7621.title: "§5Dimensional Matrix"
 	quest.4D164553047D98A0.quest_desc: [
-		"Magic storage, a spirit miner and a trinity gem. The otherworld works for you."
+		"The otherworld works for you."
 		""
-		"§e§lHow to complete:§r Craft or make Dimensional Storage Actuator, Tier 5 Dimensional Storage Stabilizer, Dimensional Mineshaft and Trinity Gem and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a trinity gem and a spirit miner finish the occult path."
+		""
+		"§e§lHow to complete:§r Craft Dimensional Storage Actuator, Tier 5 Dimensional Storage Stabilizer, Dimensional Mineshaft and Trinity Gem. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4D164553047D98A0.title: "Master Occultist"
+	quest.4D164553047D98A0.quest_subtitle: "Magic storage, a spirit miner and a trinity gem."
+	quest.4D164553047D98A0.title: "§5Master Occultist"
 	quest.4DA36462E2A57896.quest_desc: [
 		"An otherworld metal."
 		""
-		"§e§lHow to complete:§r Craft or make Iesnium Ingot and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Iesnium Ingot. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4DA36462E2A57896.title: "Iesnium"
+	quest.4DA36462E2A57896.title: "§5Iesnium"
 	quest.4FF6DA5FA5B2099A.quest_desc: [
 		"The center of every ritual."
 		""
-		"§e§lHow to complete:§r Craft or make Golden Ritual Bowl and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Golden Ritual Bowl. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4FF6DA5FA5B2099A.title: "Golden Bowl"
+	quest.4FF6DA5FA5B2099A.title: "§5Golden Bowl"
 	quest.56A9EF4C99740309.quest_desc: [
 		"A key part for storage and familiars."
 		""
-		"§e§lHow to complete:§r Craft or make Spirit Attuned Gem and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Spirit Attuned Gem. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.56A9EF4C99740309.title: "Spirit Attuned Gem"
+	quest.56A9EF4C99740309.title: "§5Spirit Attuned Gem"
 	quest.57B7585E6FCE1E53.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Iesnium Pickaxe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Iesnium Pickaxe. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.57B7585E6FCE1E53.title: "Iesnium Pickaxe"
+	quest.57B7585E6FCE1E53.title: "§5Iesnium Pickaxe"
 	quest.63B0C75D7D8FB855.quest_desc: [
 		"Otherworld trees give special wood."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Unstable Otherworld Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Unstable Otherworld Sapling."
 	]
-	quest.63B0C75D7D8FB855.title: "Otherworld Sapling"
+	quest.63B0C75D7D8FB855.title: "§5Otherworld Sapling"
 	quest.6C147742B9D6985A.quest_desc: [
 		"Used to write Books of Binding."
 		""
-		"§e§lHow to complete:§r Craft or make Purified Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Purified Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6C147742B9D6985A.title: "Purified Ink"
+	quest.6C147742B9D6985A.title: "§5Purified Ink"
 	quest.6C85AD09163A4E06.quest_desc: [
 		"A high-level ritual ingredient."
 		""
-		"§e§lHow to complete:§r Craft or make Trinity Gem and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Trinity Gem. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6C85AD09163A4E06.title: "Trinity Gem"
+	quest.6C85AD09163A4E06.title: "§5Trinity Gem"
 	quest.711FEEE2BF7E09DA.quest_desc: [
 		"§eYour first ritual:§r draw the pentacle with white chalk (the dictionary shows the shape), put a Golden Sacrificial Bowl in the middle and regular bowls around it with the ingredients. Right-click the golden bowl with the Book of Binding to start."
 		""
-		"§e§lHow to complete:§r Craft or make Book of Binding: Foliot (Bound) and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Book of Binding: Foliot (Bound). Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.711FEEE2BF7E09DA.title: "Summon a Foliot"
+	quest.711FEEE2BF7E09DA.title: "§5Summon a Foliot"
 	quest.7FAEAC3194F13996.quest_desc: [
 		"Occultism is about summoning spirits with chalk circles and putting them to work: mining, crafting, crushing ores and even running a storage system."
 		""
 		"§eThe path:§r eat Demon's Dream fruit to see the otherworld, gather otherworld materials, draw your first pentacle and summon a Foliot. Collect some bones to make chalk."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Bone and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Bone."
 	]
-	quest.7FAEAC3194F13996.title: "Summon Spirits"
+	quest.7FAEAC3194F13996.title: "§5Summon Spirits"
 	quest.7FDB8E8A0ADDD5D2.quest_desc: [
 		"Expands your magic storage."
 		""
-		"§e§lHow to complete:§r Craft or make Tier 1 Dimensional Storage Stabilizer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Tier 1 Dimensional Storage Stabilizer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7FDB8E8A0ADDD5D2.title: "Storage Stabilizer"
+	quest.7FDB8E8A0ADDD5D2.title: "§5Storage Stabilizer"
 }

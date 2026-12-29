@@ -4,6 +4,8 @@ dropNodeItem = true
 debugMode = false
 #Controls who can access nodes and networks. Allowed values: Teams, All, Allies.
 nodeAccessMode = "Teams"
+#Run channels on shared tick boundaries, so channels with the same delay transfer on the same tick. Can cause tick spikes on large bases.
+alignChannelDelays = false
 
 [backoff]
 	#Maximum backoff ticks for item, fluid, chemical, and source transfers.

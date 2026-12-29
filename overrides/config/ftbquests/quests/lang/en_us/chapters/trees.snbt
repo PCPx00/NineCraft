@@ -1,76 +1,76 @@
 {
-	quest.00CD96E9DA6CFAB6.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Black Cherry and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.00CD96E9DA6CFAB6.title: "Black Cherry"
+	quest.00CD96E9DA6CFAB6.quest_desc: ["§e§lHow to complete:§r Find or loot Black Cherry."]
+	quest.00CD96E9DA6CFAB6.title: "§aBlack Cherry"
 	quest.01293C3C093A605F.quest_desc: [
 		"A filling tropical fruit."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Breadfruit and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Breadfruit. §7(Optional)§r"
 	]
-	quest.01293C3C093A605F.title: "Breadfruit"
+	quest.01293C3C093A605F.title: "§aBreadfruit"
 	quest.032F77011D25F91C.quest_desc: [
 		"Hardy wood."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Ash Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Ash Sapling."
 	]
-	quest.032F77011D25F91C.title: "Ash"
+	quest.032F77011D25F91C.title: "§aAsh"
 	quest.0A071C12E7D40EE6.quest_desc: [
 		"Many trees drop fruit you can eat or cook."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Apricot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Apricot."
 	]
-	quest.0A071C12E7D40EE6.title: "Fruit Trees"
+	quest.0A071C12E7D40EE6.title: "§aFruit Trees"
 	quest.0D551A69989B6B6D.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Cashew and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Cashew. §7(Optional)§r"
 	]
-	quest.0D551A69989B6B6D.title: "Cashew"
+	quest.0D551A69989B6B6D.title: "§aCashew"
 	quest.10A6CD43C6BB7A24.quest_desc: [
 		"A simple starter sapling."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Alder Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Alder Sapling."
 	]
-	quest.10A6CD43C6BB7A24.title: "Alder"
+	quest.10A6CD43C6BB7A24.title: "§aAlder"
 	quest.11A9DFEC2E76BEB6.quest_desc: [
 		"Grow chocolate beans on trees."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Cacao Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Cacao Sapling."
 	]
-	quest.11A9DFEC2E76BEB6.title: "Cacao Tree"
+	quest.11A9DFEC2E76BEB6.title: "§aCacao Tree"
 	quest.11F31E087FBBE9C7.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Butternut and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Butternut. §7(Optional)§r"
 	]
-	quest.11F31E087FBBE9C7.title: "Butternut"
+	quest.11F31E087FBBE9C7.title: "§aButternut"
 	quest.129A9CEF32B394F0.quest_desc: [
 		"Nut trees drop nuts for cooking."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Almond and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Almond. §7(Optional)§r"
 	]
-	quest.129A9CEF32B394F0.title: "Nuts"
+	quest.129A9CEF32B394F0.title: "§aNuts"
 	quest.1560066B37397A75.quest_desc: [
 		"A tropical tree with a snack on top."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Banana and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Banana. §7(Optional)§r"
 	]
-	quest.1560066B37397A75.title: "Bananas"
+	quest.1560066B37397A75.title: "§aBananas"
 	quest.1684515B925FDE44.quest_desc: [
 		"Grow your own coffee beans."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Coffee Beans and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Coffee Beans. §7(Optional)§r"
 	]
-	quest.1684515B925FDE44.title: "Coffee"
+	quest.1684515B925FDE44.title: "§aCoffee"
 	quest.16F541BBD83DA103.quest_desc: [
 		"Productive Trees adds dozens of real-world trees, plus special ones that grow resources."
 		""
 		"§eHow:§r most new trees come from breeding. Bees carry pollen between two different trees, and sometimes a new sapling drops. Plant a few oak saplings to start."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 4 x Oak Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r each special tree gives you a resource without mining for it."
+		""
+		"§e§lHow to complete:§r Find or loot 4 x Oak Sapling."
 	]
-	quest.16F541BBD83DA103.title: "A Tree for Everything"
+	quest.16F541BBD83DA103.title: "§aA Tree for Everything"
 	quest.184FD5D0174C84C1.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Cherry Plum and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Cherry Plum. §7(Optional)§r"
 	]
-	quest.184FD5D0174C84C1.title: "Cherry Plum"
+	quest.184FD5D0174C84C1.title: "§aCherry Plum"
 	quest.197E57E7F03747B0.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -83,55 +83,56 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.197E57E7F03747B0.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.197E57E7F03747B0.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.197E57E7F03747B0.title: "§aNine Craft§r - Quest Book Notice"
 	quest.1BE611C8641F88E5.quest_desc: [
-		"Bees carry pollen between trees. Leave two different trees near a hive and new saplings may drop. Check JEI for which parents make what."
+		"Leave two different trees near a hive and new saplings may drop. Check JEI for which parents make what."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Almond Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Almond Sapling."
 	]
-	quest.1BE611C8641F88E5.title: "Breed New Trees"
+	quest.1BE611C8641F88E5.quest_subtitle: "Bees carry pollen between trees."
+	quest.1BE611C8641F88E5.title: "§aBreed New Trees"
 	quest.1D9D24B9C11E148A.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Cedar Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Cedar Sapling. §7(Optional)§r"
 	]
-	quest.1D9D24B9C11E148A.title: "Cedar"
+	quest.1D9D24B9C11E148A.title: "§aCedar"
 	quest.2149E3F49CA92CA4.quest_desc: [
 		"Grows coffee beans."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Coffea Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Coffea Sapling."
 	]
-	quest.2149E3F49CA92CA4.title: "Coffee Tree"
+	quest.2149E3F49CA92CA4.title: "§aCoffee Tree"
 	quest.248D64F83235208E.quest_desc: [
 		"Some logs give spices when stripped."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Cinnamon Log and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Cinnamon Log. §7(Optional)§r"
 	]
-	quest.248D64F83235208E.title: "Spice Trees"
+	quest.248D64F83235208E.title: "§aSpice Trees"
 	quest.334B81E1504C3F38.quest_desc: [
 		"Pale and pretty."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Aspen Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Aspen Sapling."
 	]
-	quest.334B81E1504C3F38.title: "Aspen"
+	quest.334B81E1504C3F38.title: "§aAspen"
 	quest.44C3F5AE95C01324.quest_desc: [
 		"Every tree has its own planks and log colors for building."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 16 x Cedar Log and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 16 x Cedar Log."
 	]
-	quest.44C3F5AE95C01324.title: "New Woods"
+	quest.44C3F5AE95C01324.title: "§aNew Woods"
 	quest.5A3562BDA254D6CD.quest_desc: [
 		"Another tasty fruit tree."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Avocado and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Find or loot Avocado. §7(Optional)§r"
 	]
-	quest.5A3562BDA254D6CD.title: "Avocados"
+	quest.5A3562BDA254D6CD.title: "§aAvocados"
 	quest.5A41A75C83215261.quest_desc: [
 		"A whole orchard of bred saplings."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Cacao Sapling, Coconut Sapling, Coffea Sapling and Almond Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r a full orchard keeps saplings and fruit coming without replanting."
+		""
+		"§e§lHow to complete:§r Find or loot Cacao Sapling, Coconut Sapling, Coffea Sapling and Almond Sapling."
 	]
-	quest.5A41A75C83215261.title: "Arborist"
-	quest.600F892922012D8D.quest_desc: [
-		"§e§lHow to complete:§r Find, mine or loot Coconut Sapling and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
-	]
-	quest.600F892922012D8D.title: "Coconut Palm"
+	quest.5A41A75C83215261.title: "§aArborist"
+	quest.600F892922012D8D.quest_desc: ["§e§lHow to complete:§r Find or loot Coconut Sapling."]
+	quest.600F892922012D8D.title: "§aCoconut Palm"
 }

@@ -31,6 +31,8 @@
 	syncSeasonsToEasternCanadianCalendar = false
 
 [dayNightCycle]
+	#Prevent sleep mods from rapidly skipping seasons. Backward world-time corrections are ignored by the season clock, and one observed sleep session can advance seasons by at most one Minecraft day. World time, calendar offsets, season commands, and Serene Seasons offline settings are unchanged.
+	preventSleepSeasonSkipping = true
 	#Change the daylight and nighttime proportions according to the current in-game sub-season, giving summer longer days and winter longer nights.
 	changeDayNightLengthsWithSeasons = true
 	#Allow Serene Seasons Plus to control Better Days day and night speed values. Disable this if Better Days or another mod should control time speed by itself.

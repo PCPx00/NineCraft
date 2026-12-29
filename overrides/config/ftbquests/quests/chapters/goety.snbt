@@ -1,0 +1,1353 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "goety"
+	group: "5088679F40EF8933"
+	icon: {
+		id: "goety:totem_of_souls"
+	}
+	id: "507429B4D980B076"
+	images: [
+		{
+			height: 3.0d
+			id: "3A7D402ADF673B37"
+			image: "ninecraft:textures/quests/titles/goety.png"
+			rotation: 0.0d
+			width: 5.25d
+			x: 1.625d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "34DB1891DDF38F70"
+			image: "ninecraft:textures/quests/tiers/goety_0.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "7DF245D0AFBCFBC2"
+			image: "ninecraft:textures/quests/tiers/goety_1.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 5.75d
+			y: 7.75d
+		}
+		{
+			height: 2.0d
+			id: "309A6FCAF993C80A"
+			image: "ninecraft:textures/quests/tiers/goety_2.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: 4.25d
+			y: 16.0d
+		}
+		{
+			height: 2.0d
+			id: "73877DF8AF60BCF3"
+			image: "ninecraft:textures/quests/tiers/goety_3.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 26.75d
+		}
+		{
+			height: 2.0d
+			id: "762ACD07F44ACB78"
+			image: "ninecraft:textures/quests/tiers/goety_4.png"
+			rotation: 0.0d
+			width: 18.0d
+			x: 7.75d
+			y: 36.0d
+		}
+		{
+			height: 2.0d
+			id: "1C8D0F4ED87198BD"
+			image: "ninecraft:textures/quests/tiers/goety_5.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 5.75d
+			y: 45.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "51D3C72F9E23A2D3"
+			image: "ninecraft:textures/quests/sigils/goety.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 27.875d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "5CF5B2426296BA16"
+			image: "ninecraft:textures/quests/sigils/goety.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 16.5d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "5B46712127CC8419"
+			image: "ninecraft:textures/quests/sigils/goety.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 16.5d
+			y: 54.75d
+		}
+		{
+			alpha: 38
+			height: 14.5d
+			id: "398E6D8B5E5A13CF"
+			image: "ninecraft:textures/quests/sigils/goety.png"
+			order: -6
+			rotation: 0.0d
+			width: 14.5d
+			x: 4.55d
+			y: 13.8125d
+		}
+		{
+			alpha: 38
+			height: 14.5d
+			id: "353A7A1B349A3D25"
+			image: "ninecraft:textures/quests/sigils/goety.png"
+			order: -6
+			rotation: 0.0d
+			width: 14.5d
+			x: 6.95d
+			y: 41.4375d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "33AE5FF53AF2E699"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "18BC17D96146D1C3"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "1694094CE4AB5E0C"
+			rewards: [
+				{
+					id: "3E4EB7208CFE9B94"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "3C0C326FB2532D55"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "3589B7281509D674"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				count: 2L
+				id: "100E7CDB689157CB"
+				item: { count: 1, id: "goety:ectoplasm" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1694094CE4AB5E0C"]
+			id: "3194D082AF06101A"
+			rewards: [
+				{
+					id: "513534C152D0472B"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "10D743FA97B10CB7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7C1982A2DFD6D69A"
+				item: { count: 1, id: "goety:totem_of_roots" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3194D082AF06101A"]
+			id: "7E76E31E8A548E50"
+			rewards: [{
+				id: "79F4CEF812FA8687"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "364358A76AC57902"
+				item: { count: 1, id: "goety:cursed_infuser" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7E76E31E8A548E50"]
+			id: "7950EB36C984AD61"
+			rewards: [{
+				id: "706697E23991DB5F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7AB73AB2AFF570E9"
+				item: { count: 1, id: "goety:cursed_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3194D082AF06101A"]
+			id: "16336FD54E8A36B6"
+			rewards: [{
+				id: "3CB4725C28BFA323"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "178721D9CD48DB5C"
+				item: { count: 1, id: "goety:magic_emerald" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["16336FD54E8A36B6"]
+			id: "38685DB5732C7794"
+			rewards: [{
+				id: "3345B11450542A89"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "70FB36A2D5D79FD1"
+				item: { count: 1, id: "goety:totem_of_souls" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3194D082AF06101A"]
+			id: "1379F9FD932719AE"
+			rewards: [{
+				id: "7070D6500782CD03"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "3F76A149B8FBBFA8"
+				item: { count: 1, id: "goety:magic_fabric" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7950EB36C984AD61"]
+			id: "5DE76A3FDD42B2FF"
+			rewards: [{
+				id: "7CEC07FE46942112"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C08EC63954BEEB7"
+				item: { count: 1, id: "goety:cursed_cage" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3194D082AF06101A"]
+			hide_dependency_lines: true
+			id: "7EFA8BC2A35A43A5"
+			rewards: [{
+				id: "5484E245C81D47D7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "30F4A409B24B5A11"
+				item: { count: 1, id: "goety:empty_focus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["7EFA8BC2A35A43A5"]
+			id: "12D9AE4C2B87BB61"
+			rewards: [
+				{
+					id: "31E49ECCCC3D5302"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "7DD88ACA34FDB66F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5BF0F701B6418A49"
+				item: { count: 1, id: "goety:dark_wand" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["12D9AE4C2B87BB61"]
+			id: "1A1DAFEDAA5A15DD"
+			rewards: [{
+				id: "3A88EEB09620B6E3"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F9A8C3836D23C0C"
+				item: { count: 1, id: "goety:soul_bolt_focus" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["12D9AE4C2B87BB61"]
+			hide_dependency_lines: true
+			id: "79D4B2F606EDA408"
+			rewards: [{
+				id: "1432F5D83E0AB74E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50E5EA96D8C00A1D"
+				item: { count: 1, id: "goety:command_focus" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 13.75d
+		}
+		{
+			dependencies: ["12D9AE4C2B87BB61"]
+			hide_dependency_lines: true
+			id: "3C5D438AB4B3AEA6"
+			rewards: [{
+				id: "1C22B9DCB0502810"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3ED5157EFB474E64"
+				item: { count: 1, id: "goety:focus_bag" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["12D9AE4C2B87BB61"]
+			id: "76E1B3E191412D78"
+			rewards: [{
+				id: "5E6AD47A5F06AB62"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "513730E13157026D"
+				item: { count: 1, id: "goety:dark_robe" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["76E1B3E191412D78"]
+			id: "51A77894C9CE0A15"
+			optional: true
+			rewards: [{
+				id: "307D948642A60897"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "73D72C73B61367AB"
+				item: { count: 1, id: "goety:witch_hat" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["76E1B3E191412D78"]
+			id: "5BC0BEA49329691E"
+			rewards: [{
+				id: "7979AA9377BFEE45"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75A50B2D2579EEE1"
+				item: { count: 1, id: "goety:witch_cauldron" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"5DE76A3FDD42B2FF"
+				"38685DB5732C7794"
+			]
+			hide_dependency_lines: true
+			id: "7CC99EB364CCD092"
+			rewards: [
+				{
+					id: "557928132103726C"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "32B501D2F576CC98"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "3127BBA1BBF8D4AA"
+				item: { count: 1, id: "goety:dark_altar" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["7CC99EB364CCD092"]
+			id: "13D53B74348DC3A8"
+			rewards: [{
+				id: "736E3CBFBF2A3662"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "57F0E0CAD72FBB38"
+				item: { count: 1, id: "goety:pedestal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["13D53B74348DC3A8"]
+			id: "7BFCDAA9D45FBD0F"
+			rewards: [{
+				id: "1E94ED052D2D5E88"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38C6097460BA9B31"
+				item: { count: 1, id: "goety:animation_core" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["13D53B74348DC3A8"]
+			id: "74F4F4F3D08387A9"
+			rewards: [{
+				id: "1C859955A4F621E1"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78D396F210932427"
+				item: { count: 1, id: "goety:black_iron_chestplate" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["13D53B74348DC3A8"]
+			hide_dependency_lines: true
+			id: "556B7F92075CB8D0"
+			rewards: [{
+				id: "72B06B85518A3EA1"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33C52954A63EEC87"
+				item: { count: 1, id: "goety:ring_of_want" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 24.5d
+		}
+		{
+			dependencies: ["13D53B74348DC3A8"]
+			hide_dependency_lines: true
+			id: "1DD3F2C8678BBB09"
+			rewards: [{
+				id: "150015F923740650"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C332285BD95426C"
+				item: { count: 1, id: "goety:haunted_jug" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 24.5d
+		}
+		{
+			dependencies: ["74F4F4F3D08387A9"]
+			id: "5686B4D90D22C4B7"
+			rewards: [{
+				id: "1408FD793603B385"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A0F77BD7CB86624"
+				item: { count: 1, id: "goety:dark_scythe" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["74F4F4F3D08387A9"]
+			id: "14792842C9285266"
+			rewards: [
+				{
+					id: "7183243D59C705C1"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "75A9D3C05C8495CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "59F67DA16E771151"
+				item: { count: 1, id: "goety:arca" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["74F4F4F3D08387A9"]
+			id: "5C9A6D65751FB8EF"
+			rewards: [{
+				id: "507791FB7AD4D1B4"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B85087AD19AA875"
+				item: { count: 1, id: "goety:necro_brazier" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5C9A6D65751FB8EF"]
+			id: "5F295DCB5E4E8FC5"
+			rewards: [{
+				id: "1F7E6267FA023F2D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7E1F44D8697D0570"
+				item: { count: 1, id: "goety:dark_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5F295DCB5E4E8FC5"]
+			icon: {
+				id: "goety:dark_chestplate"
+			}
+			id: "5FAD94B2E2C753AD"
+			rewards: [
+				{
+					id: "1E99501E277CF518"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "3F778CF4853C1ED2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/craft_dark_armor"
+				criterion: ""
+				icon: {
+					id: "goety:dark_chestplate"
+				}
+				id: "16881D028384E1EC"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["7BFCDAA9D45FBD0F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:osseous_focus"
+			}
+			id: "55B968EE333FEB05"
+			rewards: [
+				{
+					id: "7526451B2C955093"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "75951B08CD927869"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/summon_skeleton"
+				criterion: ""
+				icon: {
+					id: "goety:osseous_focus"
+				}
+				id: "7C23548F0057C89C"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 30.75d
+		}
+		{
+			dependencies: ["55B968EE333FEB05"]
+			id: "3084C5E82F423A82"
+			rewards: [{
+				id: "1B4A76E6910BF352"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "145D9718997BE513"
+				item: { count: 1, id: "goety:rotting_focus" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 30.75d
+		}
+		{
+			dependencies: ["55B968EE333FEB05"]
+			id: "34FB302061D8889F"
+			rewards: [{
+				id: "39AFF3B64CA482BC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1845E36548BA01E5"
+				item: { count: 1, id: "goety:vexing_focus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 32.75d
+		}
+		{
+			dependencies: ["55B968EE333FEB05"]
+			icon: {
+				id: "minecraft:stone_sword"
+			}
+			id: "3D203B5B9004511D"
+			rewards: [
+				{
+					id: "7C18C4A0B2FFB0E2"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "536DE5DDFCD7E9E5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/servant_kill_mob"
+				criterion: ""
+				icon: {
+					id: "minecraft:stone_sword"
+				}
+				id: "5325BF26811BE0B6"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3D203B5B9004511D"]
+			id: "3CC25AB2BA5B5D66"
+			rewards: [{
+				id: "1834DA0C823E63BA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7377C5404FB55C0B"
+				item: { count: 1, id: "goety:command_horn" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3084C5E82F423A82"]
+			id: "5A77A323433823CB"
+			rewards: [{
+				id: "502472FB244F07B1"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1806D8B120019FAE"
+				item: { count: 1, id: "goety:shade_gravestone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 30.75d
+		}
+		{
+			dependencies: ["3084C5E82F423A82"]
+			id: "3DC441C354C7B03D"
+			rewards: [
+				{
+					id: "3883701BCA484F2C"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "5C73A39615574E71"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1A9DE97320D8018B"
+				item: { count: 1, id: "goety:necro_staff" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["7CC99EB364CCD092"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:crypt_stone_chiseled"
+			}
+			id: "76944DED9874539B"
+			rewards: [
+				{
+					id: "137E413C6D8A8CD6"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "578C43FFCE4F7E19"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/find_crypt"
+				criterion: ""
+				icon: {
+					id: "goety:crypt_stone_chiseled"
+				}
+				id: "19EAE0FF29CA24F6"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			icon: {
+				id: "goety:haunting_scroll"
+			}
+			id: "5F6DE8C2686449BC"
+			rewards: [
+				{
+					id: "10DB7577BB39AD3B"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "7ACA7CD3EF7C7935"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_haunting_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:haunting_scroll"
+				}
+				id: "739175C896A0DD84"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 38.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "78D8644847932AF4"
+			rewards: [
+				{
+					id: "5DE6A0B0ACA33950"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "191230824623A065"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "goety:skull_lord"
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "38277A5157903F40"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 42.5d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:floral_scroll"
+			}
+			id: "1909777EAAD3300A"
+			rewards: [
+				{
+					id: "56ECDE80B16DDAE9"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "5BD4677948E17EFD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_floral_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:floral_scroll"
+				}
+				id: "3B6B3D87A34BF5C6"
+				type: "advancement"
+			}]
+			x: 1.25d
+			y: 38.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:front_scroll"
+			}
+			id: "79970D13C64CB093"
+			rewards: [
+				{
+					id: "124143F87EC9A628"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "197B1EE9973F3D7D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_front_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:front_scroll"
+				}
+				id: "13A046A1130781E4"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 38.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "1D987D0ACB0494F2"
+			rewards: [
+				{
+					id: "5EA354BA7700D466"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "723FEBA83214CFEA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_mistral_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "5137A0ACC969B002"
+				type: "advancement"
+			}]
+			x: 3.75d
+			y: 38.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:ravaging_scroll"
+			}
+			id: "5537ABFDA79A30BF"
+			rewards: [
+				{
+					id: "7F035E0AD595EF3E"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "106C644C8A3EF346"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_ravaging_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:ravaging_scroll"
+				}
+				id: "1614A502DDE92C0E"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 38.0d
+		}
+		{
+			dependencies: ["76944DED9874539B"]
+			icon: {
+				id: "goety:warred_scroll"
+			}
+			id: "3846B39CF7954691"
+			rewards: [
+				{
+					id: "12EA931D4A475020"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "775AC38A459140D8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_warred_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:warred_scroll"
+				}
+				id: "14027318981BA800"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["3846B39CF7954691"]
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "14386AF27170363D"
+			rewards: [
+				{
+					id: "5C77B47D2D335DF2"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "7C4C7F7CBEAB3C9D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/summon_redstone_golem"
+				criterion: ""
+				icon: {
+					id: "minecraft:redstone_block"
+				}
+				id: "51B49B324C81A9F5"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["78D8644847932AF4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:withered_manuscript"
+			}
+			id: "7D8070B8E34B1260"
+			rewards: [
+				{
+					id: "195DCEF0FD13CE22"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "5670DEA7F466BF89"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "goety:wither_necromancer"
+				icon: {
+					id: "goety:withered_manuscript"
+				}
+				id: "537D7C7A11EE2FAE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 49.75d
+		}
+		{
+			dependencies: ["7D8070B8E34B1260"]
+			icon: {
+				id: "goety:bygone_scroll"
+			}
+			id: "7D39DDA0282E31FE"
+			rewards: [
+				{
+					id: "1A9FAC5692FBAC20"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "128ECE79C52EC688"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_bygone_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:bygone_scroll"
+				}
+				id: "542D200A051FD53D"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 49.75d
+		}
+		{
+			dependencies: ["78D8644847932AF4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:soul_ruby"
+			}
+			id: "149E2620F984DA17"
+			rewards: [
+				{
+					id: "7B9A0D8B90F3B9A4"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1F0D9E492D318ECE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "goety:vizier"
+				icon: {
+					id: "goety:soul_ruby"
+				}
+				id: "774A779CC2A9ECB0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 54.25d
+		}
+		{
+			dependencies: ["78D8644847932AF4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:shrouded_blueprint"
+			}
+			id: "1B8976C45B321456"
+			rewards: [
+				{
+					id: "71012B09B75CC4C2"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "7ED7AACD8988EA8F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "goety:ender_keeper"
+				icon: {
+					id: "goety:shrouded_blueprint"
+				}
+				id: "5E098D7546C649C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 54.75d
+		}
+		{
+			dep_line_visibility: {
+				149E2620F984DA17: 0b
+			}
+			dependencies: [
+				"149E2620F984DA17"
+				"7D39DDA0282E31FE"
+			]
+			icon: {
+				id: "goety:unholy_blood"
+			}
+			id: "7581E87A63372B54"
+			rewards: [
+				{
+					id: "50996E7C9B39E3E9"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "55D1D7DA6A9CAFD4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				entity: "goety:apostle"
+				icon: {
+					id: "goety:unholy_blood"
+				}
+				id: "34FD6F98F85C5294"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: 49.75d
+		}
+		{
+			dependencies: ["7581E87A63372B54"]
+			id: "1F93365020BB0B04"
+			rewards: [{
+				id: "39D47C9F3CBA3654"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38A64DC4C978DD18"
+				item: { count: 1, id: "goety:death_scythe" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 52.25d
+		}
+		{
+			dependencies: ["7581E87A63372B54"]
+			id: "342958E70DBD2FED"
+			rewards: [{
+				id: "372398834789625A"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "509E80472869D7F6"
+				item: { count: 1, id: "goety:philosophers_mace" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 47.25d
+		}
+		{
+			dependencies: ["7581E87A63372B54"]
+			icon: {
+				id: "goety:forbidden_scroll"
+			}
+			id: "16452D81F494092C"
+			rewards: [
+				{
+					id: "7E14A781CF3D2994"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "5491271036CD8E09"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "goety:goety/read_forbidden_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:forbidden_scroll"
+				}
+				id: "36F6ABC78DDCCCF4"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 49.75d
+		}
+		{
+			dependencies: ["16452D81F494092C"]
+			icon: {
+				id: "goety:undeath_potion"
+			}
+			id: "1934F708A7CA402C"
+			optional: true
+			rewards: [
+				{
+					id: "1C17B905B7D85063"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "7D5E37AD68CC0406"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "goety:goety/become_lich"
+				criterion: ""
+				icon: {
+					id: "goety:undeath_potion"
+				}
+				id: "389AF8B81CA7B283"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 49.75d
+		}
+	]
+}

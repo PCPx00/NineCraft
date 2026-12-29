@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mi_endgame"
-	group: "16FFBFD2EC76F717"
+	group: "19D37693AA763190"
 	icon: {
 		id: "modern_industrialization:quantum_circuit"
 	}
@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "03964DBBA52B3171"
 			image: "ninecraft:textures/quests/titles/mi_endgame.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:modern_industrialization:quantum_chestplate"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 8.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:modern_industrialization:quantum_circuit"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 17.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:modern_industrialization:quantum_sword"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 6.5d
-			y: 19.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:modern_industrialization:singularity"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 17.0d
-			y: 14.5d
-		}
-		{
 			height: 1.0d
+			id: "0F579CA077934D5B"
 			image: "ninecraft:textures/quests/tiers/mi_endgame_0.png"
 			rotation: 0.0d
 			width: 9.5d
@@ -66,63 +28,94 @@
 		}
 		{
 			height: 1.0d
+			id: "63E10A0BBBB34451"
 			image: "ninecraft:textures/quests/tiers/mi_endgame_1.png"
 			rotation: 0.0d
 			width: 6.5d
 			x: 2.0d
-			y: 7.0d
+			y: 7.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "5DE39BED5588686E"
+			image: "ninecraft:textures/quests/sigils/mi_endgame.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 11.0097d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "12E79435E2248C8F"
+			image: "ninecraft:textures/quests/sigils/mi_endgame.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "7BAA648ADACC0D4D"
+			image: "ninecraft:textures/quests/sigils/mi_endgame.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 16.0d
+			y: 19.25d
+		}
+		{
+			alpha: 38
+			height: 14.0d
+			id: "1BCD4AB70CDA84D0"
+			image: "ninecraft:textures/quests/sigils/mi_endgame.png"
+			order: -6
+			rotation: 0.0d
+			width: 14.0d
+			x: 5.5d
+			y: 10.125d
 		}
 	]
-	order_index: 3
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
 			id: "23605CD4BFE68AFA"
-			rewards: [
-				{
-					id: "6482D4F59C227C38"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "6482D4F59C227C38"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "2835240D2E97E3A9"
-					item: {
-						count: 1
-						id: "modern_industrialization:processing_unit"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 0.0d
-			y: 2.5d
+			tasks: [{
+				count: 2L
+				id: "2835240D2E97E3A9"
+				item: { count: 1, id: "modern_industrialization:processing_unit" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["23605CD4BFE68AFA"]
 			id: "1ADE747E27779F6A"
-			rewards: [
-				{
-					id: "5CEB8C3DABE0C436"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7EA4494CA67BA6DF"
-					item: {
-						count: 1
-						id: "modern_industrialization:qubit"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 0.0d
+			rewards: [{
+				id: "5CEB8C3DABE0C436"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7EA4494CA67BA6DF"
+				item: { count: 1, id: "modern_industrialization:qubit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7644F5C399530A78"]
@@ -133,233 +126,176 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			tasks: [
 				{
-					id: "47261CB62FE53EA0"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_circuit"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["1DFCC8A4CACEB02C", "1EF9E15230B92E02"]
-			id: "14C5C4B8F9C600E2"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "0FB990FF42911F25"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "12184708EB5D35EA"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_machine_hull"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["23605CD4BFE68AFA"]
-			id: "1529CE6694656A30"
-			rewards: [
-				{
-					id: "3E04E259E5CD8093"
+					id: "1A8F048490AE2EA5"
 					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
-			tasks: [
-				{
-					id: "328CFF812096E124"
-					item: {
-						count: 1
-						id: "modern_industrialization:superconductor_cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
-			y: 1.5d
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "47261CB62FE53EA0"
+				item: { count: 1, id: "modern_industrialization:quantum_circuit" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["14C5C4B8F9C600E2"]
+			dependencies: [
+				"1DFCC8A4CACEB02C"
+				"1EF9E15230B92E02"
+			]
+			hide_dependency_lines: true
+			id: "14C5C4B8F9C600E2"
+			rewards: [{
+				id: "0FB990FF42911F25"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12184708EB5D35EA"
+				item: { count: 1, id: "modern_industrialization:quantum_machine_hull" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["23605CD4BFE68AFA"]
+			id: "1529CE6694656A30"
+			rewards: [{
+				id: "3E04E259E5CD8093"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "328CFF812096E124"
+				item: { count: 1, id: "modern_industrialization:superconductor_cable" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["14576BBCF335C5EF"]
 			id: "11FFB50DF7AD5D6A"
-			rewards: [
-				{
-					id: "1E964BAC2A8B5F0C"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "15FF1E09996EBABA"
-					item: {
-						count: 1
-						id: "modern_industrialization:singularity"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 8.5d
+			rewards: [{
+				id: "1E964BAC2A8B5F0C"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15FF1E09996EBABA"
+				item: { count: 1, id: "modern_industrialization:singularity" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["23605CD4BFE68AFA"]
 			id: "1EF9E15230B92E02"
-			rewards: [
-				{
-					id: "194BB58D9F24E4F2"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "18EED53E4FA9CBB9"
-					item: {
-						count: 1
-						id: "modern_industrialization:helium_3_bucket"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 3.5d
+			rewards: [{
+				id: "194BB58D9F24E4F2"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "18EED53E4FA9CBB9"
+				item: { count: 1, id: "modern_industrialization:helium_3_bucket" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["23605CD4BFE68AFA"]
+			hide_dependency_lines: true
 			id: "3F35A0F56B75A1D0"
 			optional: true
-			rewards: [
-				{
-					id: "167B777784DBDB91"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2764F466DBFC94BB"
-					item: {
-						count: 1
-						id: "modern_industrialization:tritium_bucket"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 5.0d
+			rewards: [{
+				id: "167B777784DBDB91"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2764F466DBFC94BB"
+				item: { count: 1, id: "modern_industrialization:tritium_bucket" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.5d
 		}
 		{
 			dependencies: ["14C5C4B8F9C600E2"]
 			id: "1DC18187A5A31F0D"
-			rewards: [
-				{
-					id: "1DD46991E116C77B"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1DD46991E116C77B"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "12F8E30032B9B662"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_upgrade"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 10.5d
+			tasks: [{
+				id: "12F8E30032B9B662"
+				item: { count: 1, id: "modern_industrialization:quantum_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["14C5C4B8F9C600E2"]
 			id: "102FB667A4784D30"
-			rewards: [
-				{
-					id: "12877F797E8340E7"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "153D99A2C13A4B57"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_helmet"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 12.0d
+			rewards: [{
+				id: "12877F797E8340E7"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "153D99A2C13A4B57"
+				item: { count: 1, id: "modern_industrialization:quantum_helmet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["102FB667A4784D30"]
 			id: "77AF4598B4C8C6A9"
-			rewards: [
-				{
-					id: "12C0C7B65222BDE6"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11FD4598D6C26EFE"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_chestplate"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 13.0d
+			rewards: [{
+				id: "12C0C7B65222BDE6"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11FD4598D6C26EFE"
+				item: { count: 1, id: "modern_industrialization:quantum_chestplate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["77AF4598B4C8C6A9"]
 			id: "183104511C4C1C11"
-			rewards: [
-				{
-					id: "67C59BF5FEB6335C"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5CF67F311F67B1B0"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_leggings"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 13.0d
+			rewards: [{
+				id: "67C59BF5FEB6335C"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CF67F311F67B1B0"
+				item: { count: 1, id: "modern_industrialization:quantum_leggings" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["183104511C4C1C11"]
@@ -370,137 +306,102 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "1806C2C3289C1081"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_boots"
-					}
-					type: "item"
+					id: "132256B5AF56A308"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 10.0d
-			y: 13.0d
+			tasks: [{
+				id: "1806C2C3289C1081"
+				item: { count: 1, id: "modern_industrialization:quantum_boots" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["14C5C4B8F9C600E2"]
 			id: "1D6A75489A917CFA"
-			rewards: [
-				{
-					id: "1070E447B14CAC4E"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1070E447B14CAC4E"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "605F72DCFB13B3E4"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_sword"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 14.0d
+			tasks: [{
+				id: "605F72DCFB13B3E4"
+				item: { count: 1, id: "modern_industrialization:quantum_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.25d
 		}
 		{
 			dependencies: ["1ADE747E27779F6A"]
 			id: "7644F5C399530A78"
-			rewards: [
-				{
-					id: "1E4F4719CFDFD662"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "59C66EA0155EFBF5"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_circuit_board"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1E4F4719CFDFD662"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59C66EA0155EFBF5"
+				item: { count: 1, id: "modern_industrialization:quantum_circuit_board" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1529CE6694656A30"]
 			id: "5C2633FAF48624F7"
-			rewards: [
-				{
-					id: "1BF3473621895174"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "354734D5A42567AF"
-					item: {
-						count: 1
-						id: "modern_industrialization:superconductor_energy_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 2.5d
+			rewards: [{
+				id: "1BF3473621895174"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "354734D5A42567AF"
+				item: { count: 1, id: "modern_industrialization:superconductor_energy_input_hatch" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["14C5C4B8F9C600E2"]
 			id: "2FC3CA3B9588AD66"
-			rewards: [
-				{
-					id: "1E516AD44BFF1B49"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4E0E8DC39D0BF694"
-					item: {
-						count: 1
-						id: "modern_industrialization:highly_advanced_item_input_hatch"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 15.5d
+			rewards: [{
+				id: "1E516AD44BFF1B49"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E0E8DC39D0BF694"
+				item: { count: 1, id: "modern_industrialization:highly_advanced_item_input_hatch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.75d
 		}
 		{
-			dependencies: ["11FFB50DF7AD5D6A"]
+			dependencies: ["14C5C4B8F9C600E2"]
 			id: "14576BBCF335C5EF"
 			optional: true
-			rewards: [
-				{
-					id: "145E2F2EFEABED46"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "06BAD8AABEE2441B"
-					item: {
-						count: 1
-						id: "modern_industrialization:nuke"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 9.5d
+			rewards: [{
+				id: "145E2F2EFEABED46"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "06BAD8AABEE2441B"
+				item: { count: 1, id: "modern_industrialization:nuke" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.75d
 		}
 		{
 			dependencies: [
@@ -510,61 +411,44 @@
 				"2FC3CA3B9588AD66"
 				"5C2633FAF48624F7"
 			]
-			id: "166A13E0722E4972"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "15E7472B76102D50"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			id: "166A13E0722E4972"
+			rewards: [{
+				id: "15E7472B76102D50"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "6D9B056032CB3875"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_helmet"
-					}
+					item: { count: 1, id: "modern_industrialization:quantum_helmet" }
 					type: "item"
 				}
 				{
 					id: "17FEB134D271F76D"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_chestplate"
-					}
+					item: { count: 1, id: "modern_industrialization:quantum_chestplate" }
 					type: "item"
 				}
 				{
 					id: "30AA5625E625F434"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_leggings"
-					}
+					item: { count: 1, id: "modern_industrialization:quantum_leggings" }
 					type: "item"
 				}
 				{
 					id: "0F87D581E59DBE8B"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_boots"
-					}
+					item: { count: 1, id: "modern_industrialization:quantum_boots" }
 					type: "item"
 				}
 				{
 					id: "12E6C91F39C7258B"
-					item: {
-						count: 1
-						id: "modern_industrialization:quantum_sword"
-					}
+					item: { count: 1, id: "modern_industrialization:quantum_sword" }
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: 8.0d
+			x: 10.5d
+			y: 14.75d
 		}
 		{
 			icon: {
@@ -576,12 +460,10 @@
 			id: "40FDA8A9FADEA158"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "7E52692D30987B9B"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "7E52692D30987B9B"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

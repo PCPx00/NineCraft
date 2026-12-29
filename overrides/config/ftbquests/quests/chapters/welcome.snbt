@@ -13,146 +13,128 @@
 	images: [
 		{
 			height: 3.0d
+			id: "5A55B87C75959E8B"
 			image: "ninecraft:textures/quests/titles/welcome.png"
 			rotation: 0.0d
 			width: 17.25d
-			x: 0.0d
+			x: 7.625d
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:minecraft:amethyst_cluster"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 3.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:minecraft:ender_eye"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 19.5d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:minecraft:enchanted_book"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 8.0d
-			y: 9.0d
-		}
-		{
-			height: 4.5d
+			height: 6.5d
+			id: "3DC7734E6A962289"
 			image: "ninecraft:textures/quests/banner.png"
 			rotation: 0.0d
-			width: 8.0d
-			x: 0.0d
-			y: -7.5d
+			width: 11.2d
+			x: 7.625d
+			y: -9.75d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "3211601EEB5F7C12"
+			image: "ninecraft:textures/quests/sigils/welcome.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 4.7273d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "598244FA8647D83C"
+			image: "ninecraft:textures/quests/sigils/welcome.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			alpha: 38
+			height: 10.0d
+			id: "1EA67575D2CFCF1D"
+			image: "ninecraft:textures/quests/sigils/welcome.png"
+			order: -6
+			rotation: 0.0d
+			width: 10.0d
+			x: 7.0d
+			y: 4.0d
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [{
+		id: "1E63B53DF3B529BF"
+		linked_quest: "335B2FD40FE15906"
+		x: 18.5d
+		y: -2.0d
+	}]
 	quests: [
 		{
 			id: "17C5A7EAE1285CF9"
-			rewards: [
-				{
-					id: "1F08C7AA7118D3BC"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1F08C7AA7118D3BC"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1B72D96BF0872C67"
-					item: {
-						count: 1
-						id: "minecraft:crafting_table"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 2.5d
+			tasks: [{
+				id: "1B72D96BF0872C67"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["17C5A7EAE1285CF9"]
 			id: "22EB1F42A10865C9"
-			rewards: [
-				{
-					id: "1C2BAB4DEF1B3547"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1FF066000A014395"
-					item: {
-						count: 1
-						id: "minecraft:book"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 2.5d
+			rewards: [{
+				id: "1C2BAB4DEF1B3547"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FF066000A014395"
+				item: { count: 1, id: "minecraft:book" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["22EB1F42A10865C9"]
 			id: "1F973064EABB2CE9"
-			rewards: [
-				{
-					id: "12BACA2DE8C83D91"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1E50602FCD39C774"
-					item: {
-						count: 1
-						id: "minecraft:compass"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.5d
+			rewards: [{
+				id: "12BACA2DE8C83D91"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E50602FCD39C774"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22EB1F42A10865C9"]
 			id: "5439CB8BD18979AD"
-			rewards: [
-				{
-					id: "174073A004852B1D"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1727ABAA9FCDA6BD"
-					item: {
-						count: 1
-						id: "minecraft:white_bed"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "174073A004852B1D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1727ABAA9FCDA6BD"
+				item: { count: 1, id: "minecraft:white_bed" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5439CB8BD18979AD"]
@@ -173,19 +155,14 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "2D8040075BC7C5C1"
-					item: {
-						count: 1
-						id: "minecraft:oak_fence"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 7.5d
-			y: 0.0d
+			tasks: [{
+				count: 16L
+				id: "2D8040075BC7C5C1"
+				item: { count: 1, id: "minecraft:oak_fence" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["22EB1F42A10865C9"]
@@ -206,215 +183,159 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "501F970E7792B8F3"
-					item: {
-						count: 1
-						id: "minecraft:chest"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 4.5d
+			tasks: [{
+				id: "501F970E7792B8F3"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["19BE4CB03764EAF7"]
 			id: "12A47C8D2F696610"
-			rewards: [
-				{
-					id: "1F8CD1050B4C960E"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			tasks: [
-				{
-					id: "6D88A517A83B81D3"
-					item: {
-						count: 1
-						id: "minecraft:coal"
-					}
-					type: "item"
-					count: 32L
-				}
-			]
-			x: 7.5d
-			y: 3.5d
+			rewards: [{
+				id: "1F8CD1050B4C960E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 32L
+				id: "6D88A517A83B81D3"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["19BE4CB03764EAF7"]
 			id: "1C59C0E12A88BC5D"
 			optional: true
-			rewards: [
-				{
-					id: "584204844517F3B2"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "293620FD39F1EF36"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:backpack"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
+			rewards: [{
+				id: "584204844517F3B2"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "293620FD39F1EF36"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 5.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["15C92925388BFC18"]
 			id: "54B753C744A6B228"
 			optional: true
-			rewards: [
-				{
-					id: "169D24BF9C93871A"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1E97C074FB1132AC"
-					item: {
-						count: 1
-						id: "waystones:waystone"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 0.0d
+			rewards: [{
+				id: "169D24BF9C93871A"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E97C074FB1132AC"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5439CB8BD18979AD"]
 			id: "14502B5FB961713B"
 			optional: true
-			rewards: [
-				{
-					id: "1DCDCC2C3EBB2087"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "17C3161729E7E956"
-					item: {
-						count: 1
-						id: "minecraft:torch"
-					}
-					type: "item"
-					count: 64L
-				}
-			]
-			x: 7.5d
-			y: 2.0d
+			rewards: [{
+				id: "1DCDCC2C3EBB2087"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 64L
+				id: "17C3161729E7E956"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["14502B5FB961713B"]
 			id: "3124B53467C7565A"
-			rewards: [
-				{
-					id: "1B9A1A2E71536649"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1789977318B1F98D"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 10.0d
-			y: 2.0d
+			rewards: [{
+				id: "1B9A1A2E71536649"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "1789977318B1F98D"
+				item: { count: 1, id: "minecraft:lantern" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["54B753C744A6B228"]
 			id: "16AD19EF8944F264"
 			optional: true
-			rewards: [
-				{
-					id: "1E011A88C2E45B0B"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1CDF7EE7D13140DB"
-					item: {
-						count: 1
-						id: "waystones:warp_plate"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 12.5d
-			y: 0.0d
+			rewards: [{
+				id: "1E011A88C2E45B0B"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "1CDF7EE7D13140DB"
+				item: { count: 1, id: "waystones:warp_plate" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1C59C0E12A88BC5D"]
 			id: "10F0C4142CE0DBD5"
 			optional: true
-			rewards: [
-				{
-					id: "5FF65B9D0643FD8D"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2F3DEE3E47791F26"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:upgrade_base"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
+			rewards: [{
+				id: "5FF65B9D0643FD8D"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F3DEE3E47791F26"
+				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+				type: "item"
+			}]
+			x: 7.0d
 			y: 5.5d
 		}
 		{
-			dependencies: ["1F973064EABB2CE9", "15C92925388BFC18", "12A47C8D2F696610"]
-			id: "1D9C19627F3EDDE9"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "16D2780EE88A3C0F"
-					type: "xp_levels"
-					xp_levels: 7
-				}
+			dependencies: [
+				"1F973064EABB2CE9"
+				"15C92925388BFC18"
+				"12A47C8D2F696610"
 			]
+			hide_dependency_lines: true
+			id: "1D9C19627F3EDDE9"
+			rewards: [{
+				id: "16D2780EE88A3C0F"
+				type: "xp_levels"
+				xp_levels: 7
+			}]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "249D59CDF35F1811"
-					item: {
-						count: 1
-						id: "minecraft:oak_sapling"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 15.5d
-			y: 3.0d
+			tasks: [{
+				count: 4L
+				id: "249D59CDF35F1811"
+				item: { count: 1, id: "minecraft:oak_sapling" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -426,12 +347,10 @@
 			id: "1ED8E5EDC6C4109D"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "24A7C27D95904564"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "24A7C27D95904564"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

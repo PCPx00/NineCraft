@@ -2,179 +2,184 @@
 	quest.0140E8787E204CC0.quest_desc: [
 		"More still."
 		""
-		"§e§lHow to complete:§r Craft or make Enchanted Spell Book and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Enchanted Spell Book. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.0140E8787E204CC0.title: "Diamond Spellbook"
+	quest.0140E8787E204CC0.title: "§dDiamond Spellbook"
 	quest.036C16BFE726A839.quest_desc: [
 		"Craft your own scrolls from ink, paper and a focus item."
 		""
-		"§e§lHow to complete:§r Craft or make Scroll Forge and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Scroll Forge. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.036C16BFE726A839.title: "Scroll Forge"
+	quest.036C16BFE726A839.title: "§dScroll Forge"
 	quest.08851CC5C710E9D8.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Blood Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Blood Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.08851CC5C710E9D8.title: "Blood Rune"
+	quest.08851CC5C710E9D8.title: "§dBlood Rune"
 	quest.10208A16CAB45A6C.quest_desc: [
-		"Scrolls turn up in dungeon loot too. Read one to cast it once, or put it in your book."
+		"Read one to cast it once, or put it in your book."
 		""
-		"§e§lHow to complete:§r Craft or make Scroll and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Scroll. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.10208A16CAB45A6C.title: "Spell Scrolls"
+	quest.10208A16CAB45A6C.quest_subtitle: "Scrolls turn up in dungeon loot too."
+	quest.10208A16CAB45A6C.title: "§dSpell Scrolls"
 	quest.10DD536A42CBEB0F.quest_desc: [
 		"A rare metal found deep underground."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Mithril Ingot and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Mithril Ingot."
 	]
-	quest.10DD536A42CBEB0F.title: "Mithril"
+	quest.10DD536A42CBEB0F.title: "§dMithril"
 	quest.112679A0E4DD1773.quest_desc: [
 		"A basic mage armor."
 		""
-		"§e§lHow to complete:§r Craft or make Wizard Robes and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Wizard Robes. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.112679A0E4DD1773.title: "Wizard Robes"
+	quest.112679A0E4DD1773.title: "§dWizard Robes"
 	quest.12133B8A96274448.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Fire Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Fire Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.12133B8A96274448.title: "Fire Rune"
+	quest.12133B8A96274448.title: "§dFire Rune"
 	quest.1233F58D5487692E.quest_desc: [
 		"A spellbook with a few slots."
 		""
-		"§e§lHow to complete:§r Craft or make Ironbound Tome and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ironbound Tome. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1233F58D5487692E.title: "Iron Spellbook"
+	quest.1233F58D5487692E.title: "§dIron Spellbook"
 	quest.123BC2DE7FC2EE50.quest_desc: [
-		"§eHow to add a spell:§r put your spellbook and a scroll in the Inscription Table. The spell moves into the book. Press the spell hotkey (default §eR§r) to open the spell wheel and cast."
+		"The spell moves into the book. Press the spell hotkey (default §eR§r) to open the spell wheel and cast."
 		""
-		"§e§lHow to complete:§r Craft or make Inscription Table and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Inscription Table. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.123BC2DE7FC2EE50.title: "Inscription Table"
+	quest.123BC2DE7FC2EE50.quest_subtitle: "§eHow to add a spell:§r put your spellbook and a scroll in the Inscription Table."
+	quest.123BC2DE7FC2EE50.title: "§dInscription Table"
 	quest.139FC0ED43651747.quest_desc: [
 		"Each school has its own set of mage armor."
 		""
-		"§e§lHow to complete:§r Craft or make Cryomancer Coat and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Cryomancer Coat. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.139FC0ED43651747.title: "School Armor"
+	quest.139FC0ED43651747.title: "§dSchool Armor"
 	quest.1407719FCD15AEC2.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Uncommon Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Uncommon Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1407719FCD15AEC2.title: "Uncommon Ink"
+	quest.1407719FCD15AEC2.title: "§dUncommon Ink"
 	quest.143B18A894BC779E.quest_desc: [
 		"Boost a school of magic on your armor."
 		""
-		"§e§lHow to complete:§r Craft or make Fire Upgrade Orb and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Fire Upgrade Orb. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.143B18A894BC779E.title: "Upgrade Orbs"
+	quest.143B18A894BC779E.title: "§dUpgrade Orbs"
 	quest.14F5376E8B7AA2ED.quest_desc: [
 		"Netherite book, netherite mage armor and legendary ink."
 		""
-		"§e§lHow to complete:§r Craft or make Ancient Codex, Netherite Battlemage Robes and Legendary Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r netherite mage armor makes spellcasting much safer."
+		""
+		"§e§lHow to complete:§r Craft Ancient Codex, Netherite Battlemage Robes and Legendary Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.14F5376E8B7AA2ED.title: "Archmage of Iron"
+	quest.14F5376E8B7AA2ED.title: "§dArchmage of Iron"
 	quest.15A9CB9CE8FAE2FF.quest_desc: [
 		"The base for elemental runes."
 		""
-		"§e§lHow to complete:§r Craft or make Blank Runestone and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Blank Runestone. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15A9CB9CE8FAE2FF.title: "Blank Rune"
+	quest.15A9CB9CE8FAE2FF.title: "§dBlank Rune"
 	quest.15FFC3A3746ECD2E.quest_desc: [
 		"Brew potions, elixirs and inks."
 		""
-		"§e§lHow to complete:§r Craft or make Alchemist Cauldron and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Alchemist Cauldron. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.15FFC3A3746ECD2E.title: "Alchemist Cauldron"
+	quest.15FFC3A3746ECD2E.title: "§dAlchemist Cauldron"
 	quest.168A356E521FDDEB.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Holy Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Holy Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.168A356E521FDDEB.title: "Holy Rune"
+	quest.168A356E521FDDEB.title: "§dHoly Rune"
 	quest.1809CA0FE0E8A202.quest_desc: [
 		"Top-tier mage armor."
 		""
-		"§e§lHow to complete:§r Craft or make Netherite Battlemage Robes and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Netherite Battlemage Robes. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1809CA0FE0E8A202.title: "Netherite Mage Armor"
+	quest.1809CA0FE0E8A202.title: "§dNetherite Mage Armor"
 	quest.18CA9A3553BD6BD0.quest_desc: [
 		"All The Wizard Gear makes top mage armor from the special metals."
 		""
-		"§e§lHow to complete:§r Craft or make Allthemodium Mage Chestplate and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Allthemodium Mage Chestplate. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.18CA9A3553BD6BD0.title: "Allthemodium Mage Armor"
+	quest.18CA9A3553BD6BD0.title: "§dAllthemodium Mage Armor"
 	quest.18CF1D4B245F643A.quest_desc: [
 		"Upgrade scrolls and imbue weapons with spells."
 		""
-		"§e§lHow to complete:§r Craft or make Arcane Anvil and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Arcane Anvil. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.18CF1D4B245F643A.title: "Arcane Anvil"
+	quest.18CF1D4B245F643A.title: "§dArcane Anvil"
 	quest.193BE693AB49A705.quest_desc: [
 		"Weapons with a spell built in."
 		""
-		"§e§lHow to complete:§r Craft or make Boreal Blade and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Boreal Blade. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.193BE693AB49A705.title: "Spell Blades"
+	quest.193BE693AB49A705.title: "§dSpell Blades"
 	quest.19C1C9C0190BE7FB.quest_desc: [
 		"The Dead King's prize."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Dead King Phylactery and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Dead King Phylactery."
 	]
-	quest.19C1C9C0190BE7FB.title: "Phylactery"
+	quest.19C1C9C0190BE7FB.title: "§dPhylactery"
 	quest.19F1075A91CCFE33.quest_desc: [
 		"More slots."
 		""
-		"§e§lHow to complete:§r Craft or make Apprentice's Spell Book and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Apprentice's Spell Book. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.19F1075A91CCFE33.title: "Gold Spellbook"
+	quest.19F1075A91CCFE33.title: "§dGold Spellbook"
 	quest.1A49B935A7B4AEA4.quest_desc: [
 		"Used in mage armor."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Arcane Cloth and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Arcane Cloth. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A49B935A7B4AEA4.title: "Magic Cloth"
+	quest.1A49B935A7B4AEA4.title: "§dMagic Cloth"
 	quest.1BB80F4C454C2FBE.quest_desc: [
 		"Boosts fire spells."
 		""
-		"§e§lHow to complete:§r Craft or make Pyromancer Robe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Pyromancer Robe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1BB80F4C454C2FBE.title: "Pyromancer Armor"
+	quest.1BB80F4C454C2FBE.title: "§dPyromancer Armor"
 	quest.1C0AADC12D28BE24.quest_desc: [
 		"Iron's Spells 'n Spellbooks gives you a spellbook full of ready-made spells, from fireballs to summoning. Spells come as scrolls you slot into your book."
 		""
 		"§eThe path:§r get a spellbook, put scrolls in it at the Inscription Table, find better scrolls in loot and craft them with ink at the Scroll Forge. Later, craft school armor and fight the big bosses. Grab a few books first."
 		""
-		"§e§lHow to complete:§r Craft or make 3 x Book and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 3 x Book. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1C0AADC12D28BE24.title: "Spells and Scrolls"
+	quest.1C0AADC12D28BE24.title: "§dSpells and Scrolls"
 	quest.1CCF823EE19C62D6.quest_desc: [
 		"Staffs boost spell power when held."
 		""
-		"§e§lHow to complete:§r Craft or make Graybeard Staff and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Graybeard Staff. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1CCF823EE19C62D6.title: "Staffs"
+	quest.1CCF823EE19C62D6.title: "§dStaffs"
 	quest.1DCD4C3118317432.quest_desc: [
-		"Craft scrolls with ink. Rarer ink makes stronger scrolls."
+		"Rarer ink makes stronger scrolls."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Common Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Common Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DCD4C3118317432.title: "Ink"
+	quest.1DCD4C3118317432.quest_subtitle: "Craft scrolls with ink."
+	quest.1DCD4C3118317432.title: "§dInk"
 	quest.1FE92C6692EEA0FA.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Rare Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Rare Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1FE92C6692EEA0FA.title: "Rare Ink"
+	quest.1FE92C6692EEA0FA.title: "§dRare Ink"
 	quest.23F46870A41C0687.quest_desc: [
 		"A magic crafting material from dungeons and mobs."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 8 x Arcane Essence and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot 8 x Arcane Essence."
 	]
-	quest.23F46870A41C0687.title: "Arcane Essence"
+	quest.23F46870A41C0687.title: "§dArcane Essence"
 	quest.3597BAAFD7BAEC8B.quest_desc: [
 		"For the strongest spells."
 		""
-		"§e§lHow to complete:§r Craft or make Legendary Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Legendary Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3597BAAFD7BAEC8B.title: "Legendary Ink"
+	quest.3597BAAFD7BAEC8B.title: "§dLegendary Ink"
 	quest.381CCBCBBC9068A3.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Nature Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Nature Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.381CCBCBBC9068A3.title: "Nature Rune"
+	quest.381CCBCBBC9068A3.title: "§dNature Rune"
 	quest.3C8748ECE325F31E.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -187,75 +192,81 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.3C8748ECE325F31E.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.3C8748ECE325F31E.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.3C8748ECE325F31E.title: "§dNine Craft§r - Quest Book Notice"
 	quest.3FEC4FAA7EEC0757.quest_desc: [
 		"For high-level spells."
 		""
-		"§e§lHow to complete:§r Craft or make Epic Ink and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Epic Ink. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3FEC4FAA7EEC0757.title: "Epic Ink"
+	quest.3FEC4FAA7EEC0757.title: "§dEpic Ink"
 	quest.476CA083638EA7A2.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Lightning Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Lightning Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.476CA083638EA7A2.title: "Lightning Rune"
+	quest.476CA083638EA7A2.title: "§dLightning Rune"
 	quest.4956BFCB404066B5.quest_desc: [
 		"Brew powerful elixirs in the cauldron."
 		""
-		"§e§lHow to complete:§r Craft or make Evasion Elixir and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Evasion Elixir. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4956BFCB404066B5.title: "Elixirs"
+	quest.4956BFCB404066B5.title: "§dElixirs"
 	quest.511FBFD91A360391.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Evocation Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Evocation Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.511FBFD91A360391.title: "Evocation Rune"
+	quest.511FBFD91A360391.title: "§dEvocation Rune"
 	quest.5FA698E45A2C40E3.quest_desc: [
 		"Deep underground, rare."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Raw Mithril and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Raw Mithril."
 	]
-	quest.5FA698E45A2C40E3.title: "Raw Mithril"
+	quest.5FA698E45A2C40E3.title: "§dRaw Mithril"
 	quest.600D873470A76A0F.quest_desc: [
 		"Boosts holy spells."
 		""
-		"§e§lHow to complete:§r Craft or make Priest Robes and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Priest Robes. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.600D873470A76A0F.title: "Priest Armor"
+	quest.600D873470A76A0F.title: "§dPriest Armor"
 	quest.62506D6BB4F5759E.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Ender Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ender Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.62506D6BB4F5759E.title: "Ender Rune"
+	quest.62506D6BB4F5759E.title: "§dEnder Rune"
 	quest.654108A53BBA7865.quest_desc: [
 		"A powerful book with lots of slots."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Dragonskin Spell Book and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Dragonskin Spell Book."
 	]
-	quest.654108A53BBA7865.title: "Dragonskin Spellbook"
+	quest.654108A53BBA7865.title: "§dDragonskin Spellbook"
 	quest.663109C90E880AC5.quest_desc: [
 		"The base for school upgrade orbs."
 		""
-		"§e§lHow to complete:§r Craft or make Empty Upgrade Orb and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Empty Upgrade Orb. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.663109C90E880AC5.title: "Upgrade Orb"
+	quest.663109C90E880AC5.title: "§dUpgrade Orb"
 	quest.697B7F53EFF89F42.quest_desc: [
 		"Boosts lightning spells."
 		""
-		"§e§lHow to complete:§r Craft or make Electromancer Robe and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Electromancer Robe. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.697B7F53EFF89F42.title: "Electromancer Armor"
+	quest.697B7F53EFF89F42.title: "§dElectromancer Armor"
 	quest.6FBF526025F4F3E7.quest_desc: [
 		"The best crafted book."
 		""
-		"§e§lHow to complete:§r Craft or make Ancient Codex and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r the netherite book holds the strongest iron spells."
+		""
+		"§e§lHow to complete:§r Craft Ancient Codex. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.6FBF526025F4F3E7.title: "Netherite Spellbook"
+	quest.6FBF526025F4F3E7.title: "§dNetherite Spellbook"
 	quest.7BA3F8D898A505B3.quest_desc: [
 		"A crowned undead boss in a haunted crypt."
 		""
-		"§e§lHow to complete:§r Kill The Dead King. The quest completes on its own as soon as you do it."
+		"§eWhy it matters:§r he is the first test of your spellcasting before the netherite book."
+		""
+		"§cBoss tip:§r bring healing potions and food, and dodge his big attacks before you counter."
+		""
+		"§e§lHow to complete:§r Kill The Dead King."
 	]
-	quest.7BA3F8D898A505B3.title: "The Dead King"
+	quest.7BA3F8D898A505B3.title: "§dThe Dead King"
 	quest.7C2A7F03E1C82F9B.quest_desc: [
-		"§e§lHow to complete:§r Craft or make Ice Rune and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Ice Rune. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.7C2A7F03E1C82F9B.title: "Ice Rune"
+	quest.7C2A7F03E1C82F9B.title: "§dIce Rune"
 }

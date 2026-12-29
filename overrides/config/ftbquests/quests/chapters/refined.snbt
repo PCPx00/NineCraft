@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "2C6A09B68AA49DBC"
 			image: "ninecraft:textures/quests/titles/refined.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:refinedstorage:controller"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 11.5d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:refinedstorage:disk_drive"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 27.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:refinedstorage:grid"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 11.5d
-			y: 26.5d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:refinedstorage:autocrafter"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 27.0d
-			y: 22.0d
-		}
-		{
 			height: 1.0d
+			id: "7056FDC928CC07CA"
 			image: "ninecraft:textures/quests/tiers/refined_0.png"
 			rotation: 0.0d
 			width: 9.5d
@@ -66,19 +28,65 @@
 		}
 		{
 			height: 1.0d
+			id: "1CC847B7B56F3112"
 			image: "ninecraft:textures/quests/tiers/refined_1.png"
 			rotation: 0.0d
 			width: 9.0d
 			x: 3.25d
-			y: 4.0d
+			y: 5.25d
 		}
 		{
 			height: 1.0d
+			id: "32E81312BCFF6CC5"
 			image: "ninecraft:textures/quests/tiers/refined_2.png"
 			rotation: 0.0d
 			width: 8.5d
 			x: 3.0d
-			y: 14.5d
+			y: 18.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "7A0225BE04103C77"
+			image: "ninecraft:textures/quests/sigils/refined.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 12.9513d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "36CE022072B9CD6A"
+			image: "ninecraft:textures/quests/sigils/refined.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "7C75184353DA7A86"
+			image: "ninecraft:textures/quests/sigils/refined.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 22.5d
+			y: 24.0d
+		}
+		{
+			alpha: 38
+			height: 16.0d
+			id: "78A9801D17BE0FF2"
+			image: "ninecraft:textures/quests/sigils/refined.png"
+			order: -6
+			rotation: 0.0d
+			width: 16.0d
+			x: 8.75d
+			y: 12.5d
 		}
 	]
 	order_index: 1
@@ -113,140 +121,104 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1991BBEF42944470"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 0.0d
+			tasks: [{
+				count: 16L
+				id: "1991BBEF42944470"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 0.5d
 			y: 1.0d
 		}
 		{
 			dependencies: ["7FFE358FD81292D4"]
 			id: "79CA677152BB5E5D"
-			rewards: [
-				{
-					id: "1AD1030FEB8445ED"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1A9B748118A9F774"
-					item: {
-						count: 1
-						id: "refinedstorage:quartz_enriched_iron"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
+			rewards: [{
+				id: "1AD1030FEB8445ED"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1A9B748118A9F774"
+				item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }
+				type: "item"
+			}]
+			x: 3.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["79CA677152BB5E5D"]
 			id: "15B0AA43682FF0BB"
-			rewards: [
-				{
-					id: "11B0B851D8322EFC"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "127C4AAF7D68AB56"
-					item: {
-						count: 1
-						id: "refinedstorage:machine_casing"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.5d
+			rewards: [{
+				id: "11B0B851D8322EFC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "127C4AAF7D68AB56"
+				item: { count: 1, id: "refinedstorage:machine_casing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["63818474F4CDE9F7"]
 			id: "118911D676CE2BC8"
-			rewards: [
-				{
-					id: "128CA2C2788F4EC5"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "05FD4BAFB9D7B7CB"
-					item: {
-						count: 1
-						id: "refinedstorage:basic_processor"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 1.5d
+			rewards: [{
+				id: "128CA2C2788F4EC5"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "05FD4BAFB9D7B7CB"
+				item: { count: 1, id: "refinedstorage:basic_processor" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["118911D676CE2BC8"]
 			id: "16638A2C369E1490"
-			rewards: [
-				{
-					id: "1BF481BED7EBF452"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "67AFF7587F23E294"
-					item: {
-						count: 1
-						id: "refinedstorage:improved_processor"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 1.5d
+			rewards: [{
+				id: "1BF481BED7EBF452"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67AFF7587F23E294"
+				item: { count: 1, id: "refinedstorage:improved_processor" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["16638A2C369E1490"]
 			id: "5A17E8B10B60F4EE"
-			rewards: [
-				{
-					id: "127EEA89DB351B9A"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1B98B906B33A5A64"
-					item: {
-						count: 1
-						id: "refinedstorage:advanced_processor"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 0.5d
+			rewards: [{
+				id: "127EEA89DB351B9A"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B98B906B33A5A64"
+				item: { count: 1, id: "refinedstorage:advanced_processor" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["15B0AA43682FF0BB", "5A17E8B10B60F4EE", "34936E119C964A44"]
-			id: "4018CA7C094245D4"
+			dependencies: [
+				"15B0AA43682FF0BB"
+				"5A17E8B10B60F4EE"
+				"34936E119C964A44"
+			]
 			hide_dependency_lines: true
+			id: "4018CA7C094245D4"
 			rewards: [
 				{
 					id: "3F60BE63D20ADF2B"
@@ -265,204 +237,143 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "66B96B264E42E186"
-					item: {
-						count: 1
-						id: "refinedstorage:controller"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 10.0d
+			tasks: [{
+				id: "66B96B264E42E186"
+				item: { count: 1, id: "refinedstorage:controller" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 9.75d
 		}
 		{
 			dependencies: ["4018CA7C094245D4"]
-			id: "2EBD1FF8EBD765B7"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "52195D326DD90AB0"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "12F540D87CBB7BB3"
-					item: {
-						count: 1
-						id: "refinedstorage:cable"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
+			id: "2EBD1FF8EBD765B7"
+			rewards: [{
+				id: "52195D326DD90AB0"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "12F540D87CBB7BB3"
+				item: { count: 1, id: "refinedstorage:cable" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 19.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["4018CA7C094245D4"]
 			id: "7755CE14F25AAC46"
-			rewards: [
-				{
-					id: "3FC6117D2A4F0AAF"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6B60DC720CCE5589"
-					item: {
-						count: 1
-						id: "refinedstorage:grid"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.5d
+			rewards: [{
+				id: "3FC6117D2A4F0AAF"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B60DC720CCE5589"
+				item: { count: 1, id: "refinedstorage:grid" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 13.75d
 		}
 		{
 			dependencies: ["7755CE14F25AAC46"]
 			id: "17F5BF79403598EB"
-			rewards: [
-				{
-					id: "1A990D5936183AE1"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1971B7890B5C9898"
-					item: {
-						count: 1
-						id: "refinedstorage:crafting_grid"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 5.5d
+			rewards: [{
+				id: "1A990D5936183AE1"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1971B7890B5C9898"
+				item: { count: 1, id: "refinedstorage:crafting_grid" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 15.75d
 		}
 		{
 			dependencies: ["4018CA7C094245D4"]
 			id: "1DBB5A4EF4C89BDF"
-			rewards: [
-				{
-					id: "2D33F3D56803B33D"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "274366C560F68EC3"
-					item: {
-						count: 1
-						id: "refinedstorage:disk_drive"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 10.0d
+			rewards: [{
+				id: "2D33F3D56803B33D"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "274366C560F68EC3"
+				item: { count: 1, id: "refinedstorage:disk_drive" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["1DBB5A4EF4C89BDF"]
 			id: "5FD5B23BBC170BFF"
-			rewards: [
-				{
-					id: "70BD588C48933502"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "116524D2C07A56DF"
-					item: {
-						count: 1
-						id: "refinedstorage:storage_housing"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "70BD588C48933502"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "116524D2C07A56DF"
+				item: { count: 1, id: "refinedstorage:storage_housing" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 11.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["5FD5B23BBC170BFF"]
 			id: "1A101FCC660004EF"
-			rewards: [
-				{
-					id: "7BB67D2F84DE788B"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7B51221865E9C660"
-					item: {
-						count: 1
-						id: "refinedstorage:1k_storage_part"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 9.5d
+			rewards: [{
+				id: "7BB67D2F84DE788B"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B51221865E9C660"
+				item: { count: 1, id: "refinedstorage:1k_storage_part" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["1A101FCC660004EF"]
 			id: "1540E485286B9A3A"
-			rewards: [
-				{
-					id: "62D317A9E40042F5"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "10D502E3834C4B91"
-					item: {
-						count: 1
-						id: "refinedstorage:4k_storage_part"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 10.0d
+			rewards: [{
+				id: "62D317A9E40042F5"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10D502E3834C4B91"
+				item: { count: 1, id: "refinedstorage:4k_storage_part" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["1540E485286B9A3A"]
 			id: "6F293A731A22AE92"
-			rewards: [
-				{
-					id: "1D8034EBC2DBEAD0"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1EB7DFE60D2DF554"
-					item: {
-						count: 1
-						id: "refinedstorage:16k_storage_part"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 9.0d
+			rewards: [{
+				id: "1D8034EBC2DBEAD0"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EB7DFE60D2DF554"
+				item: { count: 1, id: "refinedstorage:16k_storage_part" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 9.75d
 		}
 		{
 			dependencies: ["6F293A731A22AE92"]
@@ -473,232 +384,169 @@
 					table_id: 1597714221544942633L
 					type: "random"
 				}
+				{
+					id: "18681EB740044AED"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "180E2D4CF99615A3"
-					item: {
-						count: 1
-						id: "refinedstorage:64k_storage_part"
-					}
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: 9.5d
+			tasks: [{
+				id: "180E2D4CF99615A3"
+				item: { count: 1, id: "refinedstorage:64k_storage_part" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 9.75d
 		}
 		{
 			dependencies: ["5FD5B23BBC170BFF"]
 			id: "0E969C7CD43EF4C9"
 			optional: true
-			rewards: [
-				{
-					id: "5ABCCFB4ADB1464C"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "0EBDDE7E616CDF86"
-					item: {
-						count: 1
-						id: "refinedstorage:64b_fluid_storage_part"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 11.5d
+			rewards: [{
+				id: "5ABCCFB4ADB1464C"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0EBDDE7E616CDF86"
+				item: { count: 1, id: "refinedstorage:64b_fluid_storage_part" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.75d
 		}
 		{
 			dependencies: ["2EBD1FF8EBD765B7"]
 			id: "36ACCACC264C4DBE"
-			rewards: [
-				{
-					id: "1ECAC23F47F85C02"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "141222DE491D712A"
-					item: {
-						count: 1
-						id: "refinedstorage:importer"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 16.0d
+			rewards: [{
+				id: "1ECAC23F47F85C02"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "141222DE491D712A"
+				item: { count: 1, id: "refinedstorage:importer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["2EBD1FF8EBD765B7"]
 			id: "1DB551A6A54CE7A2"
-			rewards: [
-				{
-					id: "29AEC85BB4A1E60B"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "07ADB0CC3322F033"
-					item: {
-						count: 1
-						id: "refinedstorage:exporter"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 17.5d
+			rewards: [{
+				id: "29AEC85BB4A1E60B"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "07ADB0CC3322F033"
+				item: { count: 1, id: "refinedstorage:exporter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 24.5d
 		}
 		{
 			dependencies: ["2EBD1FF8EBD765B7"]
 			id: "09CEBF5E6DA71633"
-			rewards: [
-				{
-					id: "14895B47103589D6"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6CC26846338724C1"
-					item: {
-						count: 1
-						id: "refinedstorage:external_storage"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 19.5d
+			rewards: [{
+				id: "14895B47103589D6"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6CC26846338724C1"
+				item: { count: 1, id: "refinedstorage:external_storage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["16638A2C369E1490"]
 			id: "34936E119C964A44"
-			rewards: [
-				{
-					id: "166108D8CF2A5E28"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1097F3B0F53B08D2"
-					item: {
-						count: 1
-						id: "refinedstorage:pattern"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 15.0d
-			y: 2.0d
+			rewards: [{
+				id: "166108D8CF2A5E28"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1097F3B0F53B08D2"
+				item: { count: 1, id: "refinedstorage:pattern" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7755CE14F25AAC46"]
 			id: "1277A87A46EE765C"
-			rewards: [
-				{
-					id: "187B11B905E89ED7"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2877206EE9BDDC93"
-					item: {
-						count: 1
-						id: "refinedstorage:pattern_grid"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 7.5d
+			rewards: [{
+				id: "187B11B905E89ED7"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2877206EE9BDDC93"
+				item: { count: 1, id: "refinedstorage:pattern_grid" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 13.75d
 		}
 		{
 			dependencies: ["1277A87A46EE765C"]
 			id: "1C484751688795DD"
-			rewards: [
-				{
-					id: "11DB9C3875A15526"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "11DB9C3875A15526"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "1CC5A865E3E1AA3E"
-					item: {
-						count: 1
-						id: "refinedstorage:autocrafter"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 7.0d
+			tasks: [{
+				id: "1CC5A865E3E1AA3E"
+				item: { count: 1, id: "refinedstorage:autocrafter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 13.75d
 		}
 		{
 			dependencies: ["1C484751688795DD"]
 			id: "1231A369A020A786"
 			optional: true
-			rewards: [
-				{
-					id: "6F416B7AB97EA978"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5F831B01A8C719EE"
-					item: {
-						count: 1
-						id: "cabletiers:elite_importer"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 6.5d
+			rewards: [{
+				id: "6F416B7AB97EA978"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F831B01A8C719EE"
+				item: { count: 1, id: "cabletiers:elite_importer" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 13.75d
 		}
 		{
 			dependencies: ["5A17E8B10B60F4EE"]
 			id: "05A3F398F855E655"
-			rewards: [
-				{
-					id: "6CE8BC34EF7E7641"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1CB457599336D702"
-					item: {
-						count: 1
-						id: "refinedstorage:wireless_transmitter"
-					}
-					type: "item"
-				}
-			]
-			x: 17.5d
+			rewards: [{
+				id: "6CE8BC34EF7E7641"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CB457599336D702"
+				item: { count: 1, id: "refinedstorage:wireless_transmitter" }
+				type: "item"
+			}]
+			x: 15.0d
 			y: 1.0d
 		}
 		{
@@ -710,114 +558,86 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "01E318D7DF048AAF"
-					item: {
-						count: 1
-						id: "refinedstorage:wireless_grid"
-					}
-					type: "item"
+					id: "1BC6AD6A978335A7"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 20.0d
-			y: 0.0d
+			tasks: [{
+				id: "01E318D7DF048AAF"
+				item: { count: 1, id: "refinedstorage:wireless_grid" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1C484751688795DD"]
 			id: "1CA55D5CBE5C7A43"
 			optional: true
-			rewards: [
-				{
-					id: "150FCA85BDA693A6"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "02D2221C1B630D67"
-					item: {
-						count: 1
-						id: "refinedstorage:autocrafting_monitor"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 8.0d
+			rewards: [{
+				id: "150FCA85BDA693A6"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "02D2221C1B630D67"
+				item: { count: 1, id: "refinedstorage:autocrafting_monitor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.25d
 		}
 		{
 			dependencies: ["1872124FE3354D96"]
 			id: "63818474F4CDE9F7"
-			rewards: [
-				{
-					id: "3C24FCCC93900F33"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6D9878462C055D22"
-					item: {
-						count: 1
-						id: "refinedstorage:raw_basic_processor"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 1.5d
+			rewards: [{
+				id: "3C24FCCC93900F33"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D9878462C055D22"
+				item: { count: 1, id: "refinedstorage:raw_basic_processor" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["79CA677152BB5E5D"]
 			id: "1872124FE3354D96"
-			rewards: [
-				{
-					id: "632D43A5FA0059E7"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1D053DCB41D4D76C"
-					item: {
-						count: 1
-						id: "refinedstorage:processor_binding"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
+			rewards: [{
+				id: "632D43A5FA0059E7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "1D053DCB41D4D76C"
+				item: { count: 1, id: "refinedstorage:processor_binding" }
+				type: "item"
+			}]
 			x: 5.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["36ACCACC264C4DBE"]
 			id: "1FCFF05FB7D6A66C"
-			rewards: [
-				{
-					id: "1CB20D972C072B06"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5A0E5F72B31213CC"
-					item: {
-						count: 1
-						id: "refinedstorage:speed_upgrade"
-					}
-					type: "item"
-					count: 2L
-				}
-			]
-			x: 5.0d
-			y: 17.0d
+			rewards: [{
+				id: "1CB20D972C072B06"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "5A0E5F72B31213CC"
+				item: { count: 1, id: "refinedstorage:speed_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["1FCFF05FB7D6A66C"]
@@ -828,230 +648,170 @@
 					table_id: 3087784268654967924L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "181E416BF046CFC0"
-					item: {
-						count: 1
-						id: "refinedstorage:stack_upgrade"
-					}
-					type: "item"
+					id: "161A43C6352C2709"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 7.5d
-			y: 17.0d
+			tasks: [{
+				id: "181E416BF046CFC0"
+				item: { count: 1, id: "refinedstorage:stack_upgrade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["1DB551A6A54CE7A2"]
 			id: "1ED0690D242EDCAC"
-			rewards: [
-				{
-					id: "22CF9FA4640C1D11"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "139A2D0213EE4E51"
-					item: {
-						count: 1
-						id: "refinedstorage:regulator_upgrade"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 18.5d
+			rewards: [{
+				id: "22CF9FA4640C1D11"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "139A2D0213EE4E51"
+				item: { count: 1, id: "refinedstorage:regulator_upgrade" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 24.5d
 		}
 		{
 			dependencies: ["2EBD1FF8EBD765B7"]
+			hide_dependency_lines: true
 			id: "1EFE2D58D0E00727"
-			rewards: [
-				{
-					id: "6B25FCC1DC9B69B2"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "55FF5700EE85E98A"
-					item: {
-						count: 1
-						id: "refinedstorage:constructor"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 21.0d
+			rewards: [{
+				id: "6B25FCC1DC9B69B2"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "55FF5700EE85E98A"
+				item: { count: 1, id: "refinedstorage:constructor" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 20.5d
 		}
 		{
 			dependencies: ["2EBD1FF8EBD765B7"]
+			hide_dependency_lines: true
 			id: "11E754AA53F5B489"
-			rewards: [
-				{
-					id: "77038D70DD0A9639"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11BFC375AFA80491"
-					item: {
-						count: 1
-						id: "refinedstorage:destructor"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "77038D70DD0A9639"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11BFC375AFA80491"
+				item: { count: 1, id: "refinedstorage:destructor" }
+				type: "item"
+			}]
 			x: 2.5d
-			y: 23.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["1DBB5A4EF4C89BDF"]
 			id: "6800177D2C6855A6"
 			optional: true
-			rewards: [
-				{
-					id: "55B51FEA6A7F81E9"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1BBBB9FE90724BD7"
-					item: {
-						count: 1
-						id: "refinedstorage:disk_interface"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 12.5d
+			rewards: [{
+				id: "55B51FEA6A7F81E9"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BBBB9FE90724BD7"
+				item: { count: 1, id: "refinedstorage:disk_interface" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.75d
 		}
 		{
 			dependencies: ["7755CE14F25AAC46"]
+			hide_dependency_lines: true
 			id: "639F9BE91C3A77AA"
-			rewards: [
-				{
-					id: "1FEBF2589D867885"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "43531F5629B1D70C"
-					item: {
-						count: 1
-						id: "refinedstorage:storage_monitor"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 9.0d
+			rewards: [{
+				id: "1FEBF2589D867885"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43531F5629B1D70C"
+				item: { count: 1, id: "refinedstorage:storage_monitor" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 15.75d
 		}
 		{
 			dependencies: ["4018CA7C094245D4"]
 			id: "6FD6B1AA8BD43499"
 			optional: true
-			rewards: [
-				{
-					id: "4ED19596CB70D6C4"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DF01FDB8B686257"
-					item: {
-						count: 1
-						id: "refinedstorage:security_manager"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 12.0d
+			rewards: [{
+				id: "4ED19596CB70D6C4"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DF01FDB8B686257"
+				item: { count: 1, id: "refinedstorage:security_manager" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.25d
 		}
 		{
 			dependencies: ["1540E485286B9A3A"]
 			id: "13E67F626F85DCA4"
-			rewards: [
-				{
-					id: "754A337F7CDAADA2"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "183C47D15B4F48B6"
-					item: {
-						count: 1
-						id: "refinedstorage:portable_grid"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 10.5d
+			rewards: [{
+				id: "754A337F7CDAADA2"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "183C47D15B4F48B6"
+				item: { count: 1, id: "refinedstorage:portable_grid" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 11.75d
 		}
 		{
 			dependencies: ["05A3F398F855E655"]
 			id: "4A64430A8278BACB"
 			optional: true
-			rewards: [
-				{
-					id: "1E7AB609F2A7AC7D"
-					table_id: 3087784268654967924L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5D4BE249532F3C8A"
-					item: {
-						count: 1
-						id: "refinedstorage:network_transmitter"
-					}
-					type: "item"
-				}
-			]
-			x: 20.0d
-			y: 2.0d
+			rewards: [{
+				id: "1E7AB609F2A7AC7D"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D4BE249532F3C8A"
+				item: { count: 1, id: "refinedstorage:network_transmitter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1231A369A020A786"]
 			id: "1BB03551F5460D68"
 			optional: true
-			rewards: [
-				{
-					id: "13DD64A21668218F"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "13AE8BCB629624EA"
-					item: {
-						count: 1
-						id: "cabletiers:mega_importer"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 6.5d
+			rewards: [{
+				id: "13DD64A21668218F"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13AE8BCB629624EA"
+				item: { count: 1, id: "cabletiers:mega_importer" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 13.75d
 		}
 		{
 			dependencies: [
@@ -1062,55 +822,41 @@
 				"36ACCACC264C4DBE"
 				"09CEBF5E6DA71633"
 			]
-			id: "5B88925F0B6A6FB4"
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "245FA08FFBDE7F03"
-					table_id: 1597714221544942633L
-					type: "random"
-				}
-			]
+			id: "5B88925F0B6A6FB4"
+			rewards: [{
+				id: "245FA08FFBDE7F03"
+				table_id: 1597714221544942633L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "1A463BABCFFE1F22"
-					item: {
-						count: 1
-						id: "refinedstorage:controller"
-					}
+					item: { count: 1, id: "refinedstorage:controller" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "1378DA77647B6DD7"
-					item: {
-						count: 1
-						id: "refinedstorage:autocrafter"
-					}
+					item: { count: 1, id: "refinedstorage:autocrafter" }
 					type: "item"
-					count: 4L
 				}
 				{
-					id: "59D1364B02C301C1"
-					item: {
-						count: 1
-						id: "refinedstorage:64k_storage_part"
-					}
-					type: "item"
 					count: 4L
+					id: "59D1364B02C301C1"
+					item: { count: 1, id: "refinedstorage:64k_storage_part" }
+					type: "item"
 				}
 				{
 					id: "579F4FD150207D14"
-					item: {
-						count: 1
-						id: "refinedstorage:wireless_grid"
-					}
+					item: { count: 1, id: "refinedstorage:wireless_grid" }
 					type: "item"
 				}
 			]
-			x: 23.0d
-			y: 11.5d
+			x: 8.5d
+			y: 22.5d
 		}
 		{
 			icon: {
@@ -1122,12 +868,10 @@
 			id: "512856F604CEE6C7"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "422834D81FADD967"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "422834D81FADD967"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

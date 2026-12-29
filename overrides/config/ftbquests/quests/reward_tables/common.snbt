@@ -342,14 +342,7 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "75C7D038B57E5345"
-			item: {
-				count: 1
-				id: "artifacts:whoopee_cushion"
-			}
-			weight: 1.0f
-		}
+		{ id: "75C7D038B57E5345", item: { components: { "relics:data": { abilities: { abilities: { push: { stats: { chance: { initialQuality: 8 }, cloud_spawn_chance: { }, cooldown: { initialQuality: 10 }, distance: { initialQuality: 2 }, paralysis_duration: { }, paralysis_radius: { initialQuality: 6 }, retaliation_chance: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:whoopee_cushion" } }
 	]
 	use_title: true
 }

@@ -241,14 +241,7 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "1960BC866F8C5480"
-			item: {
-				count: 1
-				id: "ars_nouveau:archmage_spell_book"
-			}
-			weight: 1.0f
-		}
+		{ id: "1960BC866F8C5480", item: { count: 1, id: "ars_nouveau:archmage_spell_book" } }
 		{
 			id: "1DB09279B44DD4F0"
 			item: {
@@ -275,14 +268,7 @@
 			}
 			weight: 3.0f
 		}
-		{
-			id: "1FE142BEF562CF8C"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:netherite_backpack"
-			}
-			weight: 1.0f
-		}
+		{ id: "1FE142BEF562CF8C", item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" } }
 		{
 			id: "0A633C12F0E675C2"
 			item: {
@@ -299,30 +285,9 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "170164F28A6411F6"
-			item: {
-				count: 1
-				id: "artifacts:bunny_hoppers"
-			}
-			weight: 1.0f
-		}
-		{
-			id: "1DE113368083239B"
-			item: {
-				count: 1
-				id: "artifacts:digging_claws"
-			}
-			weight: 1.0f
-		}
-		{
-			id: "1B65AFB6969665FE"
-			item: {
-				count: 1
-				id: "relics:ring_of_the_seven_deadly_sins"
-			}
-			weight: 1.0f
-		}
+		{ id: "170164F28A6411F6", item: { components: { "relics:data": { abilities: { abilities: { jump: { stats: { duration: { initialQuality: 9 }, impact_damage_bonus: { initialQuality: 1 }, repel_radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:bunny_hoppers" } }
+		{ id: "1DE113368083239B", item: { components: { "relics:data": { abilities: { abilities: { digging: { stats: { bare_hands_speed: { initialQuality: 10 }, momentum_per_block: { initialQuality: 7 }, momentum_window: { initialQuality: 7 }, speed: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "artifacts:digging_claws" } }
+		{ id: "1B65AFB6969665FE", item: { components: { "relics:data": { abilities: { abilities: { envy: { stats: { incoming_damage_multiplier: { initialQuality: 2 }, outgoing_damage_multiplier: { initialQuality: 9 } } }, gluttony: { stats: { early_multiplier: { initialQuality: 10 }, late_multiplier: { initialQuality: 5 } } }, greed: { stats: { chance: { initialQuality: 3 }, looting: { initialQuality: 8 }, luck: { initialQuality: 9 } } }, lust: { stats: { amount: { initialQuality: 3 }, time: { initialQuality: 2 } } }, pride: { stats: { multiplier: { initialQuality: 5 } } }, sloth: { stats: { speed: { initialQuality: 8 }, time: { initialQuality: 5 } } }, wrath: { stats: { early_multiplier: { initialQuality: 3 }, late_multiplier: { initialQuality: 5 }, window: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" } }
 		{
 			count: 4
 			id: "1D0E6331ADE5F28C"
@@ -332,14 +297,7 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "35C8157367429614"
-			item: {
-				count: 1
-				id: "industrialforegoing:infinity_charger"
-			}
-			weight: 1.0f
-		}
+		{ id: "35C8157367429614", item: { count: 1, id: "industrialforegoing:infinity_charger" } }
 		{
 			id: "785C595A8C76296F"
 			item: {
@@ -357,14 +315,7 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "56C1C363DF40E3CA"
-			item: {
-				count: 1
-				id: "grimpipes:soulforged_upgrade"
-			}
-			weight: 1.0f
-		}
+		{ id: "56C1C363DF40E3CA", item: { count: 1, id: "grimpipes:soulforged_upgrade" } }
 		{
 			count: 2
 			id: "10E44720E2176BC8"
@@ -374,22 +325,8 @@
 			}
 			weight: 2.0f
 		}
-		{
-			id: "29AEFB1895AD5C8D"
-			item: {
-				count: 1
-				id: "grimstorage:storage_cell_1m"
-			}
-			weight: 1.0f
-		}
-		{
-			id: "73C322C3565C5077"
-			item: {
-				count: 1
-				id: "grimsoul:soul_steel"
-			}
-			weight: 1.0f
-		}
+		{ id: "29AEFB1895AD5C8D", item: { count: 1, id: "grimstorage:storage_cell_1m" } }
+		{ id: "73C322C3565C5077", item: { count: 1, id: "grimsoul:soul_steel" } }
 	]
 	use_title: true
 }

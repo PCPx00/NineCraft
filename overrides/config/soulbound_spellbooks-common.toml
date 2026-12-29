@@ -1,0 +1,236 @@
+#Soul Sand Valleys in new Nether terrain: few, whole and vast. The other biomes share the ground between them.
+#Also works on Nether Expansion's mosaic. Restart after changing.
+[valleys]
+	#Blocks from one valley to the next, more or less. Larger is rarer.
+	# Default: 6000
+	# Range: 800 ~ 30000
+	blocksApart = 6000
+	#Blocks across a common valley, at most a little under half of blocksApart. 0 leaves the biomes as the game lays them.
+	# Default: 2200
+	# Range: 0 ~ 9000
+	size = 2200
+
+[violetSpilits]
+	#Chance that a rare ruin generates a second violet Spilit. The first is guaranteed.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	secondChance = 0.05
+	#Range multiplier of violet Spilits: sight, pursuit and strike.
+	# Default: 1.5
+	# Range: 0.5 ~ 3.0
+	rangeMultiplier = 1.5
+
+[theAbyss]
+	#Share of the Soul Sand Valleys that have the Abyss under them, in new terrain. 0 leaves none, and the supreme rites lose their ingredients.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	share = 0.7
+
+[abyssTide]
+	#Chance that the abyss rises in a night, once somebody has been down there, and corrupts hostile creatures near the
+	#players in every dimension until dawn. 0 disables it.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	nightChance = 0.0
+
+[theEntangled]
+	#Share of natural The Entangled spawns that are corrupted.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	corruptedChance = 0.15
+
+[soulRaven]
+	#Chance that a Soul Sand Valley chunk with fossil bones generates a nest with a pair. 0 disables it.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	nestChance = 0.05
+	#Share of natural pairs that are corrupted.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	corruptedChance = 0.12
+	#Lets a pair settle, now and then, on fossils of valleys that were explored before 0.50.
+	settleOldValleys = true
+	#Lets a wild raven that lost its nest weave another one on a bone (also needs mobGriefing).
+	rebuildNests = true
+	#Whether wild pairs attack players who come too close to the nest.
+	territorial = true
+	#Distance to the nest, in blocks, at which they attack. They watch from twice as far.
+	# Default: 8.0
+	# Range: 2.0 ~ 24.0
+	territory = 8.0
+	#How far from the nest they fly.
+	# Default: 40
+	# Range: 16 ~ 96
+	habitat = 40
+	#Seconds until eggs under a parent hatch. Eggs left alone, or in land nobody is near, take twice as long.
+	# Default: 240
+	# Range: 10 ~ 72000
+	warmthSeconds = 240
+	#Seconds between the broods of a wild pair.
+	# Default: 1200
+	# Range: 60 ~ 720000
+	broodSeconds = 1200
+	#Seconds until a chick is grown.
+	# Default: 1200
+	# Range: 10 ~ 72000
+	growthSeconds = 1200
+	#Seconds until a wild nest that lost a raven receives another, with nobody near. 0 disables it.
+	# Default: 3600
+	# Range: 0 ~ 720000
+	returnSeconds = 3600
+
+[soulGroves]
+	#Soul Groves in new Soul Sand Valley terrain.
+	enabled = true
+	#Share of the valley's ground they cover, from 0 to 1. The rest stays open.
+	# Default: 0.32
+	# Range: 0.0 ~ 1.0
+	coverage = 0.32
+	#How close the trees stand, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	treeDensity = 1.0
+	#Sprouts, buds, pods and vines, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	plantDensity = 1.0
+	#Chance that a tree of either kind of grove is made with a raven's nest.
+	# Default: 0.025
+	# Range: 0.0 ~ 1.0
+	nestChance = 0.025
+
+[guardianGate]
+	#The gate of the Guardian asks for three lost names (trial, riddle and lake) before it takes the key.
+	needsNames = true
+
+[guardian]
+	#How much harder the Guardian is to bring down for each challenger after the first, up to eight. 0.4 is 40%; 0 keeps him the same for any group.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	strengthPerPlayer = 0.4
+
+[ruinChests]
+	#How often the chests of the ruins also hold something that another mod adds to the chests of the game, relative to the default. 0 disables it.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	findsOfOtherMods = 1.0
+
+[soulLakes]
+	#Chance that a chunk of new Soul Sand Valley terrain tries to lay a Soul Lake. 0 disables them.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	chance = 0.8
+
+[boneForests]
+	#Share of the valley's ground, from 0 to 1, where the bones of giants stand. 0 disables them.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	coverage = 0.15
+	#Chance that a high place of those bones is made with a raven's nest.
+	# Default: 0.09
+	# Range: 0.0 ~ 1.0
+	nestChance = 0.09
+
+[valleyFlora]
+	#Grass, flowers, fungi, shrubs and moss on the bones in new Soul Sand Valley terrain, relative to the default. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	plants = 1.0
+	#Buried bones and funerary stones, relative to the default. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	remains = 1.0
+	#Essence Crystals, relative to the default. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	crystals = 1.0
+	#Roots, vines, moss and fungi on the walls and roofs of new Soul Sand Valley terrain, relative to the default. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	wallsAndRoofs = 1.0
+	#Roots, chains, webs, moss and fungi on the walls and roofs of new ruins, relative to the default. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	ruinWallsAndRoofs = 1.0
+
+[corruptedSoulGroves]
+	#Corrupted Soul Groves in new Soul Sand Valley terrain.
+	enabled = true
+	#Share of the valley's ground they cover, from 0 to 1.
+	# Default: 0.09
+	# Range: 0.0 ~ 1.0
+	coverage = 0.09
+	#How close the trees stand, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	treeDensity = 1.0
+	#Sprouts, buds, pods and vines, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	plantDensity = 1.0
+	#Share of ravens and The Entangled that are corrupted in the heart of these groves.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	corruptedCreatures = 0.8
+
+[soulcapGroves]
+	#Share of new Soul Sand Valley terrain, from 0 to 1, where giant mushrooms may stand. Soul Groves keep their own ground. 0 disables them.
+	# Default: 0.21
+	# Range: 0.0 ~ 1.0
+	share = 0.21
+	#The same for the corrupted ones.
+	# Default: 0.07
+	# Range: 0.0 ~ 1.0
+	corruptedCoverage = 0.07
+	#How many clusters of giants stand there, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	giantDensity = 1.0
+	#Small mushrooms, their rings and hyphae, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	plantDensity = 1.0
+	#How many Funglings are born with new terrain, in their hamlets and on their own, relative to the default.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	soulcapFamilies = 1.0
+	#Spawn weights of the Fungling and of the corrupted one inside their groves. 0 stops them.
+	# Default: 30
+	# Range: 0 ~ 1000
+	soulcapWeight = 30
+	# Default: 40
+	# Range: 0 ~ 1000
+	corruptedSoulcapWeight = 40
+
+[soulJar]
+	#Doses of Glacial Essence a Soul Jar holds.
+	# Default: 8
+	# Range: 1 ~ 64
+	capacity = 8
+	#Seconds a dose keeps a field lit.
+	# Default: 60
+	# Range: 5 ~ 3600
+	secondsPerDose = 60
+	#Radius of the standing fields, in blocks, around the altar.
+	# Default: 48.0
+	# Range: 16.0 ~ 64.0
+	fieldReach = 48.0
+
+[valleySets]
+	# Default: 0.1
+	# Range: 0.0 ~ 0.5
+	twoPieceBonus = 0.1
+	# Default: 0.15
+	# Range: 0.0 ~ 0.5
+	dimensionalStep = 0.15
+	# Default: 0.12
+	# Range: 0.0 ~ 0.5
+	comboDamage = 0.12
+	# Default: 12
+	# Range: 0 ~ 100
+	markedKillMana = 12
+	staffEffects = true
+
+[deathMirror]
+	#Whether damage from other players is remembered and retaliated against by the Death Mirror.
+	affectPlayers = false

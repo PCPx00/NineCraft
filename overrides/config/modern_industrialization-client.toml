@@ -17,6 +17,8 @@
 	# Default: 32
 	# Range: > 0
 	maxMultiblockHighlightOverlayRange = 32
+	#Show block information when looking at the hologram display of a multiblock.
+	multiblockTooltipOverlay = true
 	#Enable connected textures between machines that have the same casing. (Requires a suitable resource pack)
 	interMachineConnectedTextures = false
 

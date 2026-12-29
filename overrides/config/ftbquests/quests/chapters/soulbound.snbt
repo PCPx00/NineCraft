@@ -1,0 +1,1749 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "soulbound"
+	group: "5088679F40EF8933"
+	icon: {
+		components: {
+			"irons_spellbooks:spell_container": {
+				data: [ ]
+				maxSpells: 6
+				mustEquip: 1b
+				spellWheel: 1b
+			}
+		}
+		id: "soulbound_spellbooks:codex_of_departed_souls"
+	}
+	id: "125072A513A1BAC0"
+	images: [
+		{
+			height: 3.0d
+			id: "33E6AA6BB0F5EFEA"
+			image: "ninecraft:textures/quests/titles/soulbound.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			id: "1FFC989458979449"
+			image: "ninecraft:textures/quests/tiers/soulbound_0.png"
+			rotation: 0.0d
+			width: 15.0d
+			x: 6.25d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			id: "1FA7EFC2CE1DA206"
+			image: "ninecraft:textures/quests/tiers/soulbound_1.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: 10.25d
+		}
+		{
+			height: 2.0d
+			id: "194BB366031A97CF"
+			image: "ninecraft:textures/quests/tiers/soulbound_2.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.25d
+			y: 19.5d
+		}
+		{
+			height: 2.0d
+			id: "388045CDBE1DB009"
+			image: "ninecraft:textures/quests/tiers/soulbound_3.png"
+			rotation: 0.0d
+			width: 13.0d
+			x: 5.25d
+			y: 25.75d
+		}
+		{
+			height: 2.0d
+			id: "727186F0EB2FA036"
+			image: "ninecraft:textures/quests/tiers/soulbound_4.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: 37.0d
+		}
+		{
+			height: 2.0d
+			id: "55CD09E543393FEF"
+			image: "ninecraft:textures/quests/tiers/soulbound_5.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.75d
+			y: 46.25d
+		}
+		{
+			height: 2.0d
+			id: "19D6549D31D9B5EA"
+			image: "ninecraft:textures/quests/tiers/soulbound_6.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.75d
+			y: 55.0d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "7DEEA819618BF869"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 31.25d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "752E1652479FBE35"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1DC865944A32BA68"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 17.0d
+			y: 61.5d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "1B2107367954180E"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 4.8d
+			y: 10.4167d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "5186C807CEFB9D3C"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 7.2d
+			y: 31.25d
+		}
+		{
+			alpha: 38
+			height: 15.0d
+			id: "15FE77C1EBA9922C"
+			image: "ninecraft:textures/quests/sigils/soulbound.png"
+			order: -6
+			rotation: 0.0d
+			width: 15.0d
+			x: 4.8d
+			y: 52.0833d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ninecraft:textures/quests/emblem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "794E9FEB0589EDC0"
+			invisible: true
+			shape: "octagon"
+			tasks: [{
+				id: "7D80A595AA84357F"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "795A9933DD3CF29F"
+			rewards: [
+				{
+					id: "30899E3EFFB6AA1A"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "1B0A3E78B26B2A2D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "5BC4218AF074FDD5"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				count: 3L
+				id: "3C89C6A954A79DE6"
+				item: { count: 1, id: "soulbound_spellbooks:soul_shard" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["795A9933DD3CF29F"]
+			icon: {
+				id: "minecraft:soul_sand"
+			}
+			id: "397D464FFC2815F1"
+			rewards: [
+				{
+					id: "5D185D053CBF841E"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "59FCF0ED393DB3DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/echoes"
+				criterion: ""
+				icon: {
+					id: "minecraft:soul_sand"
+				}
+				id: "336032FE9C994DF0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["397D464FFC2815F1"]
+			icon: {
+				id: "soulbound_spellbooks:fossil_bone"
+			}
+			id: "542670530439CFC9"
+			rewards: [
+				{
+					id: "30BA98858AE9113E"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1020A3781DDA2A79"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/bones"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:fossil_bone"
+				}
+				id: "7D1985F835283799"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["542670530439CFC9"]
+			id: "51C1C87DE283977D"
+			rewards: [{
+				id: "7343CE7D9DD54FD7"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 32L
+				id: "39F2BDEFE9A1BD4A"
+				item: { count: 1, id: "soulbound_spellbooks:mournslate" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["397D464FFC2815F1"]
+			icon: {
+				id: "soulbound_spellbooks:soul_water_bucket"
+			}
+			id: "3DA00A6B4673139A"
+			rewards: [
+				{
+					id: "7DAFF0E4CD2A6621"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "78AAD54B54032775"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/soul_lake"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_water_bucket"
+				}
+				id: "12A8CBBBF3FCF9B6"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DA00A6B4673139A"]
+			id: "1F3C57E7D5891782"
+			rewards: [{
+				id: "7B074E6AF1451FAC"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7EC5F964CD9AA9BE"
+				item: { count: 1, id: "soulbound_spellbooks:drowned_pearl" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DA00A6B4673139A"]
+			id: "54CB744495D29FB6"
+			rewards: [{
+				id: "5BD8B2455E461CD8"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "1A3673B7BCFF25DD"
+				item: { count: 1, id: "soulbound_spellbooks:grave_salt" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["542670530439CFC9"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "5F009283772D538F"
+			rewards: [
+				{
+					id: "54FEA21D0DFD716C"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "33E7C7E701A5051A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/great_ruins"
+				criterion: ""
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "3093961E6F9B4380"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["397D464FFC2815F1"]
+			icon: {
+				id: "soulbound_spellbooks:soul_conjurer_spawn_egg"
+			}
+			id: "770212884640678E"
+			rewards: [
+				{
+					id: "1AD3D62CD3DD42B5"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "17DB345447C8AC7E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "soulbound_spellbooks:soul_conjurer"
+				icon: {
+					id: "soulbound_spellbooks:soul_conjurer_spawn_egg"
+				}
+				id: "5E10455C8B5232CF"
+				type: "kill"
+				value: 3L
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51C1C87DE283977D"]
+			hide_dependency_lines: true
+			id: "3EFB265F8C25D5B8"
+			rewards: [
+				{
+					id: "3E9BE54835F004AD"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "57E6DD9335195DAE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1A3AC0665B793294"
+				item: { count: 1, id: "soulbound_spellbooks:valley_altar" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 14.75d
+		}
+		{
+			dependencies: ["3EFB265F8C25D5B8"]
+			id: "766B3C321A65C168"
+			rewards: [{
+				id: "7C96F1DA404F03D5"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "3281E9E5BED0684B"
+				item: { count: 1, id: "soulbound_spellbooks:ritual_pedestal" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 12.25d
+		}
+		{
+			dependencies: ["3EFB265F8C25D5B8"]
+			hide_dependency_lines: true
+			id: "7459F5C00F8AC95E"
+			rewards: [{
+				id: "309D0861801250C9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "5B3DEBBC75A916A7"
+				item: { count: 1, id: "soulbound_spellbooks:ancient_candles" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 12.25d
+		}
+		{
+			dependencies: ["3EFB265F8C25D5B8"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "3147B720F867BC61"
+			rewards: [
+				{
+					id: "18FE5632F18A060F"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "125AB1DE5B52A791"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/first_flame"
+				criterion: ""
+				icon: {
+					id: "minecraft:flint_and_steel"
+				}
+				id: "5CF356D0EDF9668C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["3147B720F867BC61"]
+			id: "3AC6F66ABB4D0919"
+			rewards: [{
+				id: "5C89A2F860A218AB"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "3C5B6CB9B742BB30"
+				item: { count: 1, id: "soulbound_spellbooks:spectral_cloth" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["3AC6F66ABB4D0919"]
+			id: "5367B2E3887C8EAD"
+			rewards: [{
+				id: "1FB54F0073FCF880"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "55B14E9BDFDBF46B"
+				item: { count: 1, id: "soulbound_spellbooks:spectral_alloy" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["3AC6F66ABB4D0919"]
+			id: "79913252B75BBD43"
+			rewards: [{
+				id: "3B01B0F2284A5528"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "78ED6EE6B62033FF"
+				item: { count: 1, id: "soulbound_spellbooks:soul_rune" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.75d
+		}
+		{
+			dependencies: ["79913252B75BBD43"]
+			id: "115BFA929AC15199"
+			rewards: [{
+				id: "3D94DFF800CD0F4C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34F8ED60F1BC0173"
+				item: { count: 1, id: "soulbound_spellbooks:battlemage_chestplate" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 16.75d
+		}
+		{
+			dependencies: ["115BFA929AC15199"]
+			id: "15C2E05628317F2E"
+			optional: true
+			rewards: [{
+				id: "34161D740F260D40"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3ED180832E4FE220"
+				item: { count: 1, id: "soulbound_spellbooks:soul_witch_hat" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.75d
+		}
+		{
+			dependencies: ["5367B2E3887C8EAD"]
+			id: "5965F7302319E035"
+			rewards: [{
+				id: "711E49AA43E4F136"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38FCF828CBBB4C6F"
+				item: { count: 1, id: "soulbound_spellbooks:soul_staff" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["5965F7302319E035"]
+			id: "1B82853ED29C38E7"
+			rewards: [
+				{
+					id: "77E9CC9D08FD2478"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "3C69301BEFF5661E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7FF4ADFA74B4A6DD"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 6, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "soulbound_spellbooks:codex_of_departed_souls" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 14.75d
+		}
+		{
+			dependencies: ["3EFB265F8C25D5B8"]
+			id: "18A25E87969646C8"
+			rewards: [{
+				id: "3ED5D6EB95AD57DA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D4B7EBB49CACF58"
+				item: { count: 1, id: "soulbound_spellbooks:soul_jar" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["18A25E87969646C8"]
+			icon: {
+				id: "soulbound_spellbooks:glacial_essence"
+			}
+			id: "34A4496141B1CCB4"
+			rewards: [
+				{
+					id: "3DE518DE9FB7EA60"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "5E3BBDAA60D2AC2C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/sanctuary"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:glacial_essence"
+				}
+				id: "5D3F2A3A36A29384"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["79913252B75BBD43"]
+			hide_dependency_lines: true
+			id: "51CC00320C7D0A33"
+			rewards: [{
+				id: "7E8922964AD1D9F3"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BE86739094B367A"
+				item: { components: { "relics:data": { abilities: { abilities: { bound_flame: { stats: { duration: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:soulbound_ring" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			id: "5C67B82C2C44F4A3"
+			rewards: [{
+				id: "5D084A28A849B40C"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5827366A7377DACA"
+				item: { components: { "relics:data": { abilities: { abilities: { wraith_veil: { stats: { distance: { initialQuality: 1 }, ward: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:wraith_pendant" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			id: "3BAE55FC5E821C33"
+			rewards: [{
+				id: "191D3408103D91D0"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B56E9794B2F55B4"
+				item: { components: { "relics:data": { abilities: { abilities: { reapers_tithe: { stats: { cap: { initialQuality: 6 }, ratio: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:reapers_seal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			hide_dependency_lines: true
+			id: "3CE1CEBB1830CEEF"
+			rewards: [{
+				id: "5F0A57AE000B15EA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7464E1D973250193"
+				item: { components: { "relics:data": { abilities: { abilities: { brimming_sorrow: { stats: { cap: { initialQuality: 6 } } }, weeping_drain: { stats: { ratio: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:soul_tear" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 23.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			hide_dependency_lines: true
+			id: "33738E28A2CA5DA2"
+			rewards: [{
+				id: "11B53A77E6486F4D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F5C16E55D768B60"
+				item: { components: { "relics:data": { abilities: { abilities: { temporal_siphon: { stats: { internal_cooldown: { }, reduction: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:soul_hourglass" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 23.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			hide_dependency_lines: true
+			id: "106E9E8F79AC405E"
+			rewards: [{
+				id: "50C79EDD00AFEA14"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B05D4CA8A72CC64"
+				item: { components: { "relics:data": { abilities: { abilities: { condemned_bond: { stats: { duration: { initialQuality: 3 } } }, unbreaking_shackle: { stats: { grip: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:chain_of_the_condemned" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 23.5d
+		}
+		{
+			dependencies: ["5C67B82C2C44F4A3"]
+			id: "341CFF700EE1ED3F"
+			rewards: [{
+				id: "58EEA21427A6C066"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "149E62C661F1C662"
+				item: { components: { "relics:data": { abilities: { abilities: { death_ward: { stats: { cooldown: { initialQuality: 4 }, restore: { initialQuality: 6 } } }, lingering_veil: { stats: { duration: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:spectral_moth" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["51CC00320C7D0A33"]
+			hide_dependency_lines: true
+			id: "10B89A187CACFE20"
+			rewards: [{
+				id: "13BAE459C359F85D"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34BABEBE3C0B755E"
+				item: { count: 1, id: "soulbound_spellbooks:soul_affinity_ring" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["397D464FFC2815F1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "soulbound_spellbooks:soul_raven_spawn_egg"
+			}
+			id: "52CE098A9590641E"
+			rewards: [
+				{
+					id: "503DA1CE328B209F"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3172969DB8C6AC11"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_watch"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_raven_spawn_egg"
+				}
+				id: "7C9C0FB137F99116"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 30.25d
+		}
+		{
+			dependencies: ["52CE098A9590641E"]
+			id: "1A457CC22BE5099E"
+			rewards: [{
+				id: "5AEA8E1985D483DF"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "79BEA08099E4EE9A"
+				item: { count: 1, id: "soulbound_spellbooks:raven_feather" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 32.25d
+		}
+		{
+			dependencies: ["52CE098A9590641E"]
+			id: "19E596943840DC5D"
+			rewards: [{
+				id: "34FABE2584A71132"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5B7E99C04211F064"
+				item: { count: 1, id: "soulbound_spellbooks:spectral_flesh" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 30.25d
+		}
+		{
+			dependencies: ["19E596943840DC5D"]
+			icon: {
+				id: "soulbound_spellbooks:spectral_flesh"
+			}
+			id: "18BF76D3EE0B01DB"
+			rewards: [
+				{
+					id: "1DABF9450CDF7733"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "36FDC94A18472AD1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_tame"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:spectral_flesh"
+				}
+				id: "1C419B95981865EB"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 30.25d
+		}
+		{
+			dependencies: ["18BF76D3EE0B01DB"]
+			id: "7FCC2912F9512C2B"
+			rewards: [{
+				id: "30B1CF40D3A5A542"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B6F02E610C8491B"
+				item: { count: 1, id: "soulbound_spellbooks:raven_staff" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 30.25d
+		}
+		{
+			dependencies: ["18BF76D3EE0B01DB"]
+			icon: {
+				id: "soulbound_spellbooks:raven_keeper_chestplate"
+			}
+			id: "73628BE7073199B5"
+			rewards: [
+				{
+					id: "75B0F679E0BC7ACC"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3F3344835BA7D621"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_keeper"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:raven_keeper_chestplate"
+				}
+				id: "31C94D40C0680E7B"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 32.75d
+		}
+		{
+			dependencies: ["18BF76D3EE0B01DB"]
+			icon: {
+				id: "soulbound_spellbooks:raven_nest"
+			}
+			id: "79BDC77EC93B082C"
+			rewards: [
+				{
+					id: "174C327C61BF2214"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "351FAB65C5C57E1D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_pair"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:raven_nest"
+				}
+				id: "19EF43B219B26AB0"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 27.75d
+		}
+		{
+			dependencies: ["79BDC77EC93B082C"]
+			icon: {
+				id: "soulbound_spellbooks:soul_raven_egg"
+			}
+			id: "162DC00DAD4236AC"
+			rewards: [
+				{
+					id: "72C1078B94AD43E6"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3E59295EED026635"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_hatch"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_raven_egg"
+				}
+				id: "3524BFF6DDD26A52"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 27.75d
+		}
+		{
+			dependencies: ["7FCC2912F9512C2B"]
+			icon: {
+				id: "soulbound_spellbooks:raven_feather"
+			}
+			id: "58AFA444B7F95BA0"
+			optional: true
+			rewards: [
+				{
+					id: "52DD5856F49F5096"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "71A02D9E2F002496"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/raven_oath"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:raven_feather"
+				}
+				id: "3241C310841A7CF2"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 30.25d
+		}
+		{
+			dependencies: ["542670530439CFC9"]
+			hide_dependency_lines: true
+			id: "3C93CC232233A22B"
+			rewards: [{
+				id: "78D5A830675EEB7F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CEE2A5551089035"
+				item: { count: 1, id: "soulbound_spellbooks:dormant_spilit" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 34.75d
+		}
+		{
+			dep_line_visibility: {
+				3147B720F867BC61: 0b
+			}
+			dependencies: [
+				"3C93CC232233A22B"
+				"3147B720F867BC61"
+			]
+			icon: {
+				id: "soulbound_spellbooks:soul_shard"
+			}
+			id: "7786B832B0DD7F85"
+			rewards: [
+				{
+					id: "3B9748F789367E1B"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "363212242DF3E417"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/spirit_bond"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_shard"
+				}
+				id: "74D8876459865A6A"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 34.75d
+		}
+		{
+			dependencies: ["542670530439CFC9"]
+			hide_dependency_lines: true
+			id: "19D61A42CBA903E6"
+			rewards: [{
+				id: "1E68F2F5230E9491"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CE320D34493E5C2"
+				item: { count: 1, id: "soulbound_spellbooks:name_of_the_watcher" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["19D61A42CBA903E6"]
+			icon: {
+				id: "soulbound_spellbooks:vigil_seal"
+			}
+			id: "3DEEC73B882DC425"
+			optional: true
+			rewards: [
+				{
+					id: "15BD05673A149DFA"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "5D49E4C007D332B7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/chambers"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:vigil_seal"
+				}
+				id: "544E546548BA962D"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["542670530439CFC9"]
+			hide_dependency_lines: true
+			id: "14A78DCFAD9E4995"
+			rewards: [{
+				id: "5E247D42FB3B1460"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50FE198750A11179"
+				item: { count: 1, id: "soulbound_spellbooks:name_of_the_scribe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 41.0d
+		}
+		{
+			dependencies: ["14A78DCFAD9E4995"]
+			icon: {
+				id: "soulbound_spellbooks:soul_mirror"
+			}
+			id: "75C00A42907A2F39"
+			optional: true
+			rewards: [
+				{
+					id: "56AD3CD42E3A8BBD"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "18BC4033F20DC86E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/riddles"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_mirror"
+				}
+				id: "5941C50C3FB493E9"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 41.0d
+		}
+		{
+			dependencies: ["5367B2E3887C8EAD"]
+			hide_dependency_lines: true
+			id: "382CB9B7A1F427A7"
+			rewards: [{
+				id: "19A86B6BEF4C2F18"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D960C7D6DF8CDC2"
+				item: { count: 1, id: "soulbound_spellbooks:name_of_the_ferryman" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["382CB9B7A1F427A7"]
+			id: "1CE2E4B9251C6243"
+			rewards: [{
+				id: "7EEA7D4D414E19EF"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "746B8997586B1226"
+				item: { count: 1, id: "soulbound_spellbooks:guardian_key" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["1CE2E4B9251C6243"]
+			icon: {
+				id: "soulbound_spellbooks:guardian_key"
+			}
+			id: "1A1956E43FF16D4A"
+			rewards: [
+				{
+					id: "7CA8F83E99BBAB50"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1C414D4E8271DF4E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/gate"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:guardian_key"
+				}
+				id: "3F0D895DD791BC03"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["1A1956E43FF16D4A"]
+			icon: {
+				id: "soulbound_spellbooks:soul_guardian_spawn_egg"
+			}
+			id: "344E4CBCB78699CE"
+			rewards: [
+				{
+					id: "7BA2C7D862403A7F"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "7D217CEC4F11706E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				entity: "soulbound_spellbooks:soul_guardian"
+				icon: {
+					id: "soulbound_spellbooks:soul_guardian_spawn_egg"
+				}
+				id: "5752EC0C786A6938"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 43.5d
+		}
+		{
+			dependencies: ["344E4CBCB78699CE"]
+			hide_dependency_lines: true
+			id: "161A3A9B3E78778E"
+			rewards: [{
+				id: "30016C051D0D6429"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 3L
+				id: "12D487B284AC7324"
+				item: { count: 1, id: "soulbound_spellbooks:dimensional_fragment" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["344E4CBCB78699CE"]
+			hide_dependency_lines: true
+			id: "749E820BDC992548"
+			rewards: [{
+				id: "135499173846A5C6"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "5B4241DC921EF20E"
+					item: { count: 1, id: "soulbound_spellbooks:mournslate_pillar" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5713DF439F73B9DA"
+					item: { count: 1, id: "soulbound_spellbooks:chiseled_mournslate" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7C645B1BB43596AF"
+					item: { count: 1, id: "minecraft:soul_lantern" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 52.75d
+		}
+		{
+			dependencies: ["161A3A9B3E78778E"]
+			id: "5AD083E0D4842A95"
+			rewards: [{
+				id: "7936181B53B7FBDA"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1162C92E231A5570"
+				item: { components: { "relics:data": { abilities: { abilities: { abyssal_focus: { stats: { power: { initialQuality: 5 } } }, piercing_refraction: { stats: { pierce: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:abyssal_prism" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["5AD083E0D4842A95"]
+			id: "7589C494EDF99092"
+			rewards: [{
+				id: "716314957B904E6E"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3BC70E1055AB56FF"
+				item: { count: 1, id: "soulbound_spellbooks:corrupted_soul_shard" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["7589C494EDF99092"]
+			id: "14B2AC92916970A2"
+			rewards: [{
+				id: "1A9A6B25F9FF6F75"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "700ED1C988DF79AF"
+				item: { count: 1, id: "soulbound_spellbooks:abyssal_cloth" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 48.75d
+		}
+		{
+			dependencies: ["14B2AC92916970A2"]
+			id: "1138B59204639BBA"
+			rewards: [{
+				id: "1D96842ED1B5F588"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "763ADFD8A8A0D6AD"
+				item: { count: 1, id: "soulbound_spellbooks:legacy_templar_chestplate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 50.75d
+		}
+		{
+			dependencies: ["14B2AC92916970A2"]
+			hide_dependency_lines: true
+			id: "1507F02431B7F8EB"
+			rewards: [{
+				id: "7D08C6D42FB6BDF9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B9D4EE6D4910C19"
+				item: { count: 1, id: "soulbound_spellbooks:void_staff" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 50.75d
+		}
+		{
+			dependencies: ["14B2AC92916970A2"]
+			hide_dependency_lines: true
+			id: "31DEFB3CDF7A4C1B"
+			rewards: [{
+				id: "116B19C88EBA97C9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "382233071F2F7FDE"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "soulbound_spellbooks:dimensional_severance", index: 0, level: 3, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "soulbound_spellbooks:dreaded_blade" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 50.75d
+		}
+		{
+			dependencies: ["14B2AC92916970A2"]
+			id: "500B101BF88E1E67"
+			rewards: [
+				{
+					id: "1DD6A1EB573701CB"
+					table_id: 3087784268654967924L
+					type: "random"
+				}
+				{
+					id: "1D90C6E0B7CBED8D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "362C22A635B8E21D"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "soulbound_spellbooks:testament_of_souls" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 48.75d
+		}
+		{
+			dependencies: ["5AD083E0D4842A95"]
+			id: "751575DA2129D774"
+			rewards: [{
+				id: "1CD639B781C3CE4A"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34AB9E9A926517DC"
+				item: { components: { "relics:data": { abilities: { abilities: { rift_anchor: { stats: { amplifier: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "soulbound_spellbooks:reality_fragment" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 50.75d
+		}
+		{
+			dependencies: ["751575DA2129D774"]
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								rift_anchor: {
+									stats: {
+										amplifier: {
+											initialQuality: 4
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "soulbound_spellbooks:reality_fragment"
+			}
+			id: "3F0620EE36E13BAC"
+			rewards: [
+				{
+					id: "13FE08776EACD862"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "1AAE2C9DB8FCF177"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/beyond"
+				criterion: ""
+				icon: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									rift_anchor: {
+										stats: {
+											amplifier: {
+												initialQuality: 2
+											}
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					id: "soulbound_spellbooks:reality_fragment"
+				}
+				id: "56002F7D460A4838"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 50.75d
+		}
+		{
+			dependencies: ["3F0620EE36E13BAC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "soulbound_spellbooks:soul_jar"
+			}
+			id: "31F1ADB2A5764A00"
+			rewards: [
+				{
+					id: "179AB9F0A2A6C3F8"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "3180C20639A49A51"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/passage"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:soul_jar"
+				}
+				id: "7CDA5681BB43A946"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 59.5d
+		}
+		{
+			dependencies: ["31F1ADB2A5764A00"]
+			icon: {
+				id: "soulbound_spellbooks:dimensional_fragment"
+			}
+			id: "116124BC4AA40EA3"
+			rewards: [
+				{
+					id: "364E54E453A2EEF7"
+					table_id: 1467623321632268434L
+					type: "random"
+				}
+				{
+					id: "708FD59FE05D2BCB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/abyss"
+				criterion: ""
+				icon: {
+					id: "soulbound_spellbooks:dimensional_fragment"
+				}
+				id: "1C59008F00AA5160"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 59.5d
+		}
+		{
+			dependencies: ["116124BC4AA40EA3"]
+			icon: {
+				id: "soulbound_spellbooks:dimensional_fragment"
+			}
+			id: "3F4FFCCAA7A6303B"
+			rewards: [
+				{
+					id: "5A8D79B76AEB38CB"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "164A7C8F71E3BBC3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "soulbound_spellbooks:abyss_angler"
+				icon: {
+					id: "soulbound_spellbooks:dimensional_fragment"
+				}
+				id: "57F5A44B3806A009"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 62.0d
+		}
+		{
+			dependencies: ["116124BC4AA40EA3"]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "5D80F4B727572F44"
+			rewards: [
+				{
+					id: "3E689E5C92C85B89"
+					table_id: 6126799873689625950L
+					type: "random"
+				}
+				{
+					id: "123ACA9CBC394584"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "soulbound_spellbooks:abyss_ray"
+				icon: {
+					id: "minecraft:phantom_membrane"
+				}
+				id: "7E469D3325A0F7A0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 57.0d
+		}
+		{
+			dependencies: ["116124BC4AA40EA3"]
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 12
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "soulbound_spellbooks:testament_of_souls"
+			}
+			id: "1BD0DDA295A18D50"
+			rewards: [
+				{
+					id: "52A22F5F2BD05D86"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "354E4B28FB2096FC"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/supremes"
+				criterion: ""
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					id: "soulbound_spellbooks:testament_of_souls"
+				}
+				id: "5B8C357602B748B0"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: 59.5d
+		}
+		{
+			dependencies: ["1BD0DDA295A18D50"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7F74496C59219AD9"
+			optional: true
+			rewards: [
+				{
+					id: "1284975A1AC3F8A6"
+					table_id: 1597714221544942633L
+					type: "random"
+				}
+				{
+					id: "32ABC866A1367361"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "soulbound_spellbooks:valley/mastery"
+				criterion: ""
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "77AE89FE8F337580"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 59.5d
+		}
+	]
+}

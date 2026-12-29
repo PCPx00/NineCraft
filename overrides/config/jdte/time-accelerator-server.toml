@@ -17,3 +17,23 @@
 		# Default: 1
 		# Range: 1 ~ 60
 		timeAcceleratorAccelerationDurationSeconds = 1
+
+	[jdte.clones]
+		# Default: 8
+		# Range: 1 ~ 16
+		maxClones = 8
+		# Default: 4
+		# Range: 1 ~ 16
+		maxDeployed = 4
+		# Default: 64
+		# Range: 1 ~ 4096
+		actionsPerTick = 64
+		# Default: 5
+		# Range: 0 ~ 1000
+		lifePerSecond = 5
+		# Default: 200
+		# Range: 0 ~ 100000
+		energyPerSecond = 200
+		# Default: 60
+		# Range: 1 ~ 3600
+		recallSeconds = 60

@@ -40,6 +40,8 @@ rebornEnergyConversionCoefficient = 0.0625
 	remote_placer = false
 	#quarry Default: true
 	quarry = true
+	#solid_fuel_quarry Default: true
+	solid_fuel_quarry = true
 	#adv_quarry Default: true
 	adv_quarry = true
 	#mover Default: true
@@ -72,6 +74,20 @@ rebornEnergyConversionCoefficient = 0.0625
 		breakFortuneCoefficient = 1.5874010519681996
 		#breakSilktouchCoefficient. Default: 4.000000, Min: 0.0, Max: 10000000000.0
 		breakSilktouchCoefficient = 4.0
+
+	[powerMap.solidFuelQuarry]
+		#maxEnergy. Default: 1000.000000, Min: 0.0, Max: 10000000000.0
+		maxEnergy = 1000.0
+		#generationSpeed. Default: 2.000000, Min: 0.0, Max: 10000000000.0
+		generationSpeed = 2.0
+		#makeFrame. Default: 15.000000, Min: 0.0, Max: 10000000000.0
+		makeFrame = 15.0
+		#breakBlockBase. Default: 25.000000, Min: 0.0, Max: 10000000000.0
+		breakBlockBase = 25.0
+		#breakBlockFluid. Default: 125.000000, Min: 0.0, Max: 10000000000.0
+		breakBlockFluid = 125.0
+		#moveHeadBase. Default: 1.000000, Min: 0.0, Max: 10000000000.0
+		moveHeadBase = 1.0
 
 	[powerMap.advQuarry]
 		#maxEnergy. Default: 50000.000000, Min: 0.0, Max: 10000000000.0

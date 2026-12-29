@@ -14,7 +14,7 @@
   <a href="https://www.curseforge.com/minecraft/modpacks/nine-craft"><img src="https://img.shields.io/curseforge/dt/1703220?style=for-the-badge&logo=curseforge&label=Downloads&color=8B5CF6" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=for-the-badge" alt="Minecraft 1.21.1">
   <img src="https://img.shields.io/badge/NeoForge-21.1.268-E07A2E?style=for-the-badge" alt="NeoForge 21.1.268">
-  <img src="https://img.shields.io/badge/Version-v2.7.1-A855F7?style=for-the-badge" alt="Version v2.7.1">
+  <img src="https://img.shields.io/badge/Version-v2.7.5-A855F7?style=for-the-badge" alt="Version v2.7.5">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
   <a href="../../issues/new/choose"><b>🐛 Report a Bug</b></a>
 </p>
 
-<p align="center"><img src="assets/branding/stats.gif" alt="524 mods, 50 chapters, 2,300+ quests, version 2.7.1" width="840"></p>
+<p align="center"><img src="assets/branding/stats.gif" alt="524 mods, 50 chapters, 2,300+ quests, version 2.7.5" width="840"></p>
 
 <p align="center"><img src="assets/branding/divider.gif" alt="" width="840"></p>
 
@@ -49,7 +49,7 @@ Every major system is tied together by a **fully original quest book**, so you a
 
 <p align="center"><img src="assets/branding/choose_your_path.gif" alt="Choose your path: Tech, Magic, RPG, Cozy, Food, Power" width="840"></p>
 
-> 🆕 **v2.7.1 is out!** Seven new quest chapters, including Goety, Neo Vitae, Antarchy and the Gamble chapter, plus a lot more magic and a cleaner quest book. [Read the full changelog ➜](CHANGELOG.md)
+> 🆕 **v2.7.5 is out!** Seven new quest chapters, including Goety, Neo Vitae, Antarchy and the Gamble chapter, plus a lot more magic and a cleaner quest book. [Read the full changelog ➜](CHANGELOG.md)
 
 <p align="center"><img src="assets/branding/grim_banner.gif" alt="Grim Industries" width="840"></p>
 <p align="center"><i>Three original mods, made by xTri6 for Nine Craft.</i></p>
@@ -233,10 +233,10 @@ Nine Craft works great in multiplayer with FTB Teams, FTB Chunks land claiming, 
 | [`manifest.json`](manifest.json) | CurseForge pack manifest: Minecraft/NeoForge versions and every mod file the pack installs |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in every release |
 | [`modlist.html`](modlist.html) / [`MODLIST.md`](MODLIST.md) | The full list of 524 mods with links to each project |
-| [`overrides/config/ftbquests/`](overrides/config/ftbquests) | The Nine Craft quest book, loot tables and English text |
+| [`overrides/config/ftbquests/`](overrides/config/ftbquests) | The Nine Craft quest book: 50 chapters, loot tables and English text |
 | [`overrides/kubejs/assets/ninecraft/`](overrides/kubejs/assets/ninecraft) | Chapter title art, tier labels and quest book images |
-| [`overrides/config/`](overrides/config) | Every mod config the pack ships with |
-| [`overrides/resourcepacks/`](overrides/resourcepacks) | The `9MMCraft_QuestArt` resource pack |
+| [`overrides/config/`](overrides/config) | The mod configs the pack ships with |
+| [`overrides/resourcepacks/`](overrides/resourcepacks) | Extra resource packs that ship with the pack |
 | [`assets/branding/`](assets/branding) | Logo, banners and dividers used on CurseForge and here |
 | [`assets/discord/`](assets/discord) | Server icon, server banner and channel banners for Discord |
 | [`assets/screenshots/`](assets/screenshots) | Shader screenshots for the gallery |
@@ -247,7 +247,7 @@ Nine Craft works great in multiplayer with FTB Teams, FTB Chunks land claiming, 
 
 1. Copy `overrides/config/ftbquests` and `overrides/kubejs` into your Nine Craft instance folder.
 2. In-game, open the quest book and turn on **edit mode** (the pencil button).
-3. Quest text lives in `config/ftbquests/quests/lang/en_us/`, so it's easy to translate or tweak.
+3. Quest text lives in `config/ftbquests/quests/lang/en_us.snbt`, so it's easy to translate or tweak.
 
 <p align="center"><img src="assets/branding/feedback_banner.gif" alt="Feedback and Bugs" width="840"></p>
 

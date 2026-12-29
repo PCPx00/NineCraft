@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 3.0d
+			id: "189BE6A9198D7675"
 			image: "ninecraft:textures/quests/titles/xycraft.png"
 			rotation: 0.0d
 			width: 6.0d
@@ -17,47 +18,8 @@
 			y: -4.5d
 		}
 		{
-			alpha: 70
-			height: 5.0d
-			image: "item:xycraft_world:xychorium_gem_blue"
-			order: -2
-			rotation: -12.0d
-			width: 5.0d
-			x: -5.5d
-			y: 14.0d
-		}
-		{
-			alpha: 70
-			height: 4.0d
-			image: "item:xycraft_world:xychorium_gem_red"
-			order: -2
-			rotation: 14.0d
-			width: 4.0d
-			x: 12.0d
-			y: 1.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:xycraft_world:xychorium_gem_green"
-			order: -2
-			rotation: -8.0d
-			width: 3.5d
-			x: 4.0d
-			y: 31.0d
-		}
-		{
-			alpha: 70
-			height: 3.5d
-			image: "item:xycraft_machines:fabricator"
-			order: -2
-			rotation: 10.0d
-			width: 3.5d
-			x: 12.0d
-			y: 26.5d
-		}
-		{
 			height: 1.0d
+			id: "34577C4FC55C07A3"
 			image: "ninecraft:textures/quests/tiers/xycraft_0.png"
 			rotation: 0.0d
 			width: 7.0d
@@ -66,15 +28,65 @@
 		}
 		{
 			height: 1.0d
+			id: "538FD6F24131CFE4"
 			image: "ninecraft:textures/quests/tiers/xycraft_1.png"
 			rotation: 0.0d
 			width: 6.5d
 			x: 2.0d
-			y: 12.0d
+			y: 7.0d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "1F4305B8B1CC8EE7"
+			image: "ninecraft:textures/quests/sigils/xycraft.png"
+			order: -3
+			rotation: -10.0d
+			width: 7.5d
+			x: -5.0d
+			y: 8.3208d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "5D594320C3BABBB4"
+			image: "ninecraft:textures/quests/sigils/xycraft.png"
+			order: -3
+			rotation: 12.0d
+			width: 7.5d
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			alpha: 150
+			height: 7.5d
+			id: "5A04E654C8FD0CE9"
+			image: "ninecraft:textures/quests/sigils/xycraft.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.5d
+			x: 12.0d
+			y: 14.75d
+		}
+		{
+			alpha: 38
+			height: 10.0d
+			id: "7719701E5CBA4909"
+			image: "ninecraft:textures/quests/sigils/xycraft.png"
+			order: -6
+			rotation: 0.0d
+			width: 10.0d
+			x: 3.5d
+			y: 7.625d
 		}
 	]
 	order_index: 11
-	quest_links: [ ]
+	quest_links: [{
+		id: "1115A9FD17A5E1C5"
+		linked_quest: "552DA200E2DD4FD8"
+		x: 11.0d
+		y: -2.0d
+	}]
 	quests: [
 		{
 			id: "68EB4F20CEA24E5F"
@@ -96,351 +108,266 @@
 			]
 			shape: "pentagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "19B280AB80E91E50"
-					item: {
-						count: 1
-						id: "minecraft:glowstone_dust"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 0.0d
-			y: 5.0d
+			tasks: [{
+				count: 8L
+				id: "19B280AB80E91E50"
+				item: { count: 1, id: "minecraft:glowstone_dust" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
 			id: "7F2E88A33C6D66C8"
-			rewards: [
-				{
-					id: "102351E30E34150B"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "41D81681B00734F4"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_gem_blue"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 0.0d
+			rewards: [{
+				id: "102351E30E34150B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "41D81681B00734F4"
+				item: { count: 1, id: "xycraft_world:xychorium_gem_blue" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
 			id: "1EFD4D20DF9CDFB3"
-			rewards: [
-				{
-					id: "1CA711E5E22C53F1"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "16F7C1F9A9C15376"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_gem_red"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 1.5d
+			rewards: [{
+				id: "1CA711E5E22C53F1"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "16F7C1F9A9C15376"
+				item: { count: 1, id: "xycraft_world:xychorium_gem_red" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
+			hide_dependency_lines: true
 			id: "13835EEE743A3318"
-			rewards: [
-				{
-					id: "105D9C41BEEA93F6"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6FC99E89240C395D"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_gem_green"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 3.0d
+			rewards: [{
+				id: "105D9C41BEEA93F6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "6FC99E89240C395D"
+				item: { count: 1, id: "xycraft_world:xychorium_gem_green" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 3.5d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
+			hide_dependency_lines: true
 			id: "6C3F68A2E7C58115"
-			rewards: [
-				{
-					id: "1198194B5BBFECB4"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "61BD6883C1780B90"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_gem_light"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 5.0d
+			rewards: [{
+				id: "1198194B5BBFECB4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "61BD6883C1780B90"
+				item: { count: 1, id: "xycraft_world:xychorium_gem_light" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
+			hide_dependency_lines: true
 			id: "1FC47724CF590F91"
-			rewards: [
-				{
-					id: "6E937EAAD66B4E87"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1CA2EC358425251E"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_gem_dark"
-					}
-					type: "item"
-					count: 8L
-				}
-			]
-			x: 2.5d
-			y: 7.0d
+			rewards: [{
+				id: "6E937EAAD66B4E87"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "1CA2EC358425251E"
+				item: { count: 1, id: "xycraft_world:xychorium_gem_dark" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.75d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
+			hide_dependency_lines: true
 			id: "135112838A246832"
 			optional: true
-			rewards: [
-				{
-					id: "5D182FC20D19DDB3"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5A8A7B8F3D3ADAF5"
-					item: {
-						count: 1
-						id: "xycraft_world:kivi"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
-			x: 2.5d
-			y: 8.5d
+			rewards: [{
+				id: "5D182FC20D19DDB3"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			tasks: [{
+				count: 16L
+				id: "5A8A7B8F3D3ADAF5"
+				item: { count: 1, id: "xycraft_world:kivi" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 4.75d
 		}
 		{
-			dependencies: ["7F2E88A33C6D66C8", "1EFD4D20DF9CDFB3", "13835EEE743A3318"]
-			id: "0F85EC8F62F3C4C9"
+			dependencies: [
+				"7F2E88A33C6D66C8"
+				"1EFD4D20DF9CDFB3"
+				"13835EEE743A3318"
+			]
 			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1F4CB2CBD494D7E9"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1663E8E98165B3F3"
-					item: {
-						count: 1
-						id: "xycraft_machines:machine_base"
-					}
-					type: "item"
-				}
-			]
+			id: "0F85EC8F62F3C4C9"
+			rewards: [{
+				id: "1F4CB2CBD494D7E9"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1663E8E98165B3F3"
+				item: { count: 1, id: "xycraft_machines:machine_base" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 20.5d
+			y: 12.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
 			id: "3A3CA4923A058F41"
-			rewards: [
-				{
-					id: "11FEDD4F61FC70AB"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "12E2EB5E31DBC661"
-					item: {
-						count: 1
-						id: "xycraft_machines:extractor"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 13.5d
+			rewards: [{
+				id: "11FEDD4F61FC70AB"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12E2EB5E31DBC661"
+				item: { count: 1, id: "xycraft_machines:extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "1AEEC1025447CB1C"
-			rewards: [
-				{
-					id: "79D4F465A4B5E9DE"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DE5542A7A6C3C08"
-					item: {
-						count: 1
-						id: "xycraft_machines:collector"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 15.5d
+			rewards: [{
+				id: "79D4F465A4B5E9DE"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DE5542A7A6C3C08"
+				item: { count: 1, id: "xycraft_machines:collector" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "0EB77EA04DCCB2E8"
-			rewards: [
-				{
-					id: "1A1F0B07238173C5"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "655B1F46AF89780D"
-					item: {
-						count: 1
-						id: "xycraft_machines:planter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1A1F0B07238173C5"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "655B1F46AF89780D"
+				item: { count: 1, id: "xycraft_machines:planter" }
+				type: "item"
+			}]
 			x: 2.5d
-			y: 17.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
 			id: "7CF9FCDD95352B6C"
-			rewards: [
-				{
-					id: "19A42EB957B36488"
-					table_id: 1467623321632268434L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "19A42EB957B36488"
+				table_id: 1467623321632268434L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "5B8E278D0B284F9C"
-					item: {
-						count: 1
-						id: "xycraft_machines:fabricator"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 19.0d
+			tasks: [{
+				id: "5B8E278D0B284F9C"
+				item: { count: 1, id: "xycraft_machines:fabricator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "2764DF4E965590D6"
-			rewards: [
-				{
-					id: "18E8C86928E83FB3"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1E242B01C8837288"
-					item: {
-						count: 1
-						id: "xycraft_machines:hydro_pump"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 20.5d
+			rewards: [{
+				id: "18E8C86928E83FB3"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E242B01C8837288"
+				item: { count: 1, id: "xycraft_machines:hydro_pump" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "146E1D73BC23AD65"
-			rewards: [
-				{
-					id: "1E737C501E58949F"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1EF39136FFFE90EF"
-					item: {
-						count: 1
-						id: "xycraft_machines:port_item"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 22.5d
+			rewards: [{
+				id: "1E737C501E58949F"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EF39136FFFE90EF"
+				item: { count: 1, id: "xycraft_machines:port_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
 			id: "64FD5C99709C8392"
-			rewards: [
-				{
-					id: "16773AA267EAD58B"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6094BD1DCE0FB2D6"
-					item: {
-						count: 1
-						id: "xycraft_machines:port_fluid"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 24.0d
+			rewards: [{
+				id: "16773AA267EAD58B"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6094BD1DCE0FB2D6"
+				item: { count: 1, id: "xycraft_machines:port_fluid" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["64FD5C99709C8392"]
@@ -451,91 +378,73 @@
 					table_id: 1467623321632268434L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "61F606CB202004AD"
-					item: {
-						count: 1
-						id: "xycraft_machines:valve"
-					}
-					type: "item"
+					id: "176B2C1A5778A6DA"
+					table_id: 3087784268654967924L
+					type: "random"
 				}
 			]
-			x: 5.0d
-			y: 24.0d
+			tasks: [{
+				id: "61F606CB202004AD"
+				item: { count: 1, id: "xycraft_machines:valve" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.25d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "1D4134D55B235CEF"
 			optional: true
-			rewards: [
-				{
-					id: "1A1715F5C2D308ED"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1740C1C6F6207AB9"
-					item: {
-						count: 1
-						id: "xycraft_machines:void_container"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 26.0d
+			rewards: [{
+				id: "1A1715F5C2D308ED"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1740C1C6F6207AB9"
+				item: { count: 1, id: "xycraft_machines:void_container" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F85EC8F62F3C4C9"]
+			hide_dependency_lines: true
 			id: "4E86B46D02CE85A9"
-			rewards: [
-				{
-					id: "1FC0DBA2E4F7B341"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "16A40EF237F0DBA5"
-					item: {
-						count: 1
-						id: "xycraft_machines:ignition_plate"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1FC0DBA2E4F7B341"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16A40EF237F0DBA5"
+				item: { count: 1, id: "xycraft_machines:ignition_plate" }
+				type: "item"
+			}]
 			x: 2.5d
-			y: 27.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["68EB4F20CEA24E5F"]
+			hide_dependency_lines: true
 			id: "16E2C27D3DF3EBF5"
 			optional: true
-			rewards: [
-				{
-					id: "128C2943E5E3A5D1"
-					table_id: 6126799873689625950L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11795782177A5217"
-					item: {
-						count: 1
-						id: "xycraft_world:lamp_cube_white"
-					}
-					type: "item"
-					count: 4L
-				}
-			]
-			x: 2.5d
-			y: 10.0d
+			rewards: [{
+				id: "128C2943E5E3A5D1"
+				table_id: 6126799873689625950L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "11795782177A5217"
+				item: { count: 1, id: "xycraft_world:lamp_cube_white" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.75d
 		}
 		{
 			dependencies: ["7F2E88A33C6D66C8"]
@@ -547,61 +456,54 @@
 					table_id: 6126799873689625950L
 					type: "random"
 				}
-			]
-			tasks: [
 				{
-					id: "4229E3BA03135399"
-					item: {
-						count: 1
-						id: "xycraft_world:xychorium_storage_blue"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["7CF9FCDD95352B6C", "0EB77EA04DCCB2E8", "1AEEC1025447CB1C"]
-			id: "1D94F146BC778910"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "1D0151873C556E36"
+					id: "637481F25420318E"
 					table_id: 3087784268654967924L
 					type: "random"
 				}
 			]
+			tasks: [{
+				id: "4229E3BA03135399"
+				item: { count: 1, id: "xycraft_world:xychorium_storage_blue" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7CF9FCDD95352B6C"
+				"0EB77EA04DCCB2E8"
+				"1AEEC1025447CB1C"
+			]
+			hide_dependency_lines: true
+			id: "1D94F146BC778910"
+			rewards: [{
+				id: "1D0151873C556E36"
+				table_id: 3087784268654967924L
+				type: "random"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [
 				{
 					id: "1693FA9C7CB54F33"
-					item: {
-						count: 1
-						id: "xycraft_machines:fabricator"
-					}
+					item: { count: 1, id: "xycraft_machines:fabricator" }
 					type: "item"
 				}
 				{
 					id: "4F4E662F11722BDB"
-					item: {
-						count: 1
-						id: "xycraft_machines:planter"
-					}
+					item: { count: 1, id: "xycraft_machines:planter" }
 					type: "item"
 				}
 				{
 					id: "10CB09AAB6D6B94A"
-					item: {
-						count: 1
-						id: "xycraft_machines:collector"
-					}
+					item: { count: 1, id: "xycraft_machines:collector" }
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 14.0d
+			x: 6.5d
+			y: 12.0d
 		}
 		{
 			icon: {
@@ -613,12 +515,10 @@
 			id: "1DB8A82D40F69F70"
 			invisible: true
 			shape: "octagon"
-			tasks: [
-				{
-					id: "6B6FE5B8A5B0C890"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6B6FE5B8A5B0C890"
+				type: "checkmark"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}

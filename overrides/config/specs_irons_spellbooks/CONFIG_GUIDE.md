@@ -1,6 +1,6 @@
 # Specs Codex — config guide
 
-Configs live in `config/specs_irons_spellbooks/`. Edit on the **server**, then restart and rejoin so clients sync.
+Configs live in `config/specs_irons_spellbooks/`. Edit on the **server**, then run `/specs_codex reload` (or `/reload`) and reopen the Codex. Restart also works.
 
 JSON files are plain data only (no comment headers). This guide has the explanations and examples.
 
@@ -32,23 +32,25 @@ Tier unlocks also need matching Iron's ink (next tier rarity) plus XP. Discoveri
 
 ## `school_unlock_costs.json`
 
-XP costs for unlocking **higher** spell tiers (Codex `+` button). Tier I is granted when you discover the spell.
+XP costs for unlocking **higher** spell tiers (Codex `+` button). Discovering a spell already grants **tier I**; the first `+` is **tier 2**.
 
 - Values are levels-worth of XP from level **0** (vanilla curve), **not** “subtract N from your current level”.
-- Default if a tier is missing: `20 + 10 × tier` (tier 1 = 30, tier 2 = 40, …).
+- Default if a tier is missing: `20 + 10 × tier` (tier 2 = 40, tier 3 = 50, …).
 - Priority: `spell_unlock_costs.json` → this file → default.
 - Matching school focus = extra **25%** off.
-- Use `{}` under a school to keep defaults for every tier.
+- A single number applies to **every** tier. `"default"` fills any tier you did not list.
+- Use `{}` under a school to keep built-in defaults.
 - Missing schools are added automatically on server start.
 
 ```json
 {
   "irons_spellbooks:fire": {
-    "1": 20,
-    "2": 35,
-    "3": 50
+    "2": 10,
+    "3": 20,
+    "default": 30
   },
-  "irons_spellbooks:ice": {}
+  "irons_spellbooks:ice": 5,
+  "irons_spellbooks:holy": {}
 }
 ```
 
@@ -105,6 +107,7 @@ Server-wide blocked schools: hidden from the Codex, cannot be cast, and cannot b
 
 ## Admin commands (`/specs_codex`, permission 2)
 
+- `/specs_codex reload` — reread the JSON configs and sync XP costs to connected players
 - `/specs_codex spell max <players>` — set every **already discovered** spell to its max Codex tier
 - `/specs_codex spell max <players> <school>` — same, only for that school (e.g. `irons_spellbooks:fire`)
 

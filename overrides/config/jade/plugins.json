@@ -1,4 +1,7 @@
 {
+  "easy_mob_farm": {
+    "mob_farm": true
+  },
   "grimpipes": {
     "pipe": true
   },
@@ -49,9 +52,26 @@
     "machines": true
   },
   "jdte": {
+    "solar_panel_status": true,
     "advanced_energy_transmitter_status": true,
+    "sample_data": true,
+    "greenhouse_status": true,
     "installed_upgrades": true,
     "mineral_extractor_status": true
+  },
+  "goety": {
+    "block_owner": true,
+    "soul_energy": true,
+    "raider_leader": true,
+    "hostile": true,
+    "servant_mode": true,
+    "capture_mode": true,
+    "zombie_villager": true,
+    "villager_profession": true,
+    "train_to": true,
+    "summon_lifespan": true,
+    "trainable": true,
+    "extra_servant": true
   },
   "cookingforblockheads": {
     "fridge": true,
@@ -64,10 +84,6 @@
   "evilcraft": {
     "box_of_eternal_closure": true,
     "broom": true
-  },
-  "compactmachines": {
-    "show_owner": false,
-    "bound_machine": true
   },
   "jade_access": {
     "held_item": true,
@@ -105,6 +121,11 @@
     "adventure": true
   },
   "mysticalagricultureplus": {
+    "ritual": true,
+    "storage_controller": true,
+    "infinitized": true,
+    "storage_cable": true,
+    "no_animation": true,
     "fe_crop": true,
     "fe_generator": true
   },
@@ -145,6 +166,11 @@
   },
   "supplementaries": {
     "hat_stand": true
+  },
+  "golemgarage": {
+    "cub": true,
+    "golem": true,
+    "power": true
   },
   "ifeu": {
     "machine_tile": true
@@ -210,6 +236,7 @@
     "entity_health.icons_per_line": 10,
     "total_enchantment_power": true,
     "potion_effects": true,
+    "fluid_storage.potion_effects": "OFF",
     "painting": true,
     "chiseled_bookshelf": true
   },
@@ -226,6 +253,9 @@
   "hostilenetworks": {
     "io_port_mode": true
   },
+  "ftbquests": {
+    "barrier": true
+  },
   "immersiveengineering": {
     "multiblock_icon": true
   },
@@ -240,6 +270,12 @@
     "block_properties": false,
     "mod_name": true
   },
+  "adorablehamsterpets": {
+    "hamster_debug_info": true,
+    "hamster_bed_info": true,
+    "wild_bush_tooltips": true,
+    "hamster_genetics": true
+  },
   "allthemodium": {
     "teleport_pad": true
   },
@@ -247,8 +283,8 @@
     "jade_chamber": true,
     "jade_wireless": true
   },
-  "modulargolems": {
-    "player_skin": true
+  "soulbound_spellbooks": {
+    "raven_nest": true
   },
   "enderio": {
     "soul_bound": true
@@ -270,12 +306,21 @@
     "mortar": true,
     "cauldron": true
   },
+  "gravestone": {
+    "grave": true
+  },
+  "neovitae": {
+    "block_info": true
+  },
   "securitycraft": {
     "showowner": true,
     "showmodules": true,
     "block_info": true,
     "entity_info": true,
     "showcustomname": true
+  },
+  "easynetherfarmers": {
+    "farmer_status": true
   },
   "tombstone": {
     "decorative_graves": true,

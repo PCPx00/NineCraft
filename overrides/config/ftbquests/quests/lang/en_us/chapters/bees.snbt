@@ -4,117 +4,125 @@
 		""
 		"§eThe path:§r catch bees from nests, house them in hives, spin their combs in a centrifuge, then breed new species. It ends with automated breeding, genes and tons of resource combs. Grab a few honeycombs first."
 		""
-		"§e§lHow to complete:§r Find, mine or loot 3 x Honeycomb and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r resource bees turn a field of flowers into a steady supply of ores."
+		""
+		"§e§lHow to complete:§r Find or loot 3 x Honeycomb."
 	]
-	quest.10611044EA9A6FDA.title: "Resource Bees"
+	quest.10611044EA9A6FDA.title: "§aResource Bees"
 	quest.117C9E5B75E463D9.quest_desc: [
 		"Keeps bees near their flowers so they work faster."
 		""
-		"§e§lHow to complete:§r Craft or make Feeding Slab and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Feeding Slab. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.117C9E5B75E463D9.title: "Feeder"
+	quest.117C9E5B75E463D9.title: "§aFeeder"
 	quest.11E07A3753040B42.quest_desc: [
 		"Holds more bees and outputs combs into its inventory."
 		""
-		"§e§lHow to complete:§r Craft or make Advanced Oak Beehive and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Advanced Oak Beehive. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.11E07A3753040B42.title: "Advanced Beehive"
+	quest.11E07A3753040B42.title: "§aAdvanced Beehive"
 	quest.1265D4877AE992F3.quest_desc: [
 		"Attracts quartz bees in the Nether."
 		""
-		"§e§lHow to complete:§r Craft or make Quartz Nest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Quartz Nest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1265D4877AE992F3.title: "Nether Quartz Nest"
+	quest.1265D4877AE992F3.title: "§aNether Quartz Nest"
 	quest.14C959CC3AF774BD.quest_desc: [
 		"Catches bees that fly near it."
 		""
-		"§e§lHow to complete:§r Craft or make Catcher and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Catcher. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.14C959CC3AF774BD.title: "Bee Catcher"
+	quest.14C959CC3AF774BD.title: "§aBee Catcher"
 	quest.159F6F4F8AAEF1AF.quest_desc: [
 		"Compact combs into blocks for storage or the heated centrifuge."
 		""
-		"§e§lHow to complete:§r Craft or make Comb Block and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Comb Block. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.159F6F4F8AAEF1AF.title: "Comb Blocks"
+	quest.159F6F4F8AAEF1AF.title: "§aComb Blocks"
 	quest.167FD89726FC18E3.quest_desc: [
 		"Sort and store gene samples."
 		""
-		"§e§lHow to complete:§r Craft or make Gene Indexer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Gene Indexer. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.167FD89726FC18E3.title: "Gene Indexer"
+	quest.167FD89726FC18E3.title: "§aGene Indexer"
 	quest.170272B5236409AB.quest_desc: [
 		"A cute alternative hive."
 		""
-		"§e§lHow to complete:§r Craft or make Bamboo Nest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Bamboo Nest. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.170272B5236409AB.title: "Bamboo Hive"
+	quest.170272B5236409AB.title: "§aBamboo Hive"
 	quest.182D253853B4C96B.quest_desc: [
-		"Wild bees live in nests all over the world. Each nest type attracts different bees."
+		"Each nest type attracts different bees."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Oak Nest and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Find or loot Oak Nest."
 	]
-	quest.182D253853B4C96B.title: "Find a Nest"
+	quest.182D253853B4C96B.quest_subtitle: "Wild bees live in nests all over the world."
+	quest.182D253853B4C96B.title: "§aFind a Nest"
 	quest.1874D9834937EE8D.quest_desc: [
 		"Place on top of a hive for more bee space."
 		""
-		"§e§lHow to complete:§r Craft or make Oak Expansion Box and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Oak Expansion Box. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1874D9834937EE8D.title: "Expansion Box"
+	quest.1874D9834937EE8D.title: "§aExpansion Box"
 	quest.1A2E4548299E4F27.quest_desc: [
 		"Display a caged bee on your shelf."
 		""
-		"§e§lHow to complete:§r Craft or make Bee Jar and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Bee Jar. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1A2E4548299E4F27.title: "Bee Jar"
+	quest.1A2E4548299E4F27.title: "§aBee Jar"
 	quest.1A33B814C9BDC4D7.quest_desc: [
-		"Heated centrifuges, breeding and genes. You run a real apiary now."
+		"You run a real apiary now."
 		""
-		"§e§lHow to complete:§r Craft or make Heated Centrifuge, Breeding Chamber and Gene Indexer and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r genes and heated centrifuges let you breed the best bees."
+		""
+		"§e§lHow to complete:§r Craft Heated Centrifuge, Breeding Chamber and Gene Indexer. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1A33B814C9BDC4D7.title: "Bee Keeper"
+	quest.1A33B814C9BDC4D7.quest_subtitle: "Heated centrifuges, breeding and genes."
+	quest.1A33B814C9BDC4D7.title: "§aBee Keeper"
 	quest.1BE46D64C2C3B470.quest_desc: [
 		"Spins combs into their resources and wax."
 		""
-		"§e§lHow to complete:§r Craft or make Centrifuge and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Centrifuge. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1BE46D64C2C3B470.title: "Centrifuge"
+	quest.1BE46D64C2C3B470.title: "§aCentrifuge"
 	quest.1BF1A6BF63640C54.quest_desc: [
 		"For end bees."
 		""
-		"§e§lHow to complete:§r Craft or make End Stone Nest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft End Stone Nest. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1BF1A6BF63640C54.title: "End Stone Nest"
+	quest.1BF1A6BF63640C54.title: "§aEnd Stone Nest"
 	quest.1BF3289FBADE1216.quest_desc: [
 		"For slimy bees."
 		""
-		"§e§lHow to complete:§r Craft or make Slimy Nest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Slimy Nest. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1BF3289FBADE1216.title: "Slimy Nest"
+	quest.1BF3289FBADE1216.title: "§aSlimy Nest"
 	quest.1CC9E161AEDCA0C9.quest_desc: [
 		"Lead bees around like a pig with a carrot."
 		""
-		"§e§lHow to complete:§r Craft or make Treat on a Stick and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Treat on a Stick. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.1CC9E161AEDCA0C9.title: "Treat on a Stick"
+	quest.1CC9E161AEDCA0C9.title: "§aTreat on a Stick"
 	quest.1DDB53860F4F5CB6.quest_desc: [
 		"Processes combs straight into blocks."
 		""
-		"§e§lHow to complete:§r Craft or make Heated Centrifuge and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Heated Centrifuge. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DDB53860F4F5CB6.title: "Heated Centrifuge"
+	quest.1DDB53860F4F5CB6.title: "§aHeated Centrifuge"
 	quest.1DF6B4A4D0E9E7B0.quest_desc: [
-		"Put two different bees and their favorite flower item in the Breeding Chamber. JEI shows every breeding combination under the bee's page."
+		"JEI shows every breeding combination under the bee's page."
 		""
-		"§e§lHow to complete:§r Craft or make Breeding Chamber and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Breeding Chamber. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1DF6B4A4D0E9E7B0.title: "Breeding Chamber"
+	quest.1DF6B4A4D0E9E7B0.quest_subtitle: "Put two different bees and their favorite flower item in the Breeding Chamber."
+	quest.1DF6B4A4D0E9E7B0.title: "§aBreeding Chamber"
 	quest.1EF965BE852ED247.quest_desc: [
-		"Stone nests attract stone-loving bees. Place one in a cave."
+		"Place one in a cave."
 		""
-		"§e§lHow to complete:§r Craft or make Stone Nest and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Stone Nest. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.1EF965BE852ED247.title: "Stone Nest"
+	quest.1EF965BE852ED247.quest_subtitle: "Stone nests attract stone-loving bees."
+	quest.1EF965BE852ED247.title: "§aStone Nest"
 	quest.1FE54A14072FD67D.quest_desc: [
 		"§dNine Craft Quest Book§r"
 		""
@@ -127,59 +135,63 @@
 		"§8This quest is hidden and only appears in edit mode.§r"
 	]
 	quest.1FE54A14072FD67D.quest_subtitle: "Copyright (c) 2026 Nine Craft"
-	quest.1FE54A14072FD67D.title: "§5Nine Craft§r - Quest Book Notice"
+	quest.1FE54A14072FD67D.title: "§aNine Craft§r - Quest Book Notice"
 	quest.210632353467FC4A.quest_desc: [
-		"Every resource bee makes its own comb. Look them up in JEI to plan your breeding."
+		"Look them up in JEI to plan your breeding."
 		""
-		"§e§lHow to complete:§r Find, mine or loot Honeycomb and carry it in your inventory. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§eWhy it matters:§r knowing which comb comes from which bee tells you what to breed next."
+		""
+		"§e§lHow to complete:§r Find or loot Honeycomb."
 	]
-	quest.210632353467FC4A.title: "Resource Combs"
+	quest.210632353467FC4A.quest_subtitle: "Every resource bee makes its own comb."
+	quest.210632353467FC4A.title: "§aResource Combs"
 	quest.2159D954BBF16C90.quest_desc: [
 		"Genes change a bee's traits, like productivity or temperature tolerance."
 		""
-		"§e§lHow to complete:§r Craft or make Gene Sample and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Gene Sample. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.2159D954BBF16C90.title: "Genes"
+	quest.2159D954BBF16C90.title: "§aGenes"
 	quest.23BFA75AF7B107F8.quest_desc: [
 		"Bottles honey from hives."
 		""
-		"§e§lHow to complete:§r Craft or make Bottler and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in. §7(Optional: you can skip this one.)§r"
+		"§e§lHow to complete:§r Craft Bottler. Hover it in JEI and press §eR§r for the recipe. §7(Optional)§r"
 	]
-	quest.23BFA75AF7B107F8.title: "Bottler"
+	quest.23BFA75AF7B107F8.title: "§aBottler"
 	quest.39B6332C08D1ACD5.quest_desc: [
 		"Feed a bee to make it happy, or to help with breeding."
 		""
-		"§e§lHow to complete:§r Craft or make 4 x Honey Treat and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft 4 x Honey Treat. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.39B6332C08D1ACD5.title: "Honey Treat"
+	quest.39B6332C08D1ACD5.title: "§aHoney Treat"
 	quest.3A2D6063FACFFD16.quest_desc: [
 		"A cage you can reuse."
 		""
-		"§e§lHow to complete:§r Craft or make Sturdy Bee Cage and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Sturdy Bee Cage. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.3A2D6063FACFFD16.title: "Sturdy Cage"
+	quest.3A2D6063FACFFD16.title: "§aSturdy Cage"
 	quest.4C35A29C623D2E55.quest_desc: [
 		"Much faster, runs on energy."
 		""
-		"§e§lHow to complete:§r Craft or make Powered Centrifuge and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Powered Centrifuge. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.4C35A29C623D2E55.title: "Powered Centrifuge"
+	quest.4C35A29C623D2E55.title: "§aPowered Centrifuge"
 	quest.61E129006A2ECF58.quest_desc: [
 		"Points you to the nearest nest of a chosen type."
 		""
-		"§e§lHow to complete:§r Craft or make Nest Locator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Nest Locator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.61E129006A2ECF58.title: "Nest Locator"
+	quest.61E129006A2ECF58.title: "§aNest Locator"
 	quest.63900648710DC3BE.quest_desc: [
 		"Hatch baby bees and apply genes."
 		""
-		"§e§lHow to complete:§r Craft or make BaBee Incubator and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft BaBee Incubator. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.63900648710DC3BE.title: "Incubator"
+	quest.63900648710DC3BE.title: "§aIncubator"
 	quest.64107AB7F7FAD883.quest_desc: [
-		"§eHow to catch a bee:§r right-click a bee with an empty Bee Cage. Right-click a hive with the caged bee to put it inside."
+		"Right-click a hive with the caged bee to put it inside."
 		""
-		"§e§lHow to complete:§r Craft or make Bee Cage and carry it in your inventory. Hover the item in JEI and press §eR§r to see how it is made. The quest checks your inventory on its own; you can also click the task to hand items in."
+		"§e§lHow to complete:§r Craft Bee Cage. Hover it in JEI and press §eR§r for the recipe."
 	]
-	quest.64107AB7F7FAD883.title: "Bee Cage"
+	quest.64107AB7F7FAD883.quest_subtitle: "§eHow to catch a bee:§r right-click a bee with an empty Bee Cage."
+	quest.64107AB7F7FAD883.title: "§aBee Cage"
 }
