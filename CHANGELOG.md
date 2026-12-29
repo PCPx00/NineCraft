@@ -1,5 +1,107 @@
 # 📜 Nine Craft Changelog
 
+## v2.7.1
+
+**Minecraft 1.21.1 | NeoForge 21.1.268 | 524 mods | 50 quest chapters | 2,300+ quests**
+
+Seven new quest chapters, a lot more magic, a new dimension, and fixes for several things players reported in 2.7.0.
+
+### Before you update
+
+Back up your world first.
+
+- **Compact Machines is gone.** Move everything out of your machines before you update.
+- **ProjectE is gone.** Spend your EMC and empty your Transmutation Table and Alchemical Chests.
+- **Spell Codex (Specs) is gone.** Iron's Spellbooks is back to normal scrolls and spellbooks. Spells you unlocked through the codex won't carry over.
+- Quest progress carries over.
+
+### Quest book
+
+- 456 new quests, for more than 2,300 in 50 chapters
+- New chapters: **Goety**, **Neo Vitae**, **Antarchy**, **Soulbound**, **Golem Garage**, **Hamster Pets** and **Gamble**
+- More quests in Ars Nouveau, Iron's Spellbooks, Grim Soul, Grim Storage and Grim Pipes, covering the new add-ons and features
+- Chapters now go in order, so a quest opens once the one before it is done
+- Reordered most chapters to follow how you actually craft things
+- Straightened every line and split chapters into clear sections
+- Chapter groups start closed, so the book isn't a wall of text when you open it
+- Every chapter has its own sigil, and they turn slowly like gears
+- Fixed the Mystical Agriculture quests and gave each infusion crystal its own name, so you can tell the tiers apart
+- Fixed the Electricity quest in Electric Age. It now asks for the copper wire you need for the motor
+- Compact Machines quests are out and Pylons has its own chapter
+
+#### The Gamble chapter
+
+20 repeatable gambles across five tables. Hand in your bet, roll, and hope.
+
+- Bets go from 32 iron up to dragon eggs and 100 levels
+- Better tables pay better loot, but bad luck gets worse too: angry chickens, blindness, half a heart, lost levels, or a visit from the Debt Collector
+- One free spin every day
+- **The Ultimate Gamble** costs a fortune. Win and you get double your bet back plus epic loot. There's a 1% jackpot and a 50% chance you die on the spot. Totems don't help
+- "Claim All" skips gambles, so you can't roll by accident
+
+### Added
+
+**Magic**
+- Goety - The Dark Arts
+- Neo Vitae
+- Ars Elemental, Ars Additions and Not Enough Glyphs
+- Hazen 'N Stuff
+- Cataclysm: Spellbooks
+- GTBC's Spellbooks and GTBC's Geomancy Plus
+- Soulbound for Iron's Spells 'n Spellbooks
+
+**World and mobs**
+- Antarchy
+- Adorable Hamster Pets
+- Sizeable Foliage
+
+**Handy stuff**
+- JEI, with AE2 support
+- Raw's Visual Keybinder, for finding and fixing key conflicts
+- GraveStone Mod and Gravestone Carryables
+- AEInfinityBooster
+- AntOS Computer
+- Soul Fire'd
+
+**Libraries:** Ace's Spell Utils, Anthology, AzureLib, BaguetteLib, Cobweb, GTBC's SpellLib, HazentouveLib, Integrated API, Prometheus
+
+### Removed
+
+- EMI (replaced by JEI)
+- ProjectE and Project Extended AdvancedAE
+- Compact Machines and Compact Machines Preview Fixer
+- Spell Codex (Specs) for Iron's Spellbooks
+
+### Changed
+
+- **Ores are separate again.** Each mod keeps its own ores and ingots
+- **One grave when you die.** GraveStone makes it. Corail Tombstone stays for its enchantments
+- **Abandoned graves are toned down.** Their armor, tools and weapons stop at iron, and the enchantments are weaker
+- Soulbound's random night events are off
+- The Modern Industrialization guidebook no longer comes back every time you die
+
+### Fixed
+
+- Two item icons covering the name and stats on tooltips
+- Sort buttons sitting on top of machine buttons in Mekanism screens, like the Electrolytic Separator. Quark's sort buttons are off
+- "ASHEN IDOL EVENT" filling the log every time something died
+- Mod ads, thank-you messages and alpha warnings showing up when you join a world
+
+### Updated
+
+84 mods, shaders and resource packs, including:
+
+- **Grim Soul Industries** 2.4.6, **Grim Pipe Industries** 1.7.7, **Grim Storage Industries** 2.0.0 and **Golem Garage** 0.34.1
+- Mekanism 10.7.20 with its Generators, Tools, Additions, Extras, Weapons and More Machine
+- Refined Storage 2.0.15 and Quartz Arsenal
+- Integrated Dynamics, Tunnels, Crafting and Terminals
+- Sophisticated Backpacks and Sophisticated Storage
+- RFTools and XNet
+- Oritech, Relics, Reliquary, EvilCraft, The Bumblezone, BetterEnd, Quark and Supplementaries
+- ModernFix, ImmediatelyFast, BadOptimizations and AllTheLeaks
+
+---
+
 ## 💜 v2.5.3
 
 **Minecraft 1.21.1 · NeoForge 21.1.250 · 515 mods · 43 quest chapters · ~1,700+ quests**
