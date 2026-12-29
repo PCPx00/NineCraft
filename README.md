@@ -6,15 +6,15 @@
 
 <p align="center">
   <b>⚙️ Tech &nbsp;•&nbsp; 🔮 Magic &nbsp;•&nbsp; ⚔️ RPG &nbsp;•&nbsp; 🌻 Cozy &nbsp;•&nbsp; 🍲 Food &nbsp;•&nbsp; ⚡ Power</b><br>
-  <i>515 mods. 43 quest chapters. 1,700+ hand-written quests. Five shader packs. One giant world where every playstyle lives side by side.</i>
+  <i>524 mods. 50 quest chapters. 2,300+ hand-written quests. Nine shader packs. One giant world where every playstyle lives side by side.</i>
 </p>
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/modpacks/nine-craft"><img src="https://img.shields.io/badge/CurseForge-Nine%20Craft-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge"></a>
   <a href="https://www.curseforge.com/minecraft/modpacks/nine-craft"><img src="https://img.shields.io/curseforge/dt/1703220?style=for-the-badge&logo=curseforge&label=Downloads&color=8B5CF6" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=for-the-badge" alt="Minecraft 1.21.1">
-  <img src="https://img.shields.io/badge/NeoForge-21.1.250-E07A2E?style=for-the-badge" alt="NeoForge 21.1.250">
-  <img src="https://img.shields.io/badge/Version-v2.5.3-A855F7?style=for-the-badge" alt="Version v2.5.3">
+  <img src="https://img.shields.io/badge/NeoForge-21.1.268-E07A2E?style=for-the-badge" alt="NeoForge 21.1.268">
+  <img src="https://img.shields.io/badge/Version-v2.7.1-A855F7?style=for-the-badge" alt="Version v2.7.1">
 </p>
 
 <p align="center">
@@ -25,9 +25,11 @@
   <a href="../../issues/new/choose"><b>🐛 Report a Bug</b></a>
 </p>
 
-<p align="center"><img src="assets/branding/stats.gif" alt="515 mods, 43 chapters, 1700+ quests, NeoForge 1.21.1" width="840"></p>
+<p align="center"><img src="assets/branding/stats.gif" alt="524 mods, 50 chapters, 2,300+ quests, version 2.7.1" width="840"></p>
 
 <p align="center"><img src="assets/branding/divider.gif" alt="" width="840"></p>
+
+<p align="center"><a href="https://discord.gg/p8vhxBYG4X"><img src="assets/branding/discord_banner.gif" alt="Join the Nine Craft Discord" width="840"></a></p>
 
 <p align="center"><img src="assets/branding/about_banner.gif" alt="What is Nine Craft" width="840"></p>
 
@@ -37,17 +39,17 @@ Build a roaring **Create** factory in the morning. Sling fireballs with **Iron's
 
 Every major system is tied together by a **fully original quest book**, so you always know what to try next.
 
-- 🟣 **515 hand-picked mods** covering tech, magic, RPG, building, farming, food, exploration and shaders
-- 📖 **43 quest chapters / 1,700+ quests**, all written from scratch for Nine Craft
+- 🟣 **524 hand-picked mods** covering tech, magic, RPG, building, farming, food and exploration
+- 📖 **50 quest chapters / 2,300+ quests**, all written from scratch for Nine Craft
 - ☠️ **Nine Craft's own Grim Industries mods** by xTri6, each with its own quest chapter
 - 🎁 **Custom loot tables** (Common ➜ Uncommon ➜ Rare ➜ **Epic**) that reward you for crafting
-- 🌄 **Shader-ready out of the box** with Iris plus 5 shader packs: BSL, Bliss, MakeUp, Photon and Solas
+- 🌄 **Shader-ready out of the box** with Iris plus 9 shader packs: Complementary Reimagined and Unbound, BSL, Bliss, Photon, Solas, Mellow, Sildur's Vibrant and MakeUp
 - 🚀 **Performance-tuned** with Sodium, Lithium, ImmediatelyFast, Entity Culling, FastBoot and more
 - 👥 **Built for friends** with FTB Teams, FTB Chunks claiming and shared quest progress
 
 <p align="center"><img src="assets/branding/choose_your_path.gif" alt="Choose your path: Tech, Magic, RPG, Cozy, Food, Power" width="840"></p>
 
-> 🆕 **v2.5.3 is out!** Five cutting-edge shader packs (BSL, Bliss, MakeUp, Photon, Solas) bring stunning visuals, Mellow adds cozy recipe variety, and the quest book expands to 1,700+ quests. [Read the full changelog ➜](CHANGELOG.md)
+> 🆕 **v2.7.1 is out!** Seven new quest chapters, including Goety, Neo Vitae, Antarchy and the Gamble chapter, plus a lot more magic and a cleaner quest book. [Read the full changelog ➜](CHANGELOG.md)
 
 <p align="center"><img src="assets/branding/grim_banner.gif" alt="Grim Industries" width="840"></p>
 <p align="center"><i>Three original mods, made by xTri6 for Nine Craft.</i></p>
@@ -86,7 +88,7 @@ Every major system is tied together by a **fully original quest book**, so you a
 
 The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, description, chapter layout and piece of chapter art was made from scratch for this pack. You can find it in [`overrides/config/ftbquests`](overrides/config/ftbquests).
 
-- 📚 **43 chapters** and **~1,650 quests** covering nearly every major mod
+- 📚 **50 chapters** and **2,300+ quests** covering nearly every major mod
 - 📝 Every quest ends with a yellow **How to complete:** line that says exactly what to find, craft, kill or visit
 - 🪜 Every chapter is split into **labeled tier rows** (Inferium ➜ Prudentium ➜ … ➜ Insanium in Mystical Agriculture) and ends with a big **Mastered** milestone
 - ⭐ **The Main Path** walks you through the whole game:
@@ -101,18 +103,19 @@ The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, de
   - 🧰 **~110 quests hand you the materials for your next step**
 
 <details>
-<summary><b>🧭 All 43 chapters by section</b></summary>
+<summary><b>🧭 All 50 chapters by section</b></summary>
 
 | Section | Chapters |
 |---|---|
 | ✦ **Start Here** | Welcome to Nine Craft, The Main Path |
 | ⬜ **The Basics** | Spark of Power, Chests & Drawers, Gearing Up, Harvest & Hearth, Items on the Move |
-| 🟩 **Resources & Farming** | Deep Metals, Mystical Agriculture, Productive Bees, Productive Trees, Hostile Neural Networks, **Grim Soul Industries** |
-| 🟦 **Technology** | Create, Mekanism, Mekanism Generators, Oritech, Ender IO, Industrial Foregoing, Powah!, Extreme Reactors, Actually Additions, Just Dire Things, XyCraft, Integrated Dynamics, Compact Machines |
+| 🟩 **Resources & Farming** | Deep Metals, Mystical Agriculture, Productive Bees, Productive Trees, Hostile Neural Networks, **Grim Soul Industries**, **Golem Garage**, Hamster Pets |
+| 🟦 **Technology** | Create, Mekanism, Mekanism Generators, Oritech, Ender IO, Industrial Foregoing, Powah!, Extreme Reactors, Actually Additions, Just Dire Things, XyCraft, Integrated Dynamics, Pylons |
 | 🟧 **Modern Industrialization** | Steam Age, Electric Age, Digital Age, Quantum Endgame |
 | 🟨 **Storage & Logistics** | Applied Energistics, Refined Storage, **Grim Pipe Industries**, **Grim Storage Industries** |
-| 🟪 **Magic** | Ars Nouveau, Iron's Spellbooks, Occultism, Enchanting |
-| 🟥 **Adventure & Combat** | Bounty Board, Cataclysm, The Bumblezone, Silent Gear, Artifacts & Relics |
+| 🟪 **Magic** | Ars Nouveau, Iron's Spellbooks, Soulbound, Goety, Neo Vitae, Occultism, Enchanting |
+| 🟥 **Adventure & Combat** | Bounty Board, Cataclysm, The Bumblezone, Silent Gear, Artifacts & Relics, Antarchy |
+| 🎲 **Gamble** | Gamble |
 
 </details>
 
@@ -128,7 +131,6 @@ The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, de
 - 🐉 **Draconic Evolution**: draconium, energy cores and some of the strongest gear in the game
 - ✦ **Ender IO**, ◈ **Actually Additions**, ✹ **Just Dire Things**, ◇ **XyCraft**
 - ⌬ **Integrated Dynamics** (+ Tunnels, Crafting, Terminals, Scripting), 🧰 **RFTools** and **XNet**
-- 📦 **Compact Machines**: build an entire factory inside a single block
 - 🔌 **Create Crafts & Additions** (electricity for Create), **Logistics Network**, **Ender Logistics Network** and **SecurityCraft**
 
 <p align="center"><img src="assets/branding/magic_banner.gif" alt="Magic" width="840"></p>
@@ -137,6 +139,8 @@ The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, de
 - 📘 **Iron's Spells 'n Spellbooks**: collect scrolls, build your spellbook and sling fire, ice, lightning and holy magic
 - ✧ **Ars Nouveau**: *design your own spells* with glyphs, build rituals and summon familiars
 - ☽ **Occultism**: summon spirits and demons to mine, craft, sort and work for you
+- 🩸 **Goety** and **Neo Vitae**: dark arts, souls and blood magic
+- ➕ Add-ons: **Ars Elemental**, **Ars Additions**, **Not Enough Glyphs**, **Hazen 'N Stuff**, **Cataclysm: Spellbooks**, **GTBC's Spellbooks** and **Soulbound**
 - 🗝️ **Forbidden & Arcanus**, **EvilCraft** and **Reliquary**
 - 🌟 **Apotheosis**, **Apothic Enchanting** & **Enchanting Infuser**: a deep, reworked enchanting system
 - 🧙 **All the Wizard Gear** & **All the Arcanist Gear** for end-game casters
@@ -192,7 +196,7 @@ The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, de
 - ▣ **Refined Storage** + Cable Tiers and Requestify
 - ➜ **LaserIO**, **Modular Routers**, **Pipez**, **Ender Storage** and **Pylons**
 - 🧠 **Hostile Neural Networks**
-- 🪄 Quality of life: **JEI**, **Jade**, **Inventory Sorter**, **Mouse Tweaks**, **FTB Ultimine**, **Carry On**, **Trash Cans**
+- 🪄 Quality of life: **JEI**, **Jade**, **Mouse Tweaks**, **FTB Ultimine**, **Carry On**, **Trash Cans**
 
 <p align="center"><img src="assets/branding/resources_banner.gif" alt="Resources" width="840"></p>
 
@@ -217,7 +221,7 @@ The heart of Nine Craft is its hand-crafted **FTB Quests** book: every quest, de
 Nine Craft works great in multiplayer with FTB Teams, FTB Chunks land claiming, FTB Essentials and FTB Backups built in. When a server pack is posted on the CurseForge **Files** tab, use it, and give the server at least as much RAM as the client (9–10 GB).
 
 <p align="center">
-  <img src="assets/branding/kinetic_banner.gif" alt="Play Nine Craft with friends: servers by Kinetic Hosting" width="837">
+  <a href="https://wabbanode.com/affiliate/ninecraft"><img src="assets/branding/server_banner.gif" alt="Play with friends: get a Nine Craft server from Wabbanode" width="840"></a>
 </p>
 
 <p align="center"><img src="assets/branding/divider.gif" alt="" width="840"></p>
@@ -228,12 +232,13 @@ Nine Craft works great in multiplayer with FTB Teams, FTB Chunks land claiming, 
 |---|---|
 | [`manifest.json`](manifest.json) | CurseForge pack manifest: Minecraft/NeoForge versions and every mod file the pack installs |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in every release |
-| [`modlist.html`](modlist.html) / [`MODLIST.md`](MODLIST.md) | The full list of 512 mods with links to each project |
-| [`overrides/config/ftbquests/`](overrides/config/ftbquests) | The Nine Craft quest book: 43 chapters, loot tables and English text |
+| [`modlist.html`](modlist.html) / [`MODLIST.md`](MODLIST.md) | The full list of 524 mods with links to each project |
+| [`overrides/config/ftbquests/`](overrides/config/ftbquests) | The Nine Craft quest book, loot tables and English text |
 | [`overrides/kubejs/assets/ninecraft/`](overrides/kubejs/assets/ninecraft) | Chapter title art, tier labels and quest book images |
 | [`overrides/config/`](overrides/config) | Every mod config the pack ships with |
 | [`overrides/resourcepacks/`](overrides/resourcepacks) | The `9MMCraft_QuestArt` resource pack |
 | [`assets/branding/`](assets/branding) | Logo, banners and dividers used on CurseForge and here |
+| [`assets/discord/`](assets/discord) | Server icon, server banner and channel banners for Discord |
 | [`assets/screenshots/`](assets/screenshots) | Shader screenshots for the gallery |
 
 > **No mod jars are stored here.** The manifest only references mods; CurseForge downloads each one from its author's official page.
@@ -244,7 +249,7 @@ Nine Craft works great in multiplayer with FTB Teams, FTB Chunks land claiming, 
 2. In-game, open the quest book and turn on **edit mode** (the pencil button).
 3. Quest text lives in `config/ftbquests/quests/lang/en_us/`, so it's easy to translate or tweak.
 
-<p align="center"><img src="assets/branding/community_banner.gif" alt="Feedback and Bugs" width="840"></p>
+<p align="center"><img src="assets/branding/feedback_banner.gif" alt="Feedback and Bugs" width="840"></p>
 
 Found a bug, a quest showing the wrong item, or have an idea for a new chapter? 💡 [Open an issue](../../issues/new/choose) or leave a comment on [CurseForge](https://www.curseforge.com/minecraft/modpacks/nine-craft). See [CONTRIBUTING.md](CONTRIBUTING.md) for tips on writing a useful report.
 
